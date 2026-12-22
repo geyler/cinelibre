@@ -335,12 +335,12 @@ if (!function_exists('orbital_scripts')) :
             null
         );
 
-        // Tailwind CSS (Full Preflight + Custom Font Families)
-        wp_enqueue_script('cinelibre-tailwind', 'https://cdn.tailwindcss.com', array(), null, false);
-        wp_add_inline_script(
+        // Compiled Static Tailwind CSS (24 KB minified — zero runtime CDN JS, instant Frame-0 layout)
+        wp_enqueue_style(
             'cinelibre-tailwind',
-            "tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], display: ['Outfit', 'Inter', 'sans-serif'] } } } };",
-            'after'
+            get_template_directory_uri() . '/assets/css/tailwind.min.css',
+            array(),
+            filemtime(get_template_directory() . '/assets/css/tailwind.min.css')
         );
 
         // Universal Skeleton Loading UI/UX (Shimmer + Progress Bar + Progressive Image Reveal)

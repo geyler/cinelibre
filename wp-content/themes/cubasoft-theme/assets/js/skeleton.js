@@ -209,7 +209,8 @@
 	}
 
 	function init() {
-		waitForStylesAndReveal();
+		ensureProgressBar();
+		finishBoot();
 		scanImages();
 		initImageObserver();
 		initNavigationFeedback();
