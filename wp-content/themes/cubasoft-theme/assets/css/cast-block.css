@@ -1,0 +1,357 @@
+/* ==========================================================================
+   CineLibre "Reparto" (Cast) Block — 3 Mobile / 4 Tablet / 6 Desktop
+   ========================================================================== */
+.cl-cast-section {
+    margin: 2rem 0;
+}
+
+.cl-cast-heading {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 1.25rem;
+    padding-left: 14px;
+    border-left: 4px solid #1877F2;
+}
+
+.cl-cast-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem 0.75rem;
+}
+
+@media (min-width: 640px) {
+    .cl-cast-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.25rem 1rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .cl-cast-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 1.25rem 1rem;
+    }
+}
+
+.cl-cast-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none !important;
+    color: #0f172a;
+    transition: transform 180ms ease;
+}
+
+.cl-cast-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Round Profile Ring */
+.cl-cast-ring {
+    display: block;
+    width: 100%;
+    max-width: 96px;
+    aspect-ratio: 1 / 1;
+    border-radius: 9999px;
+    padding: 2px;
+    background: #e2e8f0;
+    box-sizing: border-box;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+/* Protagonist Active-Story Gradient Ring */
+.cl-cast-ring--lead {
+    padding: 3px;
+    background: linear-gradient(135deg, #f9ce34 0%, #ee2a7b 52%, #6228d7 100%);
+    box-shadow: 0 4px 14px rgba(238, 42, 123, 0.28);
+}
+
+.cl-cast-card:hover .cl-cast-ring {
+    transform: scale(1.04);
+}
+
+.cl-cast-avatar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 9999px;
+    overflow: hidden;
+    background: #f1f5f9;
+    border: 2.5px solid #ffffff;
+    box-sizing: border-box;
+}
+
+.cl-cast-avatar-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: top center !important;
+    border-radius: 9999px !important;
+    display: block;
+}
+
+.cl-cast-avatar-fallback {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #64748b;
+}
+
+.cl-cast-name {
+    margin: 8px 0 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    font-family: 'Outfit', 'Inter', sans-serif !important;
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    color: #09090b !important;
+    line-height: 1.25 !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.cl-cast-role {
+    margin-top: 2px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #64748b;
+    line-height: 1.25;
+    max-width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.editor-styles-wrapper .cl-cast-role-input {
+    margin-top: 4px;
+    width: 100%;
+    max-width: 120px;
+    padding: 3px 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 11px;
+    text-align: center;
+    color: #334155;
+    background: #f8fafc;
+    box-sizing: border-box;
+}
+
+.editor-styles-wrapper .cl-cast-role-input:focus {
+    outline: none;
+    border-color: #1877F2;
+    background: #ffffff;
+}
+
+.editor-styles-wrapper .cl-cast-avatar-btn {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    max-width: 96px;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.editor-styles-wrapper .cl-cast-avatar-edit-badge {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 2px 7px;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.85);
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.editor-styles-wrapper .cl-cast-paste-textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: ui-monospace, monospace;
+    font-size: 12.5px;
+    box-sizing: border-box;
+}
+
+.cl-cast-lead-badge {
+    margin-top: 3px;
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #fdf2f8 0%, #f5f3ff 100%);
+    border: 1px solid #f5d0fe;
+    color: #be185d;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+/* ==========================================================================
+   Light Gutenberg Editor UI for Reparto Block
+   ========================================================================== */
+.editor-styles-wrapper .cl-cast-editor-wrap {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.editor-styles-wrapper .cl-cast-editor-title {
+    margin: 0 0 12px !important;
+    font-size: 1.15rem !important;
+    border: 0 !important;
+    padding: 0 !important;
+}
+
+.editor-styles-wrapper .cl-cast-item-actions {
+    display: flex;
+    gap: 3px;
+    margin-top: 6px;
+}
+
+.editor-styles-wrapper .cl-cast-item-actions .components-button {
+    min-width: 24px;
+    height: 24px;
+    padding: 0 5px;
+    font-size: 11px;
+}
+
+.editor-styles-wrapper .cl-cast-picker {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.editor-styles-wrapper .cl-cast-picker-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.editor-styles-wrapper .cl-cast-search-input {
+    flex: 1 1 220px;
+    padding: 8px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9999px;
+    font-size: 0.88rem;
+    outline: none;
+}
+
+.editor-styles-wrapper .cl-cast-search-input:focus {
+    border-color: #1877F2;
+}
+
+.editor-styles-wrapper .cl-cast-create-box {
+    margin-top: 12px;
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+.editor-styles-wrapper .cl-cast-create-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.editor-styles-wrapper .cl-cast-photo-picker {
+    width: 52px;
+    height: 52px;
+    border-radius: 9999px;
+    border: 2px dashed #94a3b8;
+    background: #ffffff;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.editor-styles-wrapper .cl-cast-photo-picker img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.editor-styles-wrapper .cl-cast-create-input {
+    flex: 1 1 180px;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.88rem;
+}
+
+.editor-styles-wrapper .cl-cast-results {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.editor-styles-wrapper .cl-cast-result-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 10px 4px 4px;
+    border-radius: 9999px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+.editor-styles-wrapper .cl-cast-result-pill:hover:not(:disabled) {
+    border-color: #1877F2;
+    background: #E7F3FF;
+}
+
+.editor-styles-wrapper .cl-cast-result-pill.is-added {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.editor-styles-wrapper .cl-cast-result-pill img,
+.editor-styles-wrapper .cl-cast-mini-fallback {
+    width: 26px;
+    height: 26px;
+    border-radius: 9999px;
+    object-fit: cover;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #e2e8f0;
+    font-size: 11px;
+}
+
+.editor-styles-wrapper .cl-cast-result-plus {
+    color: #1877F2;
+    font-weight: 800;
+}
+
+.editor-styles-wrapper .cl-cast-empty-hint {
+    font-size: 0.84rem;
+    color: #64748b;
+    margin: 4px 0 0;
+}

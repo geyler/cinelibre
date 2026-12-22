@@ -1,0 +1,2014 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Affiliate theme 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hostinger-"
+"affiliate-theme\n"
+"Last-Translator: Mohamed Doukkali\n"
+"Language-Team: Arabic\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-16T13:05:35+00:00\n"
+"PO-Revision-Date: 2025-04-29 10:09+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-affiliate-theme\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100 >= 3 "
+"&& n%100<=10 ? 3 : n%100 >= 11 && n%100<=99 ? 4 : 5;\n"
+"X-Loco-Version: 2.7.2; wp-6.8"
+
+#: inc/woocommerce-filters.php:307
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d عنصر"
+msgstr[1] "عنصر واحد"
+msgstr[2] "عنصران"
+msgstr[3] "%d عناصر"
+msgstr[4] "%d عنصرا"
+msgstr[5] "%d عناصر"
+
+#: template-parts/header/header-default.php:57
+#: template-parts/header/header-jumbotron.php:28
+msgid "404: Page Not Found"
+msgstr "404: لم يتم العثور على الصفحة"
+
+#: inc/customizer-parts/customizer-control.php:51
+msgid "Accept"
+msgstr "قبول"
+
+#: inc/customizer-parts/customizer-control.php:117
+msgid "Accessibility Options"
+msgstr "خيارات إمكانية الوصول"
+
+#: inc/customizer-parts/customizer-gdpr.php:91
+msgid "Activate"
+msgstr "تفعيل"
+
+#: inc/meta-box.php:68
+msgid "Activate / Deactivate layout"
+msgstr "تفعيل/إلغاء التخطيط"
+
+#: inc/customizer-parts/customizer-toc.php:69
+msgid "Activate on"
+msgstr "تنشيط على"
+
+#: inc/meta-box.php:154
+msgid "Add Custom Code"
+msgstr "إضافة رمز مخصص"
+
+#: inc/meta-box.php:165
+msgid "Add Footer Code"
+msgstr "إضافة رمز التذييل"
+
+#: inc/meta-box.php:159
+msgid "Add Header Code"
+msgstr "إضافة رمز الترويسة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:58
+msgid "Add various elements with fully customisable links, images and titles."
+msgstr "أضف عناصر متنوعة مع روابط وصور وعناوين قابلة للتخصيص بالكامل."
+
+#: functions.php:161 functions.php:170 functions.php:180 functions.php:190
+#: functions.php:199 functions.php:208 functions.php:217 functions.php:226
+#: functions.php:235 functions.php:244 functions.php:254 functions.php:264
+msgid "Add widgets here."
+msgstr "أضف الأدوات هنا."
+
+#: inc/customizer-parts/customizer-advertisment.php:15
+msgid "Adsense and Analytics"
+msgstr "الإعلانات والتحليلات"
+
+#: inc/customizer-parts/customizer-control.php:476
+msgid "Adsense Code"
+msgstr "رمز إعلانات Adsense"
+
+#: inc/meta-box.php:114
+#| msgid "Advertisment"
+msgid "Advertisement"
+msgstr "الإعلانات"
+
+#: inc/customizer-parts/customizer-advertisment.php:87
+msgid "After Archive"
+msgstr "بعد الأرشيف"
+
+#: inc/customizer-parts/customizer-advertisment.php:91
+msgid "After Archive Mobile"
+msgstr "بعد الأرشيف المحمول"
+
+#: inc/customizer-parts/customizer-social.php:61
+#: inc/customizer-parts/customizer-toc.php:123
+msgid "After Content"
+msgstr "بعد المحتوى"
+
+#: inc/customizer-parts/customizer-advertisment.php:88
+msgid "After Description Archive"
+msgstr "بعد أرشيف الوصف"
+
+#: inc/customizer-parts/customizer-advertisment.php:92
+msgid "After Description Archive Mobile"
+msgstr "بعد وصف أرشيف الهاتف المحمول"
+
+#: inc/customizer-parts/customizer-advertisment.php:86
+msgid "After Featured Archive"
+msgstr "بعد الأرشيف المميز"
+
+#: inc/customizer-parts/customizer-advertisment.php:90
+msgid "After Featured Archive Mobile"
+msgstr "بعد الأرشيف المميز للجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:68
+msgid "After Featured Home"
+msgstr "بعد الصفحة الرئيسية المميزة"
+
+#: inc/customizer-parts/customizer-advertisment.php:71
+msgid "After Featured Home Mobile"
+msgstr "بعد الصفحة الرئيسية المميّزة للجوال"
+
+#: inc/customizer-parts/customizer-toc.php:121
+msgid "After First \"h2\""
+msgstr "بعد أول \"h2\""
+
+#: inc/customizer-parts/customizer-advertisment.php:69
+msgid "After Home"
+msgstr "بعد الصفحة الرئيسية"
+
+#: inc/customizer-parts/customizer-advertisment.php:72
+msgid "After Home Mobile"
+msgstr "بعد الصفحة الرئيسية للجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:81
+msgid "After Page Content"
+msgstr "بعد محتوى الصفحة"
+
+#: inc/customizer-parts/customizer-advertisment.php:84
+msgid "After Page Content Mobile"
+msgstr "بعد محتوى صفحة الجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:75
+msgid "After Single Content"
+msgstr "بعد المحتوى الفردي"
+
+#: inc/customizer-parts/customizer-advertisment.php:78
+msgid "After Single Content Mobile"
+msgstr "بعد المحتوى الفردي للجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:133
+msgid "Alignment"
+msgstr "المحاذاة"
+
+#: inc/customizer-parts/customizer-social.php:234
+#: inc/customizer-parts/customizer-social.php:278
+#: inc/customizer-parts/customizer-social.php:323
+#: inc/customizer-parts/customizer-social.php:368
+msgid "All devices"
+msgstr "جميع الأجهزة"
+
+#: inc/customizer-parts/customizer-toc.php:97
+msgid "Allow user to change visibility"
+msgstr "السماح للمستخدم بتغيير الرؤية"
+
+#: inc/customizer-parts/customizer-advertisment.php:21
+msgid "Analytics and Adsense codes"
+msgstr "أكواد التحليلات و Adsense"
+
+#: inc/customizer-parts/customizer-control.php:464
+msgid "Analytics Code"
+msgstr "كود التحليلات"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:103
+msgid "Anchor Text"
+msgstr "نص الرابط"
+
+#: inc/customizer-parts/customizer-gdpr.php:166
+msgid "Appearance editor"
+msgstr "محرر المظهر"
+
+#: inc/customizer-parts/customizer-advertisment.php:41
+msgid "Archive Ads"
+msgstr "أرشيف الإعلانات"
+
+#: inc/customizer-parts/customizer-advertisment.php:61
+msgid "Archive Mobile Ads"
+msgstr "أرشيف إعلانات الجوال"
+
+#: inc/customizer-parts/customizer-social.php:27
+msgid "Archives"
+msgstr "الأرشيف"
+
+#: functions.php:206
+msgid "Archives Sidebar"
+msgstr "أرشيف الشريط الجانبي"
+
+#: inc/customizer-parts/customizer-toc.php:55
+msgid "Auto insert for the following content types"
+msgstr "الإدراج التلقائي لأنواع المحتوى التالية"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:115
+msgid "Background Color"
+msgstr "لون الخلفية"
+
+#: inc/customizer-parts/customizer-advertisment.php:85
+msgid "Before Archive"
+msgstr "قبل الأرشيف"
+
+#: inc/customizer-parts/customizer-advertisment.php:89
+msgid "Before Archive Mobile"
+msgstr "قبل أرشيف الجوال"
+
+#: inc/customizer-parts/customizer-social.php:55
+#: inc/customizer-parts/customizer-toc.php:122
+msgid "Before Content"
+msgstr "قبل المحتوى"
+
+#: inc/customizer-parts/customizer-toc.php:120
+msgid "Before First \"h2\""
+msgstr "قبل أول \"h2\""
+
+#: inc/customizer-parts/customizer-advertisment.php:67
+msgid "Before Home"
+msgstr "قبل الصفحة الرئيسية"
+
+#: inc/customizer-parts/customizer-advertisment.php:70
+msgid "Before Home Mobile"
+msgstr "قبل الصفحة الرئيسية للجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:79
+msgid "Before Page Content"
+msgstr "قبل محتوى الصفحة"
+
+#: inc/customizer-parts/customizer-advertisment.php:82
+msgid "Before Page Content Mobile"
+msgstr "قبل محتوى الصفحة للجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:73
+msgid "Before Single Content"
+msgstr "قبل المحتوى الفردي"
+
+#: inc/customizer-parts/customizer-advertisment.php:76
+msgid "Before Single Content Mobile"
+msgstr "قبل المحتوى الفردي للجوال"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1115
+msgid "Blank"
+msgstr "فارغة"
+
+#: inc/customizer-parts/customizer-gdpr.php:218
+msgid "Block browsing"
+msgstr "حظر التصفح"
+
+#: inc/customizer-parts/customizer-toc.php:142
+msgid "Bulleted list"
+msgstr "قائمة نقطية"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1197
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1551
+msgid "Button"
+msgstr "الزر"
+
+#: inc/template-tags.php:156
+msgid "by %s"
+msgstr "بواسطة %s"
+
+#: inc/wpgallery.php:242
+msgid "Caption"
+msgstr "صورة توضيحية"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:39
+msgid "Categories"
+msgstr "الفئات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:881
+msgid "Categories: "
+msgstr "الفئات:"
+
+#: inc/meta-box.php:108
+msgid "Category"
+msgstr "الفئة"
+
+#: inc/customizer-parts/customizer-advertisment.php:137
+msgid "Center"
+msgstr ""
+"المنتصف\n"
+
+#: inc/customizer-parts/customizer-gdpr.php:238
+msgid "Centered"
+msgstr "التمركز"
+
+#: inc/customizer-parts/customizer-gdpr.php:379
+msgid "Change codes"
+msgstr "تغيير الرموز"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:177
+msgid "Choose which type of cluster you want to create"
+msgstr "اختر نوع التكتل الذي تريد إنشاءه"
+
+#: inc/customizer-parts/ei/control.php:13
+msgid ""
+"Click the button below to export the customization settings for this theme."
+msgstr "انقر على الزر أدناه لإصدار إعدادات تخصيص هذا القالب."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:346
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1573
+msgid "Cluster"
+msgstr "التكتّل"
+
+#: inc/customizer-parts/customizer-control.php:584
+msgid "Cluster Image Height"
+msgstr "ارتفاع صورة التكتل"
+
+#: inc/customizer-parts/customizer-control.php:571
+msgid "Cluster Image Width"
+msgstr "عرض صورة التكتل"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:109
+msgid "Color Settings"
+msgstr "إعدادات الألوان"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:964
+msgid "Columns"
+msgstr "الأعمدة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1041
+msgid "Comment Count Asc"
+msgstr "عدد التعليقات تصاعديا"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1037
+msgid "Comment Count Desc"
+msgstr "عدد التعليقات تنازليا"
+
+#: comments.php:45
+msgid "Comment navigation"
+msgstr "تصفح التعليقات"
+
+#: comments.php:32
+msgid "Comments (%1$s)"
+msgstr "التعليقات (%1$s)"
+
+#: comments.php:19
+msgid "Comments are closed."
+msgstr "التعليقات مغلقة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:306
+msgid "Complete"
+msgstr "مكتمل"
+
+#: inc/customizer-parts/customizer-control.php:362
+msgid "Container Width"
+msgstr "عرض الحاوية"
+
+#: functions.php:252
+msgid "Content 404"
+msgstr "محتوى 404"
+
+#: inc/customizer-parts/customizer-control.php:376
+msgid "Content-Sidebar Relation"
+msgstr "العلاقة بين المحتوى والشريط الجانبي"
+
+#: inc/customizer-parts/customizer-gdpr.php:160
+msgid "Cookie Options (GDPR)"
+msgstr "خيارات ملفات تعريف الارتباط (GDPR)"
+
+#: inc/customizer-parts/customizer-gdpr.php:323
+msgid "Cookie Policy URL"
+msgstr "رابط سياسة ملفات تعريف الارتباط"
+
+#: inc/customizer-parts/customizer-control.php:47
+msgid "Cookie settings"
+msgstr "إعدادات ملفات تعريف الارتباط"
+
+#: inc/customizer-parts/customizer-gdpr.php:270
+msgid "Cookie warning message"
+msgstr "رسالة تحذير من ملفات تعريف الارتباط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1275
+msgid "Current Source"
+msgstr "المصدر الحالي"
+
+#: inc/meta-box.php:62
+msgid "Custom Sidebar"
+msgstr "شريط جانبي مخصص"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:57
+msgid "Customisable links"
+msgstr "روابط قابلة للتخصيص"
+
+#: inc/customizer-parts/customizer-toc.php:85
+msgid "Customize the Table of Content"
+msgstr "تخصيص جدول المحتويات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1059
+msgid "Decription"
+msgstr "الوصف"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1063
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1111
+msgid "Default"
+msgstr "افتراضي"
+
+#: inc/customizer-parts/customizer-performance.php:241
+msgid "Default Prefetch URLs"
+msgstr "عناوين URL الافتراضية للجلب المسبق"
+
+#: inc/woocommerce-filters.php:66 inc/woocommerce-filters.php:84
+msgid "Detailed category info to appear below the product list"
+msgstr "معلومات الفئة التفصيلية أسفل قائمة المنتجات"
+
+#: inc/woocommerce-filters.php:64 inc/woocommerce-filters.php:80
+msgid "Details"
+msgstr "التفاصيل"
+
+#: inc/customizer-parts/customizer-social.php:229
+#: inc/customizer-parts/customizer-social.php:273
+#: inc/customizer-parts/customizer-social.php:318
+#: inc/customizer-parts/customizer-social.php:363
+msgid "Device Selector"
+msgstr "محدد الجهاز"
+
+#: inc/customizer-parts/customizer-control.php:639
+msgid "Disable menu navigation by keyboard"
+msgstr "تعطيل التنقل في القائمة عن طريق لوحة المفاتيح"
+
+#: inc/customizer-parts/customizer-control.php:630
+msgid "Disable underline on links"
+msgstr "تعطيل تسطير الروابط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1576
+msgid "Display a grid of clusters from a variety of sources."
+msgstr "عرض شبكة التكتلات من خلال مجموعة متنوعة من المصادر."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:281
+msgid "Display different clusters"
+msgstr "عرض تكتلات مختلفة"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:148
+msgid "Display post date?"
+msgstr "عرض تاريخ النشر؟"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:153
+msgid "Display thumbnail?"
+msgstr "عرض الصورة المصغرة؟"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:288
+msgid "Displaying "
+msgstr "عرض"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:50
+msgid "Displays all pages that have the Pillar page option."
+msgstr "عرض كل الصفحات التي تحتوي على خيار عمود الصفحة."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:330
+msgid "Done"
+msgstr "تم"
+
+#: inc/customizer-parts/ei/control.php:28
+msgid "Download and import image files?"
+msgstr "تصدير و تنزيل ملفات الصور؟"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1234
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1267
+msgid "Edit"
+msgstr "تعديل"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:411
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:507
+msgid "Edit image"
+msgstr "تعديل الصورة"
+
+#: inc/customizer-parts/customizer-social.php:334
+msgid "Enable After Content Social"
+msgstr "تمكين بعد المحتوى الاجتماعي"
+
+#: inc/customizer-parts/customizer-social.php:289
+msgid "Enable Before Content Social"
+msgstr "تمكين قبل المحتوى الاجتماعي"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1546
+msgid "Enable Button"
+msgstr "زر التمكين"
+
+#: inc/customizer-parts/customizer-gdpr.php:205
+msgid "Enable cookies "
+msgstr "تمكين ملفات تعريف الارتباط"
+
+#: inc/customizer-parts/customizer-social.php:222
+#: inc/customizer-parts/customizer-social.php:266
+#: inc/customizer-parts/customizer-social.php:311
+#: inc/customizer-parts/customizer-social.php:356
+msgid "Enable Count"
+msgstr "تمكين العد"
+
+#: inc/customizer-parts/customizer-social.php:200
+msgid "Enable Fixed Bottom Social"
+msgstr "تمكين Fixed Bottom Social"
+
+#: inc/customizer-parts/customizer-social.php:245
+msgid "Enable Fixed Side Social"
+msgstr "تمكين Fixed Side Social"
+
+#: inc/customizer-parts/customizer-performance.php:227
+msgid "Enable Quicklink"
+msgstr "تمكين الرابط السريع"
+
+#: inc/customizer-parts/customizer-export-import.php:166
+#: inc/customizer-parts/customizer-export-import.php:170
+msgid ""
+"Error importing settings! Please check that you uploaded a customizer export "
+"file."
+msgstr ""
+"خطأ في استيراد الإعدادات! يرجى التحقق من أنك قمت بتحميل ملف تصدير أداة "
+"التخصيص."
+
+#: inc/customizer-parts/customizer-export-import.php:154
+msgid "Error importing settings! Please try again."
+msgstr "خطأ في استيراد الإعدادات! يرجى المحاولة مرة أخرى."
+
+#: inc/customizer-parts/customizer-export-import.php:174
+msgid ""
+"Error importing settings! The settings you uploaded are not for the current "
+"theme."
+msgstr ""
+"خطأ في استيراد الإعدادات! الإعدادات التي قمت بتحميلها ليست للقالب الحالي."
+
+#: inc/customizer-parts/customizer-control.php:536
+msgid "Excerpt Length"
+msgstr "طول المقتطفات"
+
+#: inc/customizer-parts/customizer-performance.php:195
+msgid "Exclude jQuery on Fix Render Blocking"
+msgstr "استبعاد jQuery على إصلاح حظر التقديم في الإصلاح"
+
+#: inc/customizer-parts/ei/control.php:10
+#: inc/customizer-parts/ei/control.php:15
+msgid "Export"
+msgstr "تصدير"
+
+#: inc/customizer-parts/customizer-export-import.php:54
+msgid "Export/Import"
+msgstr "تصدير/استيراد"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1182
+msgid "Featured"
+msgstr "مميز"
+
+#: inc/meta-box.php:194
+msgid "File Optimization"
+msgstr "تحسين الملفات"
+
+#: inc/customizer-parts/customizer-performance.php:157
+msgid "Fix Render Blocking"
+msgstr "إصلاح حجب العرض"
+
+#: inc/customizer-parts/customizer-performance.php:169
+msgid "Fix Render Blocking CSS"
+msgstr "CSS إصلاح حجب العرض"
+
+#: inc/customizer-parts/customizer-performance.php:182
+msgid "Fix Render Blocking JS"
+msgstr "JS إصلاح حظر التقديم"
+
+#: inc/customizer-parts/customizer-social.php:43
+msgid "Fixed Bottom"
+msgstr "قاع ثابت"
+
+#: inc/customizer-parts/customizer-social.php:49
+msgid "Fixed Side"
+msgstr "جانب ثابت"
+
+#: inc/customizer-parts/customizer-advertisment.php:149
+msgid "Fluid (100%)"
+msgstr "مرن (100%)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1089
+msgid "Follow"
+msgstr "اتبع"
+
+#: inc/customizer-parts/customizer-gdpr.php:239 inc/meta-box.php:79
+msgid "Footer"
+msgstr "تذييل"
+
+#: functions.php:215
+msgid "Footer Widget Area 1"
+msgstr "منطقة أداة التذييل 1"
+
+#: functions.php:224
+msgid "Footer Widget Area 2"
+msgstr "منطقة أداة التذييل 2"
+
+#: functions.php:233
+msgid "Footer Widget Area 3"
+msgstr "منطقة أداة التذييل 3"
+
+#: functions.php:242
+msgid "Footer Widget Area 4"
+msgstr "منطقة أداة التذييل 4"
+
+#: inc/meta-box.php:176
+msgid "Force GDPR for code above"
+msgstr "فرض القانون العام لحماية البيانات العامة (GDPR) للرمز أعلاه"
+
+#: inc/customizer-parts/customizer-toc.php:149
+msgid "Format"
+msgstr "التنسيق"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1153
+msgid "Full"
+msgstr "كامل"
+
+#: inc/customizer-parts/customizer-control.php:57
+#: inc/customizer-parts/customizer-gdpr.php:176 inc/meta-box.php:185
+msgid "Functionality Cookies"
+msgstr "ملفات تعريف الارتباط الوظيفية"
+
+#: inc/meta-box.php:182
+msgid "GDPR type of code above"
+msgstr "نوع كود اللائحة العامة لحماية البيانات أعلاه"
+
+#: inc/customizer-parts/customizer-advertisment.php:154
+msgid "Half Page (300 x 600)"
+msgstr "نصف صفحة (300 × 600)"
+
+#: inc/meta-box.php:73
+msgid "Header"
+msgstr "ترويسة"
+
+#: inc/customizer-parts/customizer-toc.php:172
+msgid "Headers"
+msgstr "ترويسات"
+
+#. translators: %s: heading level e.g: "1", "2", "3"
+#: inc/gutenberg/assets/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/src/headings/components/heading-toolbar.jsx:18
+msgid "Heading %d"
+msgstr "عنوان %d"
+
+#: inc/customizer-parts/customizer-advertisment.php:199
+msgid "Heading H2"
+msgstr "العنوان H2"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:81
+msgid "Heading Settings"
+msgstr "إعدادات العنوان"
+
+#: inc/customizer-parts/customizer-toc.php:109
+msgid "Hide initially"
+msgstr "إخفاء في البداية"
+
+#: inc/customizer-parts/customizer-social.php:28
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+#: inc/customizer-parts/customizer-advertisment.php:26
+msgid "Home Ads"
+msgstr "الإعلانات الرئيسية"
+
+#: inc/customizer-parts/customizer-advertisment.php:46
+msgid "Home Mobile Ads"
+msgstr "إعلانات الجوال الرئيسية"
+
+#: inc/customizer-parts/customizer-woocommerce.php:85
+msgid "Home Section"
+msgstr "القسم الرئيسي"
+
+#. Author of the theme
+#: style.css inc/gutenberg/gutenberg.php:57
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#. Theme Name of the theme
+#. Description of the theme
+#: style.css
+msgid "Hostinger Affiliate"
+msgstr "برنامج الإحالة مع Hostinger"
+
+#: inc/back-compat.php:25 inc/back-compat.php:31 inc/back-compat.php:39
+msgid ""
+"Hostinger affiliate theme requires at least WordPress version 4.7. You are "
+"running version %s. Please upgrade and try again."
+msgstr ""
+"يتطلب قالب برنامج الإحالة مع Hostinger الإصدار 4.7 من ووردبريس على الأقل. "
+"لكنك إصدارك الحالي %s. يرجى الترقية والمحاولة مرة أخرى."
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://hostinger.com/"
+msgstr "https://hostinger.com/"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1001
+msgid "ID Asc"
+msgstr "ID Asc"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:997
+msgid "ID Desc"
+msgstr "ID Desc"
+
+#: inc/customizer-parts/customizer-social.php:230
+#: inc/customizer-parts/customizer-social.php:274
+#: inc/customizer-parts/customizer-social.php:319
+#: inc/customizer-parts/customizer-social.php:364
+msgid "If you have a cache plugin, maybe you should refresh cache."
+msgstr ""
+"إذا كان لديك إضافة ذاكرة التخزين المؤقت، فربما يجب عليك تحديث ذاكرة التخزين "
+"المؤقت."
+
+#: inc/customizer-parts/customizer-toc.php:41
+msgid ""
+"If you would like to fully customise the position of the table of contents, "
+"you can use the <code>[orbital_toc]</code> shortcode by placing it at the "
+"desired position of your post, page or custom post type. This method allows "
+"you to generate the table of contents overwriting the selected option in "
+"<code>Position</code>."
+msgstr ""
+"إذا أردت تخصيص موضع جدول المحتويات بالكامل، فيمكنك استخدام الكود المختصر "
+"<code>[orbital_toc]</code> عبر وضعه في الموضع المطلوب في مقالتك أو صفحتك أو "
+"نوع المقالة المخصصة. تتيح لك هذه الطريقة إنشاء جدول المحتويات بالكتابة فوق "
+"الخيار المحدد في <code>Position</code>."
+
+#: inc/customizer-parts/ei/control.php:20
+#: inc/customizer-parts/ei/control.php:33
+msgid "Import"
+msgstr "استيراد"
+
+#: inc/woocommerce-filters.php:220
+msgid "In Stock"
+msgstr "متوفر في المخزون"
+
+#: inc/customizer-parts/customizer-toc.php:179 inc/toc.php:169
+msgid "Index"
+msgstr "الفهرس"
+
+#: inc/customizer-parts/customizer-control.php:469
+msgid "Insert Analytics Code with script tag"
+msgstr "إدراج رمز التحليلات مع علامة النص البرمجي"
+
+#: inc/customizer-parts/customizer-control.php:481
+msgid "Insert the Adsense code with the script tag"
+msgstr "أدخل رمز Adsense مع علامة النص البرمجي"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:24
+msgid ""
+"Introduce new sections and organize content to help visitors (and search "
+"engines) understand the structure of your content."
+msgstr ""
+"قدِّم أقسامًا جديدة ونظِّم المحتوى لمساعدة الزائرين (ومحركات البحث) على فهم "
+"بنية المحتوى الخاص بك."
+
+#: inc/customizer-parts/customizer-control.php:572
+#: inc/customizer-parts/customizer-control.php:585
+#: inc/customizer-parts/customizer-performance.php:210
+msgid "It is necessary to regenerate all miniatures"
+msgstr "من الضروري تجديد جميع الصور المصغّرة"
+
+#: template-parts/none/content-none.php:15
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr "يبدو أنه تعذّر علينا العثور على ما تبحث عنه. ربما يساعدك البحث."
+
+#: inc/customizer-parts/customizer-gdpr.php:135
+#: inc/customizer-parts/customizer-gdpr.php:374
+msgid "Javascript codes"
+msgstr "أكواد جافا سكريبت"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1149
+msgid "Large"
+msgstr "كبير"
+
+#: inc/customizer-parts/customizer-advertisment.php:152
+msgid "Large Rectangle (360 x 280)"
+msgstr "مستطيل كبير (360 × 280)"
+
+#: functions.php:118
+msgid "Lasts Posts"
+msgstr "آخر المشاركات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1208
+msgid "Layout"
+msgstr "التصميم"
+
+#: inc/customizer-parts/customizer-control.php:87
+msgid "Layout Settings"
+msgstr "إعدادات التخطيط"
+
+#: inc/customizer-parts/customizer-performance.php:208
+msgid "Lazy Load (Experimental)"
+msgstr "لايزي لوود (تجريبي)"
+
+#: inc/customizer-parts/customizer-advertisment.php:153
+msgid "Leaderboard (728 x 90)"
+msgstr "لوحة المتصدرين (728 × 90)"
+
+#: inc/customizer-parts/customizer-advertisment.php:138
+#: inc/customizer-parts/customizer-gdpr.php:256
+#: inc/customizer-parts/customizer-woocommerce.php:48
+msgid "Left"
+msgstr "يسار"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:82
+msgid "Level"
+msgstr "مستوى"
+
+#: inc/customizer-parts/customizer-control.php:332
+msgid "Link Color"
+msgstr "لون الرابط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1514
+msgid "Link Settings"
+msgstr "إعدادات الرابط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1085
+msgid "Links"
+msgstr "الروابط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:156
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:134
+msgid "Loading"
+msgstr "التحميل"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:706
+msgid "Loading Clusters"
+msgstr "مجموعات التحميل"
+
+#: inc/customizer-parts/customizer-control.php:105
+msgid "Loops Settings"
+msgstr "إعدادات الحلقات"
+
+#: inc/wpgallery.php:234
+msgid "Masonry"
+msgstr "بناء"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1141
+msgid "Medium"
+msgstr "متوسط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1145
+msgid "Medium Large"
+msgstr "متوسط كبير"
+
+#: inc/customizer-parts/customizer-advertisment.php:151
+msgid "Medium Rectangle (336 x 280)"
+msgstr "مستطيل متوسط (336 × 280)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1033
+msgid "Menu Order Asc"
+msgstr "ترتيب القائمة تصاعديا"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1029
+msgid "Menu Order Desc"
+msgstr "ترتيب القائمة تنازليا"
+
+#: inc/meta-box.php:102
+msgid "Meta"
+msgstr "ميتا"
+
+#: inc/customizer-parts/customizer-advertisment.php:205
+msgid "Middle After Number"
+msgstr "المنتصف بعد الرقم"
+
+#: inc/customizer-parts/customizer-advertisment.php:194
+msgid "Middle After Tag"
+msgstr "المنتصف بعد وضع العلامة"
+
+#: inc/customizer-parts/customizer-advertisment.php:183
+msgid "Middle Mode"
+msgstr "الوضع الأوسط"
+
+#: inc/customizer-parts/customizer-advertisment.php:80
+msgid "Middle Page Content"
+msgstr "محتوى الصفحة الأوسط"
+
+#: inc/customizer-parts/customizer-advertisment.php:83
+msgid "Middle Page Content Mobile"
+msgstr "محتوى الصفحة الأوسط للجوال"
+
+#: inc/customizer-parts/customizer-advertisment.php:74
+msgid "Middle Single Content"
+msgstr "المحتوى الفردي الأوسط"
+
+#: inc/customizer-parts/customizer-advertisment.php:77
+msgid "Middle Single Content Mobile"
+msgstr "المحتوى الفردي الأوسط للجوال"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:993
+msgid "Modified Date Asc"
+msgstr "التاريخ المعدل تصاعديا"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:989
+msgid "Modified Date Desc"
+msgstr "التاريخ المعدل تنازليا"
+
+#: inc/meta-box.php:51
+msgid "Modify appearance"
+msgstr "تعديل المظهر"
+
+#: inc/customizer-parts/customizer-control.php:341
+msgid "Navbar Background Color"
+msgstr "لون خلفية شريط التنقل"
+
+#: inc/customizer-parts/customizer-control.php:350
+msgid "Navbar Link Color"
+msgstr "لون رابط شريط التنقل"
+
+#: inc/customizer-parts/customizer-control.php:411
+msgid "Navbar Search"
+msgstr "بحث في شريط التنقل"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:981
+msgid "New First"
+msgstr "الأحدث أولا"
+
+#: functions.php:197
+#| msgid "No advertisment Sidebar"
+msgid "No advertisement Sidebar"
+msgstr "لا يوجد شريط جانبي للإعلانات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:160
+msgid "No categories found"
+msgstr "لم يتم العثور على أي فئات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1093
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1536
+msgid "No Follow"
+msgstr "لا تتبع"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:429
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:525
+msgid "No image"
+msgstr "لا توجد صورة"
+
+#: inc/customizer-parts/customizer-toc.php:143
+msgid "No numbers or bullet point"
+msgstr "لا توجد أرقام أو نقاط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:198
+msgid "No pages found"
+msgstr "لم يتم العثور على صفحات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:713
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:197
+msgid "No posts found"
+msgstr "لم يتم العثور على أي منشورات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:138
+msgid "No tags found"
+msgstr "لم يتم العثور على علامات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1071
+msgid "None"
+msgstr "لا يوجد"
+
+#: template-parts/none/content-none.php:5
+msgid "Nothing Found"
+msgstr "لم يتم العثور على شيء"
+
+#: inc/customizer-parts/customizer-control.php:550
+msgid "Number of columns"
+msgstr "عدد الأعمدة"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:142
+msgid "Number of posts to show:"
+msgstr "عدد المشاركات المراد عرضها:"
+
+#: inc/customizer-parts/customizer-woocommerce.php:102
+msgid "Number of products"
+msgstr "عدد المنتجات"
+
+#: inc/customizer-parts/customizer-toc.php:141
+msgid "Numbered list"
+msgstr "قائمة مرقمة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:985
+msgid "Old First"
+msgstr "الأقدم أولا"
+
+#: inc/customizer-parts/customizer-performance.php:152
+msgid ""
+"One domain per line. Format //example.com \n"
+"Ex. //fonts.googleapis.com"
+msgstr ""
+"دومين واحد لكل سطر. التنسيق //example.com\n"
+"مثلا //fonts.googleapis.com"
+
+#: inc/customizer-parts/customizer-performance.php:245
+msgid "One per line"
+msgstr "واحد لكل سطر"
+
+#: inc/customizer-parts/customizer-performance.php:30
+msgid ""
+"One per line \n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"واحد لكل سطر\n"
+"على سبيل المثال https://example.com/font.woff2"
+
+#: inc/customizer-parts/customizer-performance.php:90
+msgid ""
+"One per line \n"
+"Ex. https://example.com/image.jpg"
+msgstr ""
+"واحد لكل سطر\n"
+"على سبيل المثال https://example.com/image.jpg"
+
+#: inc/customizer-parts/customizer-performance.php:70
+msgid ""
+"One per line \n"
+"Ex. https://example.com/script.css"
+msgstr ""
+"واحد لكل سطر\n"
+"على سبيل المثال https://example.com/script.css"
+
+#: inc/customizer-parts/customizer-performance.php:50
+msgid ""
+"One per line \n"
+"Ex. https://example.com/style.css"
+msgstr ""
+"واحد لكل سطر\n"
+"على سبيل المثال https://example.com/style.css"
+
+#: inc/customizer-parts/customizer-performance.php:110
+msgid ""
+"One per line \n"
+"Ex. https://example.com/videoembed/"
+msgstr ""
+"واحد لكل سطر\n"
+"على سبيل المثال https://example.com/videoembed/"
+
+#: inc/customizer-parts/customizer-performance.php:131
+msgid ""
+"One url per line\n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"رابط واحد لكل سطر\n"
+"مثال: https://example.com/font.woff2"
+
+#: inc/customizer-parts/customizer-social.php:236
+#: inc/customizer-parts/customizer-social.php:280
+#: inc/customizer-parts/customizer-social.php:325
+#: inc/customizer-parts/customizer-social.php:370
+msgid "Only Desktop"
+msgstr "سطح المكتب فقط"
+
+#: inc/customizer-parts/customizer-social.php:235
+#: inc/customizer-parts/customizer-social.php:279
+#: inc/customizer-parts/customizer-social.php:324
+#: inc/customizer-parts/customizer-social.php:369
+msgid "Only Mobile"
+msgstr "الجوال فقط"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1541
+msgid "Open in new tab"
+msgstr "فتح في علامة تبويب جديدة"
+
+#: inc/meta-box.php:269
+msgid "Option Page"
+msgstr "صفحة الخيارات"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:22
+msgid "Orbital Headings"
+msgstr "العناوين المدارية"
+
+#: inc/customizer-parts/customizer-control.php:420
+msgid "Orbital Menu"
+msgstr "القائمة المدارية"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:23
+msgid "Orbital: Recent Posts"
+msgstr "أوربيتال: المنشورات الأخيرة"
+
+#: inc/customizer-parts/customizer-woocommerce.php:93
+msgid "Order by"
+msgstr "ترتيب حسب"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:977
+msgid "Order Clusters By"
+msgstr "ترتيب المجموعات حسب"
+
+#: inc/customizer-parts/customizer-control.php:69
+#: inc/customizer-parts/customizer-gdpr.php:191 inc/meta-box.php:188
+msgid "Other cookies"
+msgstr "ملفات تعريف الارتباط الأخرى"
+
+#: inc/customizer-parts/customizer-control.php:68
+msgid "Other cookies not covered in the previous points."
+msgstr "ملفات تعريف الارتباط الأخرى غير المشمولة في النقاط السابقة."
+
+#: inc/customizer-parts/customizer-social.php:26
+msgid "Page"
+msgstr "الصفحة"
+
+#: inc/customizer-parts/customizer-advertisment.php:36
+msgid "Page Ads"
+msgstr "إعلانات الصفحات"
+
+#: functions.php:188
+msgid "Page Home Sidebar"
+msgstr "الشريط الجانبي للصفحة الرئيسية"
+
+#: inc/customizer-parts/customizer-advertisment.php:56
+msgid "Page Mobile Ads"
+msgstr "صفحة إعلانات الجوال"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:29
+msgid "Pages"
+msgstr "الصفحات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:247
+msgid "Pages list"
+msgstr "قائمة الصفحات"
+
+#: functions.php:168
+msgid "Pages Sidebar"
+msgstr "الشريط الجانبي للصفحات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:891
+msgid "Pages: "
+msgstr "الصفحات:"
+
+#: inc/customizer-parts/customizer-advertisment.php:198
+msgid "Paragraph"
+msgstr "الفقرة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1025
+msgid "Parent Asc"
+msgstr "الأصل تصاعديا"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1021
+msgid "Parent Desc"
+msgstr "الأصل تنازليا"
+
+#: inc/customizer-parts/customizer-performance.php:9
+msgid "Performance Settings"
+msgstr "إعدادات الأداء"
+
+#. Template Name of the theme
+msgid "Pilar Page"
+msgstr "صفحة الأعمدة"
+
+#: inc/meta-box.php:149
+msgid "Pillar Page"
+msgstr "صفحة العمود"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:49
+msgid "Pillar Pages"
+msgstr "صفحات الأعمدة"
+
+#: functions.php:178
+#| msgid "Pilar Pages Sidebar"
+msgid "Pillar Pages Sidebar"
+msgstr "الشريط الجانبي لصفحات الأعمدة"
+
+#: inc/customizer-parts/customizer-export-import.php:35
+msgid "Please choose a file to import."
+msgstr "الرجاء اختيار ملف لاستيراده."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:316
+msgid "Please select at least one category to display"
+msgstr "يرجى تحديد فئة واحدة على الأقل لعرضها"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:315
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:321
+msgid "Please select at least one page to display"
+msgstr "يرجى تحديد صفحة واحدة على الأقل لعرضها"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:320
+msgid "Please select at least one tag to display"
+msgstr "يرجى تحديد علامة واحدة على الأقل لعرضها"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:314
+msgid "Please select which clusters you'd like to display"
+msgstr "يُرجى تحديد المجموعات التي ترغب في عرضها"
+
+#: inc/customizer-parts/customizer-toc.php:129
+msgid "Position"
+msgstr "المنصب"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:34
+msgid "Post"
+msgstr "المنشور"
+
+#: inc/customizer-parts/customizer-social.php:216
+#: inc/customizer-parts/customizer-social.php:260
+#: inc/customizer-parts/customizer-social.php:305
+#: inc/customizer-parts/customizer-social.php:350
+msgid "Post Types"
+msgstr "أنواع المنشورات"
+
+#: inc/customizer-parts/customizer-social.php:25
+msgid "Posts"
+msgstr "المنشورات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:246
+msgid "Posts list"
+msgstr "قائمة المنشورات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1167
+msgid "Posts per page"
+msgstr "المشاركات في كل صفحة"
+
+#: inc/customizer-parts/customizer-control.php:93
+msgid "Posts Settings"
+msgstr "إعدادات المنشورات"
+
+#: functions.php:159
+msgid "Posts Sidebar"
+msgstr "الشريط الجانبي للمنشورات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:902
+msgid "Posts: "
+msgstr "المنشورات:"
+
+#: inc/customizer-parts/customizer-performance.php:116
+msgid "Preconnect (URL)"
+msgstr "الاتصال المسبق (URL)"
+
+#: inc/customizer-parts/customizer-performance.php:137
+msgid "Prefetch (Domain)"
+msgstr "الجلب المسبق (المجال)"
+
+#: inc/customizer-parts/customizer-performance.php:95
+msgid "Preload Embed (iframes)"
+msgstr "Preload Embed (iframes)"
+
+#: inc/customizer-parts/customizer-performance.php:15
+msgid "Preload Fonts"
+msgstr "التحميل المسبق للخطوط "
+
+#: inc/customizer-parts/customizer-performance.php:75
+msgid "Preload Images"
+msgstr "التحميل المسبق للصور"
+
+#: inc/customizer-parts/customizer-performance.php:55
+msgid "Preload Scripts (JS)"
+msgstr "التحميل المسبق للبرامج النصية (JS)"
+
+#: inc/customizer-parts/customizer-performance.php:35
+msgid "Preload Styles (CSS)"
+msgstr "أنماط التحميل المسبق (CSS)"
+
+#: inc/customizer-parts/customizer-woocommerce.php:66
+msgid "Price"
+msgstr "السعر"
+
+#: functions.php:60
+msgid "Primary Menu"
+msgstr "القائمة الرئيسية"
+
+#: inc/customizer-parts/customizer-woocommerce.php:109
+msgid "Product Quantity"
+msgstr "كمية المنتجات"
+
+#: inc/customizer-parts/customizer-performance.php:215
+msgid "Quick Link"
+msgstr "رابط سريع"
+
+#: inc/customizer-parts/customizer-woocommerce.php:64
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1045
+msgid "Random"
+msgstr "عشوائي"
+
+#: inc/customizer-parts/customizer-control.php:22
+msgid "Read more"
+msgstr "اقرأ المزيد"
+
+#: inc/customizer-parts/customizer-control.php:562
+msgid "Read More Text"
+msgstr "نص \"إقرأ المزيد\""
+
+#: inc/customizer-parts/customizer-control.php:49
+msgid "Read Our Cookie Policy"
+msgstr "اقرأ سياسة ملفات تعريف الارتباط الخاصة بنا"
+
+#: template-parts/none/content-none.php:9
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "هل أنت مستعد لنشر أول مشاركة لك؟ <a href=\"%1$s\">ابدأ هنا</a>."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:34
+msgid "Recent Posts"
+msgstr "أحدث المنشورات"
+
+#: inc/meta-box.php:138 template-parts/single/content-related.php:16
+msgid "Related Posts"
+msgstr "منشورات ذات صلة"
+
+#: inc/customizer-parts/customizer-advertisment.php:16
+msgid ""
+"Remember the limitations and <a rel=\"nofollow\" target=\"_blank\" "
+"href=\"https://support.google.com/adsense/answer/48182\">Google Adsense "
+"policies</a>."
+msgstr ""
+"تذكّر القيود و <a rel=\"nofollow\" target=\"_blank\" href=\"https://support."
+"google.com/adsense/answer/48182\">سياسات Google Adsense</a>."
+
+#: inc/customizer-parts/customizer-performance.php:10
+msgid ""
+"Remember to test each function separately and check the website for errors."
+msgstr ""
+"تذكر أن تختبر كل وظيفة على حدة وتحقق من الموقع الإلكتروني بحثاً عن الأخطاء."
+
+#: inc/customizer-parts/customizer-advertisment.php:139
+#: inc/customizer-parts/customizer-gdpr.php:257
+#: inc/customizer-parts/customizer-woocommerce.php:49
+msgid "Right"
+msgstr "صحيح"
+
+#: inc/customizer-parts/customizer-control.php:46
+msgid "Save settings"
+msgstr "حفظ الإعدادات"
+
+#: inc/customizer-parts/customizer-gdpr.php:350
+msgid "Save settings button"
+msgstr "زر حفظ الإعدادات"
+
+#: inc/customizer-parts/customizer-advertisment.php:188
+msgid "Scroll"
+msgstr "التمرير"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:90
+msgid "Search for categories"
+msgstr "البحث عن الفئات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:113
+msgid "Search for pages to display"
+msgstr "البحث عن صفحات لعرضها"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:113
+msgid "Search for posts to display"
+msgstr "البحث عن منشورات لعرضها"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:70
+msgid "Search for tags"
+msgstr "البحث عن العلامات"
+
+#: searchform.php:14 template-parts/search/content-search-navbar.php:36
+msgid "Search for:"
+msgstr "ابحث عن:"
+
+#: template-parts/header/header-default.php:54
+#: template-parts/header/header-jumbotron.php:25
+msgid "Search results for %s"
+msgstr "نتائج البحث عن %s"
+
+#: inc/customizer-parts/customizer-gdpr.php:120
+msgid "Section description"
+msgstr "وصف القسم"
+
+#: inc/customizer-parts/customizer-gdpr.php:106
+msgid "Section name"
+msgstr "اسم القسم"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:40
+msgid "Select one or more categories"
+msgstr "اختر فئة واحدة أو أكثر"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:30
+msgid "Select one or more pages"
+msgstr "حدد صفحة واحدة أو أكثر"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:35
+msgid "Select one or more post"
+msgstr "اختر وظيفة واحدة أو أكثر"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:45
+msgid "Select one or more tags"
+msgstr "حدد علامة واحدة أو أكثر"
+
+#: inc/customizer-parts/customizer-social.php:209
+#: inc/customizer-parts/customizer-social.php:253
+#: inc/customizer-parts/customizer-social.php:298
+#: inc/customizer-parts/customizer-social.php:343
+msgid "Select Social Networks"
+msgstr "اختر شبكات التواصل الاجتماعي"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:409
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:412
+msgid "Selected pages"
+msgstr "صفحات مختارة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:407
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:410
+msgid "Selected posts"
+msgstr "منشورات مختارة"
+
+#: inc/customizer-parts/customizer-control.php:111
+msgid "SEO Settings"
+msgstr "إعدادات تحسين محركات البحث"
+
+#: inc/customizer-parts/customizer-control.php:50
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: inc/customizer-parts/customizer-woocommerce.php:11
+msgid "Shop configuration "
+msgstr "تهيئة المتجر"
+
+#: functions.php:262
+msgid "Shop Sidebar"
+msgstr "الشريط الجانبي للمتجر"
+
+#: inc/customizer-parts/customizer-control.php:527
+msgid "Show Author"
+msgstr "عرض المؤلف"
+
+#: inc/customizer-parts/customizer-control.php:518
+msgid "Show Category"
+msgstr "عرض الفئة"
+
+#: inc/customizer-parts/customizer-control.php:451
+msgid "Show Category Link"
+msgstr "إظهار رابط الفئة"
+
+#: inc/customizer-parts/customizer-control.php:509
+msgid "Show Date"
+msgstr "تاريخ العرض"
+
+#: inc/customizer-parts/customizer-control.php:500
+msgid "Show Excerpt"
+msgstr "عرض المقتطفات"
+
+#: inc/customizer-parts/customizer-toc.php:162
+msgid "Show H2 / H3"
+msgstr "إظهار H2 / H3"
+
+#: inc/customizer-parts/customizer-toc.php:163
+msgid "Show H2 / H3 / H4"
+msgstr "إظهار H2 / H3 / H4"
+
+#: inc/customizer-parts/customizer-toc.php:164
+msgid "Show H2 / H3 / H4 / H5"
+msgstr "إظهار H2 / H3 / H3 / H4 / H5"
+
+#: inc/customizer-parts/customizer-toc.php:165
+msgid "Show H2 / H3 / H4 / H5 / H6"
+msgstr "إظهار H2 / H3 / H3 / H4 / H5 / H6"
+
+#: inc/customizer-parts/customizer-toc.php:161
+msgid "Show only H2"
+msgstr "عرض H2 فقط"
+
+#: inc/customizer-parts/customizer-control.php:442
+msgid "Show Related Posts"
+msgstr "عرض المنشورات ذات الصلة"
+
+#: inc/customizer-parts/customizer-control.php:433
+#: inc/customizer-parts/customizer-control.php:491
+msgid "Show Thumbnails"
+msgstr "إظهار الصور المصغرة"
+
+#: inc/meta-box.php:85
+msgid "Sidebar"
+msgstr "الشريط الجانبي"
+
+#: inc/customizer-parts/customizer-control.php:392
+msgid "Sidebar Order"
+msgstr "ترتيب الشريط الجانبي"
+
+#: inc/customizer-parts/customizer-advertisment.php:31
+msgid "Single Ads"
+msgstr "إعلانات فردية"
+
+#: inc/customizer-parts/customizer-advertisment.php:51
+msgid "Single Mobile Ads"
+msgstr "إعلانات الجوال الفردية"
+
+#: header.php:28
+msgid "Skip to content"
+msgstr "تخطي إلى المحتوى"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1017
+msgid "Slug Asc"
+msgstr "سبيكة أسك"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1013
+msgid "Slug Desc"
+msgstr "وصف السبيكة"
+
+#: inc/customizer-parts/customizer-advertisment.php:150
+msgid "Small Rectangle (300 x 250)"
+msgstr "مستطيل صغير (300 × 250)"
+
+#: inc/customizer-parts/customizer-social.php:35
+msgid "Social Settings"
+msgstr "الإعدادات الاجتماعية"
+
+#: inc/meta-box.php:126
+msgid "Social Shares"
+msgstr "الأسهم الاجتماعية"
+
+#: template-parts/none/content-none.php:11
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"عذراً، لكن لا شيء يطابق مصطلحات بحثك . يرجى المحاولة مرة أخرى باستخدام "
+"الكلمات المفاتيح المختلفة."
+
+#: inc/customizer-parts/customizer-woocommerce.php:98
+msgid "Sort by…"
+msgstr "فرز حسب.."
+
+#: inc/customizer-parts/customizer-control.php:402
+msgid "Sticky Sidebar"
+msgstr "الشريط الجانبي اللاصق"
+
+#: inc/customizer-parts/customizer-control.php:73
+#: inc/customizer-parts/customizer-gdpr.php:171
+msgid "Strictly necessary cookies"
+msgstr "ملفات تعريف الارتباط الضرورية للغاية"
+
+#: inc/customizer-parts/customizer-advertisment.php:145
+msgid "Style"
+msgstr "النمط"
+
+#: inc/meta-box.php:56
+msgid "Subtitle"
+msgstr "العنوان الفرعي"
+
+#: inc/customizer-parts/customizer-gdpr.php:252
+msgid "Tab position to change preferences"
+msgstr "وضع علامة تبويب لتغيير التفضيلات"
+
+#: inc/customizer-parts/customizer-toc.php:31 inc/meta-box.php:132
+msgid "Table of Content"
+msgstr "جدول المحتويات"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:44
+msgid "Tags"
+msgstr "الوسوم"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:911
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:914
+msgid "Tags: "
+msgstr "العلامات:"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1107
+msgid "Target"
+msgstr "الهدف"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:89
+msgid "Text Alignment"
+msgstr "محاذاة النص"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:120
+msgid "Text Color"
+msgstr "لون النص"
+
+#: inc/customizer-parts/customizer-gdpr.php:284
+msgid "Text of the accept button"
+msgstr "نص زر القبول"
+
+#: inc/customizer-parts/customizer-gdpr.php:297
+msgid "Text of the configuration button"
+msgstr "نص زر التكوين"
+
+#: inc/customizer-parts/customizer-gdpr.php:310
+msgid "Text of the link to the cookies policy"
+msgstr "نص رابط سياسة ملفات تعريف الارتباط"
+
+#: inc/extras.php:273
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr "الوصف غير بارز بشكل افتراضي، ومع ذلك قد تظهره بعض القوالب."
+
+#: inc/customizer-parts/customizer-control.php:72
+msgid ""
+"These cookies are essential to provide you with the services available on "
+"our website and to enable you to use some features of our website. Without "
+"these cookies, we cannot provide some services on our website."
+msgstr ""
+"تُعد ملفات تعريف الارتباط ضرورية لأنها تزوّدك بالخدمات المتاحة على موقعنا "
+"الإلكتروني وتمكنك من استخدام بعض ميزات موقعنا الإلكتروني. دون ملفات تعريف "
+"الارتباط هذه، لا يمكننا تقديم بعض الخدمات على موقعنا الإلكتروني."
+
+#: inc/customizer-parts/customizer-control.php:60
+msgid ""
+"These cookies are used to collect information to analyze traffic and how "
+"users use our website. For example, these cookies may collect data such as "
+"how long you have been browsing our website or which pages you visit, which "
+"helps us to understand how we can improve our website for you. The "
+"information collected with these tracking and performance cookies does not "
+"identify any individual visitor."
+msgstr ""
+"تُستخدم ملفات تعريف الارتباط هذه لجمع المعلومات لتحليل حركة المرور وكيفية "
+"استخدام المستخدمين لموقعنا الإلكتروني. على سبيل المثال، قد تجمع ملفات تعريف "
+"الارتباط هذه بيانات مثل مدة تصفحك لموقعنا الإلكتروني أو الصفحات التي تزورها، "
+"مما يساعدنا على فهم كيفية تحسين موقعنا الإلكتروني من أجلك. لا تحدد المعلومات "
+"التي يتم جمعها من خلال ملفات تعريف الارتباط الخاصة بالتتبع والأداء هذه هوية "
+"أي زائر فردي."
+
+#: inc/customizer-parts/customizer-control.php:56
+msgid ""
+"These cookies are used to provide you with a more personalized experience "
+"and to remember your choices on our website, for example, we may use "
+"functionality cookies to remember your language preferences or your login "
+"details."
+msgstr ""
+"تُستخدَم ملفات تعريف الارتباط لأنها تزوّدك بتجربة أكثر تخصيصًا ولتذكر "
+"اختياراتك على موقعنا الإلكتروني، على سبيل المثال، قد نستخدم ملفات تعريف "
+"الارتباط الوظيفية لتذكر تفضيلات اللغة أو تفاصيل تسجيل دخولك."
+
+#: inc/customizer-parts/customizer-control.php:64
+msgid ""
+"These cookies are used to show you advertisements that may be of interest "
+"based on your browsing habits. These cookies, served by our content and/or "
+"advertising providers, may combine the information they collected from our "
+"website with other information collected by them in connection with your "
+"browser activities across their network of websites. If you choose to opt-"
+"out or disable tracking and advertising cookies, you will still see "
+"advertisements but these may not be of interest to you."
+msgstr ""
+"تُستخدم ملفات تعريف الارتباط هذه لتظهر لك الإعلانات التي قد تكون ذات أهمية "
+"بناءً على عاداتك في التصفح. قد تدمج ملفات تعريف الارتباط هذه، التي يقدمها "
+"مزودو المحتوى و/أو مزودو الإعلانات لدينا، المعلومات التي جمعوها من موقعنا "
+"الإلكتروني مع معلومات أخرى يجمعونها فيما يتعلق بأنشطة متصفحك عبر شبكة "
+"مواقعهم الإلكترونية. إذا اخترت إلغاء الاشتراك أو تعطيل ملفات تعريف الارتباط "
+"الخاصة بالتتبع والإعلانات، فستظل ترى إعلانات ولكنها قد لا تهمك."
+
+#: inc/meta-box.php:120 inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1137
+msgid "Thumbnail"
+msgstr "الصورة المصغرة"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1133
+msgid "Thumbnail Center (default)"
+msgstr "مركز الصور المصغرة (افتراضي)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1129
+msgid "Thumbnail Size"
+msgstr "حجم الصورة المصغرة"
+
+#: inc/customizer-parts/customizer-toc.php:184 inc/meta-box.php:96
+msgid "Title"
+msgstr "العنوان"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1009
+msgid "Title Asc"
+msgstr "العنوان تصاعديا"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1005
+msgid "Title Desc"
+msgstr "العنوان تنازليا"
+
+#: inc/customizer-parts/customizer-gdpr.php:337
+msgid "Title of the cookie settings popup"
+msgstr "عنوان نافذة إعدادات ملفات تعريف الارتباط المنبثقة"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:137
+msgid "Title:"
+msgstr "العنوان:"
+
+#: inc/wpgallery.php:238
+msgid "Titles"
+msgstr "العناوين"
+
+#: inc/customizer-parts/customizer-toc.php:40
+msgid "TOC Shortcode <code>[orbital_toc]</code>"
+msgstr "الكود المختصر لـ TOC </رمز مختصر <>[orbital_toc] </رمز"
+
+#: inc/extras.php:259
+msgid "Top Description"
+msgstr "أعلى الوصف"
+
+#: inc/customizer-parts/customizer-control.php:61
+#: inc/customizer-parts/customizer-gdpr.php:181 inc/meta-box.php:186
+msgid "Traceability and performance cookies"
+msgstr "ملفات تعريف الارتباط الخاصة بالتتبع والأداء"
+
+#: inc/customizer-parts/customizer-control.php:65
+#: inc/customizer-parts/customizer-gdpr.php:186 inc/meta-box.php:187
+msgid "Tracking and advertising cookies"
+msgstr "ملفات تعريف الارتباط الخاصة بالتتبع والإعلانات"
+
+#: inc/customizer-parts/customizer-gdpr.php:377
+msgid ""
+"Tracking and advertising cookies are managed from the \"Advertising and "
+"Analytics\" menu."
+msgstr ""
+"تتم إدارة ملفات تعريف الارتباط الخاصة بالتتبع والإعلانات من قائمة "
+"\"الإعلانات والتحليلات\"."
+
+#: inc/customizer-parts/customizer-social.php:36
+#: inc/customizer-parts/customizer-social.php:44
+#: inc/customizer-parts/customizer-social.php:50
+#: inc/customizer-parts/customizer-social.php:56
+msgid ""
+"Twitter counts need connect to <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/</a>"
+msgstr ""
+"تحتاج حسابات تويتر إلى الاتصال بـ <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/<http://newsharecounts."
+"com/</a>"
+
+#: inc/customizer-parts/customizer-control.php:619
+msgid "Typo Body"
+msgstr "هيئة الخطأ المطبعي"
+
+#: inc/customizer-parts/customizer-control.php:609
+msgid "Typo Headings"
+msgstr "العناوين المطبعية"
+
+#: inc/customizer-parts/customizer-control.php:599
+msgid "Typo Logo"
+msgstr "الشعار المطبعي"
+
+#: inc/customizer-parts/customizer-control.php:99
+msgid "Typography Settings"
+msgstr "إعدادات الطباعة"
+
+#: inc/customizer-parts/customizer-advertisment.php:187
+msgid "Unique"
+msgstr "فريد"
+
+#: inc/customizer-parts/ei/control.php:23
+msgid "Upload a file to import customization settings for this theme."
+msgstr "قم بتحميل ملف لاستيراد إعدادات التخصيص لهذا القالب."
+
+#: inc/customizer-parts/ei/control.php:32
+msgid "Uploading..."
+msgstr "تحميل..."
+
+#: inc/woocommerce-filters.php:232 inc/woocommerce-filters.php:304
+msgid "View your shopping cart"
+msgstr "عرض عربة التسوق الخاصة بك"
+
+#: inc/customizer-parts/customizer-control.php:52
+msgid ""
+"We use cookies and other tracking techniques to improve your browsing "
+"experience on our website, to show you customized content and appropriate "
+"advertisements, to analyze traffic on our website and to understand where "
+"our visitors are coming from."
+msgstr ""
+"نحن نستخدم ملفات تعريف الارتباط وتقنيات التتبع الأخرى لتحسين تجربة التصفح "
+"على موقعنا الإلكتروني، ولعرض محتوى مخصص وإعلانات مناسبة لك، ولتحليل حركة "
+"المرور على موقعنا الإلكتروني وفهم من أين يأتي زوارنا."
+
+#: inc/customizer-parts/customizer-woocommerce.php:65
+msgid "What's new?"
+msgstr "ما الجديد؟"
+
+#: inc/customizer-parts/customizer-gdpr.php:234
+msgid "Widget position"
+msgstr "موضع القطعة"
+
+#: inc/customizer-parts/customizer-social.php:29
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:37
+msgid "Woocommerce Breadcrumb Active"
+msgstr "وو كوميرس بريد كرامب نشط"
+
+#: inc/customizer-parts/customizer-woocommerce.php:44
+msgid "Woocommerce Breadcrumb Align"
+msgstr "محاذاة مسار التنقل في Woocommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:16
+msgid "Woocommerce Breadcrumbs"
+msgstr "فتات الخبز Woocommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:10
+msgid "Woocommerce Home"
+msgstr "الصفحة الرئيسية لـ Woocommerce"
+
+#: inc/wpgallery.php:246
+msgid "Wrapper"
+msgstr "الغلاف"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:168
+msgid "Write heading…"
+msgstr "اكتب العنوان.."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1067
+msgid "Yoast SEO Meta Description"
+msgstr "الوصف التعريفي Yoast SEO"
+
+#: inc/customizer-parts/customizer-control.php:600
+#: inc/customizer-parts/customizer-control.php:610
+#: inc/customizer-parts/customizer-control.php:620
+msgid "You can enter a URL. For example from Google Fonts."
+msgstr "يمكنك إدخال عنوان URL. على سبيل المثال من Google Fonts."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:20
+msgid "Your site&#8217;s most recent Posts."
+msgstr "أحدث المنشورات على موقعك&8217; أحدث المنشورات."
+
+#: inc/customizer-parts/customizer-performance.php:127
+msgid "“Preconnect” the location of your resources"
+msgstr "\"الاتصال المسبق\" بموقع مواردك"
+
+#: inc/customizer-parts/customizer-performance.php:148
+msgid "“Prefetch” the location of your resources"
+msgstr "\"الجلب المسبق\" لموقع مواردك"
+
+#: inc/customizer-parts/customizer-performance.php:26
+#: inc/customizer-parts/customizer-performance.php:46
+#: inc/customizer-parts/customizer-performance.php:66
+#: inc/customizer-parts/customizer-performance.php:86
+#: inc/customizer-parts/customizer-performance.php:106
+msgid "“Preload” the location of your resources"
+msgstr "\"التحميل المسبق\" لموقع مواردك"

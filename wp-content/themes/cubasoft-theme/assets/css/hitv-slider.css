@@ -1,0 +1,215 @@
+/* HiTV Carousel / Slider Component */
+.hitv-slider {
+    position: relative;
+    width: 100%;
+    margin: 2rem 0;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.hitv-slider-track {
+    display: flex;
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.hitv-slide {
+    position: relative;
+    flex: 0 0 100%;
+    width: 100%;
+    margin: 0 !important;
+    aspect-ratio: var(--slider-ratio, 2/1);
+    overflow: hidden;
+}
+
+/* Responsive default: 1:1 on Mobile, 2:1 on Desktop */
+.hitv-slider.is-responsive-ratio .hitv-slide {
+    aspect-ratio: 1 / 1;
+}
+
+@media (min-width: 768px) {
+    .hitv-slider.is-responsive-ratio .hitv-slide {
+        aspect-ratio: 2 / 1;
+    }
+}
+
+.hitv-slide-img,
+.editor-styles-wrapper .hitv-slide img.hitv-slide-img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+}
+
+.hitv-slide-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 28px 20px 18px;
+    background: linear-gradient(180deg, transparent 0%, rgba(11, 12, 16, 0.88) 100%);
+    color: #f8fafc;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.hitv-slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    width: 42px;
+    height: 42px;
+    padding: 0 !important;
+    border-radius: 9999px !important;
+    background: rgba(11, 12, 16, 0.68) !important;
+    backdrop-filter: blur(8px);
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 180ms ease, border-color 180ms ease;
+}
+
+.hitv-slider-btn:hover {
+    background: #00d673 !important;
+    color: #04140c !important;
+    border-color: #00d673 !important;
+    transform: translateY(-50%) scale(1.06);
+}
+
+.hitv-slider-prev { left: 14px; }
+.hitv-slider-next { right: 14px; }
+
+.hitv-slider-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 4;
+    display: flex;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 9999px;
+    background: rgba(11, 12, 16, 0.6);
+    backdrop-filter: blur(8px);
+}
+
+.hitv-slider-dot {
+    width: 8px !important;
+    height: 8px !important;
+    padding: 0 !important;
+    border-radius: 9999px !important;
+    background: rgba(255, 255, 255, 0.35) !important;
+    border: none !important;
+    cursor: pointer;
+    transition: width 200ms ease, background 200ms ease;
+}
+
+.hitv-slider-dot.is-active {
+    width: 22px !important;
+    background: #00d673 !important;
+}
+
+/* ==========================================================================
+   Gutenberg Light Editor Wrapper & Classic Floating Edit Toolbar
+   ========================================================================== */
+.editor-styles-wrapper .hitv-slider-editor-wrap {
+    background: #ffffff;
+    color: #1e293b;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.editor-styles-wrapper .hitv-slider-editor-preview {
+    margin: 0 !important;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.editor-styles-wrapper .hitv-slider-editor-preview.is-mobile-preview {
+    max-width: 380px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.editor-styles-wrapper .hitv-editor-focal-panel {
+    margin-top: 12px;
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+.editor-styles-wrapper .hitv-editor-floating-bar {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 6;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 4px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+}
+
+.editor-styles-wrapper .hitv-editor-footer-controls {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.editor-styles-wrapper .hitv-editor-caption-field .components-base-control__field {
+    margin-bottom: 0;
+}
+
+.editor-styles-wrapper .hitv-editor-thumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.editor-styles-wrapper .hitv-editor-thumb {
+    width: 64px;
+    height: 44px;
+    padding: 2px;
+    border: 2px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.editor-styles-wrapper .hitv-editor-thumb.is-active {
+    border-color: #00a859;
+    box-shadow: 0 0 0 2px rgba(0, 168, 89, 0.2);
+}
+
+.editor-styles-wrapper .hitv-editor-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 3px;
+}

@@ -1,0 +1,2020 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Affiliate theme 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hostinger-"
+"affiliate-theme\n"
+"Last-Translator: Merve Özcan - mrvzcn(@)outlook.com\n"
+"Language-Team: Turkish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-16T13:05:35+00:00\n"
+"PO-Revision-Date: 2025-05-14 13:55+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-affiliate-theme\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.7.2; wp-6.8.1"
+
+#: inc/woocommerce-filters.php:307
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d öğe"
+msgstr[1] "%d öğe"
+
+#: template-parts/header/header-default.php:57
+#: template-parts/header/header-jumbotron.php:28
+msgid "404: Page Not Found"
+msgstr "404: Sayfa Bulunamadı"
+
+#: inc/customizer-parts/customizer-control.php:51
+msgid "Accept"
+msgstr "Kabul et"
+
+#: inc/customizer-parts/customizer-control.php:117
+msgid "Accessibility Options"
+msgstr "Erişilebilirlik Seçenekleri"
+
+#: inc/customizer-parts/customizer-gdpr.php:91
+msgid "Activate"
+msgstr "Etkinleştir"
+
+#: inc/meta-box.php:68
+msgid "Activate / Deactivate layout"
+msgstr "Düzeni Etkinleştir / Devre Dışı Bırak"
+
+#: inc/customizer-parts/customizer-toc.php:69
+msgid "Activate on"
+msgstr "Etkinleştir"
+
+#: inc/meta-box.php:154
+msgid "Add Custom Code"
+msgstr "Özel Kod Ekle"
+
+#: inc/meta-box.php:165
+msgid "Add Footer Code"
+msgstr "Altbilgi Kodu Ekle"
+
+#: inc/meta-box.php:159
+msgid "Add Header Code"
+msgstr "Başlık Kodu Ekle"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:58
+msgid "Add various elements with fully customisable links, images and titles."
+msgstr ""
+"Tamamen özelleştirilebilir bağlantılar, görseller ve başlıklar gibi çeşitli "
+"öğeler ekleyin."
+
+#: functions.php:161 functions.php:170 functions.php:180 functions.php:190
+#: functions.php:199 functions.php:208 functions.php:217 functions.php:226
+#: functions.php:235 functions.php:244 functions.php:254 functions.php:264
+msgid "Add widgets here."
+msgstr "Buraya bileşen ekle."
+
+#: inc/customizer-parts/customizer-advertisment.php:15
+msgid "Adsense and Analytics"
+msgstr "Adsense ve Analytics"
+
+#: inc/customizer-parts/customizer-control.php:476
+msgid "Adsense Code"
+msgstr "Adsense Kodu"
+
+#: inc/meta-box.php:114
+#| msgid "Advertisment"
+msgid "Advertisement"
+msgstr "Reklam"
+
+#: inc/customizer-parts/customizer-advertisment.php:87
+msgid "After Archive"
+msgstr "Arşivden sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:91
+msgid "After Archive Mobile"
+msgstr "Arşiv'den sonra Cihaz"
+
+#: inc/customizer-parts/customizer-social.php:61
+#: inc/customizer-parts/customizer-toc.php:123
+msgid "After Content"
+msgstr "İçerikten sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:88
+msgid "After Description Archive"
+msgstr "Arşiv Açıklamasından sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:92
+msgid "After Description Archive Mobile"
+msgstr "Arşiv Açıklamasından Sonra Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:86
+msgid "After Featured Archive"
+msgstr "Öne Çıkan Arşivden Sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:90
+msgid "After Featured Archive Mobile"
+msgstr "Öne Çıkan Arşivden Sonra Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:68
+msgid "After Featured Home"
+msgstr "Öne Çıkan Anasayfa'dan Sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:71
+msgid "After Featured Home Mobile"
+msgstr "Öne Çıkan Anasayfa'dan Sonra Cihaz"
+
+#: inc/customizer-parts/customizer-toc.php:121
+msgid "After First \"h2\""
+msgstr "İlk \"h2\" den sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:69
+msgid "After Home"
+msgstr "Anasayfa'dan sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:72
+msgid "After Home Mobile"
+msgstr "Anasayfadan sonra Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:81
+msgid "After Page Content"
+msgstr "Sayfa İçeriğinden Sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:84
+msgid "After Page Content Mobile"
+msgstr "Sayfa İçeriğinden Sonra Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:75
+msgid "After Single Content"
+msgstr "Tek İçerikten Sonra"
+
+#: inc/customizer-parts/customizer-advertisment.php:78
+msgid "After Single Content Mobile"
+msgstr "Tekil İçerik'ten Sonra Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:133
+msgid "Alignment"
+msgstr "Hizalama"
+
+#: inc/customizer-parts/customizer-social.php:234
+#: inc/customizer-parts/customizer-social.php:278
+#: inc/customizer-parts/customizer-social.php:323
+#: inc/customizer-parts/customizer-social.php:368
+msgid "All devices"
+msgstr "Tüm cihazlar"
+
+#: inc/customizer-parts/customizer-toc.php:97
+msgid "Allow user to change visibility"
+msgstr "Kullanıcının görünürlüğü değiştirmesine izin ver"
+
+#: inc/customizer-parts/customizer-advertisment.php:21
+msgid "Analytics and Adsense codes"
+msgstr "Analytics ve Adsense kodları"
+
+#: inc/customizer-parts/customizer-control.php:464
+msgid "Analytics Code"
+msgstr "Analytics Kodu"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:103
+msgid "Anchor Text"
+msgstr "Bağlantı Metni"
+
+#: inc/customizer-parts/customizer-gdpr.php:166
+msgid "Appearance editor"
+msgstr "Görünüm düzenleyici"
+
+#: inc/customizer-parts/customizer-advertisment.php:41
+msgid "Archive Ads"
+msgstr "Arşiv Reklamları"
+
+#: inc/customizer-parts/customizer-advertisment.php:61
+msgid "Archive Mobile Ads"
+msgstr "Mobil Reklamları Arşivle"
+
+#: inc/customizer-parts/customizer-social.php:27
+msgid "Archives"
+msgstr "Arşivler"
+
+#: functions.php:206
+msgid "Archives Sidebar"
+msgstr "Arşivler Kenar Çubuğu"
+
+#: inc/customizer-parts/customizer-toc.php:55
+msgid "Auto insert for the following content types"
+msgstr "Aşağıdaki içerik türleri için otomatik ekle"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:115
+msgid "Background Color"
+msgstr "Arka Plan Rengi"
+
+#: inc/customizer-parts/customizer-advertisment.php:85
+msgid "Before Archive"
+msgstr "Arşivden Önce"
+
+#: inc/customizer-parts/customizer-advertisment.php:89
+msgid "Before Archive Mobile"
+msgstr "Arşiv'den Önce Cihaz"
+
+#: inc/customizer-parts/customizer-social.php:55
+#: inc/customizer-parts/customizer-toc.php:122
+msgid "Before Content"
+msgstr "İçerikten Önce"
+
+#: inc/customizer-parts/customizer-toc.php:120
+msgid "Before First \"h2\""
+msgstr "İlk \"h2\" den önce"
+
+#: inc/customizer-parts/customizer-advertisment.php:67
+msgid "Before Home"
+msgstr "Anasayfa'dan Önce"
+
+#: inc/customizer-parts/customizer-advertisment.php:70
+msgid "Before Home Mobile"
+msgstr "Anasayfa'dan Önce Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:79
+msgid "Before Page Content"
+msgstr "Sayfa İçeriğinden Önce"
+
+#: inc/customizer-parts/customizer-advertisment.php:82
+msgid "Before Page Content Mobile"
+msgstr "Sayfa İçeriğinden Önce Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:73
+msgid "Before Single Content"
+msgstr "Tekil İçerikten Önce"
+
+#: inc/customizer-parts/customizer-advertisment.php:76
+msgid "Before Single Content Mobile"
+msgstr "Tekil İçerikten Önce Cihaz"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1115
+msgid "Blank"
+msgstr "Boş"
+
+#: inc/customizer-parts/customizer-gdpr.php:218
+msgid "Block browsing"
+msgstr "Taramayı engelle"
+
+#: inc/customizer-parts/customizer-toc.php:142
+msgid "Bulleted list"
+msgstr "Madde imli liste"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1197
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1551
+msgid "Button"
+msgstr "Düğme"
+
+#: inc/template-tags.php:156
+msgid "by %s"
+msgstr " Yazar: %s "
+
+#: inc/wpgallery.php:242
+msgid "Caption"
+msgstr "Başlık"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:39
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:881
+msgid "Categories: "
+msgstr "Kategoriler:"
+
+#: inc/meta-box.php:108
+msgid "Category"
+msgstr "Kategori"
+
+#: inc/customizer-parts/customizer-advertisment.php:137
+msgid "Center"
+msgstr "Merkez"
+
+#: inc/customizer-parts/customizer-gdpr.php:238
+msgid "Centered"
+msgstr "Ortalanmış"
+
+#: inc/customizer-parts/customizer-gdpr.php:379
+msgid "Change codes"
+msgstr "Kodları değiştir"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:177
+msgid "Choose which type of cluster you want to create"
+msgstr "Hangi küme türünü oluşturmak istediğinizi seçin"
+
+#: inc/customizer-parts/ei/control.php:13
+msgid ""
+"Click the button below to export the customization settings for this theme."
+msgstr ""
+"Bu temanın özelleştirme ayarlarını dışa aktarmak için aşağıdaki düğmeye "
+"tıklayın."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:346
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1573
+msgid "Cluster"
+msgstr "Kümele"
+
+#: inc/customizer-parts/customizer-control.php:584
+msgid "Cluster Image Height"
+msgstr "Küme Görüntüsü Yüksekliği"
+
+#: inc/customizer-parts/customizer-control.php:571
+msgid "Cluster Image Width"
+msgstr "Küme Görüntüsü Genişliği"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:109
+msgid "Color Settings"
+msgstr "Renk Ayarları"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:964
+msgid "Columns"
+msgstr "Sütunlar"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1041
+msgid "Comment Count Asc"
+msgstr "Yorum Sayısı Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1037
+msgid "Comment Count Desc"
+msgstr "Yorum Sayısı Azalan"
+
+#: comments.php:45
+msgid "Comment navigation"
+msgstr "Yorum gezintisi"
+
+#: comments.php:32
+msgid "Comments (%1$s)"
+msgstr "Yorumlar (%1$s)"
+
+#: comments.php:19
+msgid "Comments are closed."
+msgstr "Yorumlar kapalı."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:306
+msgid "Complete"
+msgstr "Tamamlandı"
+
+#: inc/customizer-parts/customizer-control.php:362
+msgid "Container Width"
+msgstr "Kutu Genişliği"
+
+#: functions.php:252
+msgid "Content 404"
+msgstr "İçerik 404"
+
+#: inc/customizer-parts/customizer-control.php:376
+msgid "Content-Sidebar Relation"
+msgstr "İçerik-Kenar Çubuğu İlişkisi"
+
+#: inc/customizer-parts/customizer-gdpr.php:160
+msgid "Cookie Options (GDPR)"
+msgstr "Çerez Seçenekleri (GDPR)"
+
+#: inc/customizer-parts/customizer-gdpr.php:323
+msgid "Cookie Policy URL"
+msgstr "Çerez Politikası URL'si"
+
+#: inc/customizer-parts/customizer-control.php:47
+msgid "Cookie settings"
+msgstr "Çerez ayarları"
+
+#: inc/customizer-parts/customizer-gdpr.php:270
+msgid "Cookie warning message"
+msgstr "Çerez uyarı mesajı"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1275
+msgid "Current Source"
+msgstr "Güncel Kaynak"
+
+#: inc/meta-box.php:62
+msgid "Custom Sidebar"
+msgstr "Özel Kenar Çubuğu"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:57
+msgid "Customisable links"
+msgstr "Özelleştirilebilir bağlantılar"
+
+#: inc/customizer-parts/customizer-toc.php:85
+msgid "Customize the Table of Content"
+msgstr "İçerik Tablosunu Özelleştir"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1059
+msgid "Decription"
+msgstr "Açıklama"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1063
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1111
+msgid "Default"
+msgstr "Varsayılan"
+
+#: inc/customizer-parts/customizer-performance.php:241
+msgid "Default Prefetch URLs"
+msgstr "Varsayılan Belleğe Alma URL'leri"
+
+#: inc/woocommerce-filters.php:66 inc/woocommerce-filters.php:84
+msgid "Detailed category info to appear below the product list"
+msgstr "Ürün listesinin altında görünecek ayrıntılı kategori bilgisi"
+
+#: inc/woocommerce-filters.php:64 inc/woocommerce-filters.php:80
+msgid "Details"
+msgstr "Detaylar"
+
+#: inc/customizer-parts/customizer-social.php:229
+#: inc/customizer-parts/customizer-social.php:273
+#: inc/customizer-parts/customizer-social.php:318
+#: inc/customizer-parts/customizer-social.php:363
+msgid "Device Selector"
+msgstr "Cihaz Seçici"
+
+#: inc/customizer-parts/customizer-control.php:639
+msgid "Disable menu navigation by keyboard"
+msgstr "Klavye ile menü gezintisini kapat"
+
+#: inc/customizer-parts/customizer-control.php:630
+msgid "Disable underline on links"
+msgstr "Bağlantılarda alt çizgiyi kapat"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1576
+msgid "Display a grid of clusters from a variety of sources."
+msgstr "Çeşitli kaynaklardan elde edilen kümelerin bir tablosunu göster."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:281
+msgid "Display different clusters"
+msgstr "Farklı kümeleri göster"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:148
+msgid "Display post date?"
+msgstr "Gönderi tarihini gösterilsin mi?"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:153
+msgid "Display thumbnail?"
+msgstr "Küçük resmi gösterilsin mi?"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:288
+msgid "Displaying "
+msgstr "Gösteriliyor"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:50
+msgid "Displays all pages that have the Pillar page option."
+msgstr "\"Sütun\" sayfası seçeneğine sahip tüm sayfaları gösterir."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:330
+msgid "Done"
+msgstr "Bitti"
+
+#: inc/customizer-parts/ei/control.php:28
+msgid "Download and import image files?"
+msgstr "Görüntü dosyalarını indirip içe aktarılsın mı?"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1234
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1267
+msgid "Edit"
+msgstr "Düzenle"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:411
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:507
+msgid "Edit image"
+msgstr "Görseli düzenle"
+
+#: inc/customizer-parts/customizer-social.php:334
+msgid "Enable After Content Social"
+msgstr "İçerikten Sonra Sosyal Bağlantıları Göster"
+
+#: inc/customizer-parts/customizer-social.php:289
+msgid "Enable Before Content Social"
+msgstr "İçerikten Önce Sosyal Bağlantıları Göster"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1546
+msgid "Enable Button"
+msgstr "Düğmeyi Etkinleştir"
+
+#: inc/customizer-parts/customizer-gdpr.php:205
+msgid "Enable cookies "
+msgstr "Çerezleri etkinleştir"
+
+#: inc/customizer-parts/customizer-social.php:222
+#: inc/customizer-parts/customizer-social.php:266
+#: inc/customizer-parts/customizer-social.php:311
+#: inc/customizer-parts/customizer-social.php:356
+msgid "Enable Count"
+msgstr "Sayımı Etkinleştir"
+
+#: inc/customizer-parts/customizer-social.php:200
+msgid "Enable Fixed Bottom Social"
+msgstr "Sabit Alt Kısım Sosyal Bağlantıları Göster"
+
+#: inc/customizer-parts/customizer-social.php:245
+msgid "Enable Fixed Side Social"
+msgstr "Sabit Yan Sosyal Bağlantıları Göster"
+
+#: inc/customizer-parts/customizer-performance.php:227
+msgid "Enable Quicklink"
+msgstr "Hızlı Bağlantıyı Etkinleştir"
+
+#: inc/customizer-parts/customizer-export-import.php:166
+#: inc/customizer-parts/customizer-export-import.php:170
+msgid ""
+"Error importing settings! Please check that you uploaded a customizer export "
+"file."
+msgstr ""
+"Ayarlar içe aktarılırken hata oluştu! Lütfen bir özelleştirici dışa aktarma "
+"dosyası yüklediğinizi kontrol edin."
+
+#: inc/customizer-parts/customizer-export-import.php:154
+msgid "Error importing settings! Please try again."
+msgstr "Ayarlar içe aktarılırken hata oluştu! Lütfen tekrar deneyin."
+
+#: inc/customizer-parts/customizer-export-import.php:174
+msgid ""
+"Error importing settings! The settings you uploaded are not for the current "
+"theme."
+msgstr ""
+"Ayarlar içe aktarılırken hata oluştu! Yüklediğiniz ayarlar mevcut tema için "
+"değil."
+
+#: inc/customizer-parts/customizer-control.php:536
+msgid "Excerpt Length"
+msgstr "Alıntı Uzunluğu"
+
+#: inc/customizer-parts/customizer-performance.php:195
+msgid "Exclude jQuery on Fix Render Blocking"
+msgstr "Render Engelleme Sorunlarını Düzeltirken jQuery'yi Hariç Tut"
+
+#: inc/customizer-parts/ei/control.php:10
+#: inc/customizer-parts/ei/control.php:15
+msgid "Export"
+msgstr "Dışa Aktar"
+
+#: inc/customizer-parts/customizer-export-import.php:54
+msgid "Export/Import"
+msgstr "Dışa/İçe Aktar"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1182
+msgid "Featured"
+msgstr "Öne Çıkan"
+
+#: inc/meta-box.php:194
+msgid "File Optimization"
+msgstr "Dosya Optimizasyonu"
+
+#: inc/customizer-parts/customizer-performance.php:157
+msgid "Fix Render Blocking"
+msgstr "Render Engelleme Sorunlarını Düzelt"
+
+#: inc/customizer-parts/customizer-performance.php:169
+msgid "Fix Render Blocking CSS"
+msgstr "Render Engelleyen CSS'i Düzelt"
+
+#: inc/customizer-parts/customizer-performance.php:182
+msgid "Fix Render Blocking JS"
+msgstr " Render Engelleyen JS'yi Düzelt"
+
+#: inc/customizer-parts/customizer-social.php:43
+msgid "Fixed Bottom"
+msgstr "Sabit Alt Kısım"
+
+#: inc/customizer-parts/customizer-social.php:49
+msgid "Fixed Side"
+msgstr "Sabit Yan Taraf"
+
+#: inc/customizer-parts/customizer-advertisment.php:149
+msgid "Fluid (100%)"
+msgstr "Akışkan (%100)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1089
+msgid "Follow"
+msgstr "Takip et"
+
+#: inc/customizer-parts/customizer-gdpr.php:239 inc/meta-box.php:79
+msgid "Footer"
+msgstr "Altbilgi"
+
+#: functions.php:215
+msgid "Footer Widget Area 1"
+msgstr "Altbilgi Bileşen Alanı 1"
+
+#: functions.php:224
+msgid "Footer Widget Area 2"
+msgstr "Altbilgi Bileşen Alanı 2"
+
+#: functions.php:233
+msgid "Footer Widget Area 3"
+msgstr "Altbilgi Bileşen Alanı 3"
+
+#: functions.php:242
+msgid "Footer Widget Area 4"
+msgstr "Altbilgi Bileşen Alanı 4"
+
+#: inc/meta-box.php:176
+msgid "Force GDPR for code above"
+msgstr "Yukarıdaki kod için GDPR'yi zorla"
+
+#: inc/customizer-parts/customizer-toc.php:149
+msgid "Format"
+msgstr "Biçim"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1153
+msgid "Full"
+msgstr "Tam"
+
+#: inc/customizer-parts/customizer-control.php:57
+#: inc/customizer-parts/customizer-gdpr.php:176 inc/meta-box.php:185
+msgid "Functionality Cookies"
+msgstr "İşlevsellik Çerezleri"
+
+#: inc/meta-box.php:182
+msgid "GDPR type of code above"
+msgstr "Yukarıdaki GDPR kod türü"
+
+#: inc/customizer-parts/customizer-advertisment.php:154
+msgid "Half Page (300 x 600)"
+msgstr "Yarım Sayfa (300 x 600)"
+
+#: inc/meta-box.php:73
+msgid "Header"
+msgstr "Başlık"
+
+#: inc/customizer-parts/customizer-toc.php:172
+msgid "Headers"
+msgstr "Başlıklar"
+
+#. translators: %s: heading level e.g: "1", "2", "3"
+#: inc/gutenberg/assets/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/src/headings/components/heading-toolbar.jsx:18
+msgid "Heading %d"
+msgstr "Başlık %d"
+
+#: inc/customizer-parts/customizer-advertisment.php:199
+msgid "Heading H2"
+msgstr "H2 Başlığı"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:81
+msgid "Heading Settings"
+msgstr "Başlık Ayarları"
+
+#: inc/customizer-parts/customizer-toc.php:109
+msgid "Hide initially"
+msgstr "Başlarken gizle"
+
+#: inc/customizer-parts/customizer-social.php:28
+msgid "Home"
+msgstr "Anasayfa"
+
+#: inc/customizer-parts/customizer-advertisment.php:26
+msgid "Home Ads"
+msgstr "Anasayfa Reklamları"
+
+#: inc/customizer-parts/customizer-advertisment.php:46
+msgid "Home Mobile Ads"
+msgstr "Anasayfa Reklamları Cihaz"
+
+#: inc/customizer-parts/customizer-woocommerce.php:85
+msgid "Home Section"
+msgstr "Anasayfa Bölümü"
+
+#. Author of the theme
+#: style.css inc/gutenberg/gutenberg.php:57
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#. Theme Name of the theme
+#. Description of the theme
+#: style.css
+msgid "Hostinger Affiliate"
+msgstr "Hostinger Affiliate"
+
+#: inc/back-compat.php:25 inc/back-compat.php:31 inc/back-compat.php:39
+msgid ""
+"Hostinger affiliate theme requires at least WordPress version 4.7. You are "
+"running version %s. Please upgrade and try again."
+msgstr ""
+"Hostinger Affiliate teması için en az WordPress 4.7 sürümü kullanmalısınız. "
+"Siz %s sürümünü çalıştırıyorsunuz. Lütfen yükseltin ve tekrar deneyin."
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://hostinger.com/"
+msgstr "https://hostinger.com/"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1001
+msgid "ID Asc"
+msgstr "Kimlik Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:997
+msgid "ID Desc"
+msgstr "Kimlik Azalan"
+
+#: inc/customizer-parts/customizer-social.php:230
+#: inc/customizer-parts/customizer-social.php:274
+#: inc/customizer-parts/customizer-social.php:319
+#: inc/customizer-parts/customizer-social.php:364
+msgid "If you have a cache plugin, maybe you should refresh cache."
+msgstr ""
+"Eğer bir önbellek eklentiniz varsa, belki de önbelleği yenilemelisiniz."
+
+#: inc/customizer-parts/customizer-toc.php:41
+msgid ""
+"If you would like to fully customise the position of the table of contents, "
+"you can use the <code>[orbital_toc]</code> shortcode by placing it at the "
+"desired position of your post, page or custom post type. This method allows "
+"you to generate the table of contents overwriting the selected option in "
+"<code>Position</code>."
+msgstr ""
+"Eğer içindekiler tablosunun konumunu tamamen özelleştirmek istiyorsanız, "
+"<code>[orbital_toc]</code> kısa kodunu kullanarak bunu gönderinizin, "
+"sayfanızın veya özel gönderi türünüzün istediğiniz yerine "
+"yerleştirebilirsiniz. Bu yöntem, <code>Konum</code> bölümünde seçilen ayarı "
+"geçersiz kılarak içindekiler tablosunu oluşturmanıza olanak tanır."
+
+#: inc/customizer-parts/ei/control.php:20
+#: inc/customizer-parts/ei/control.php:33
+msgid "Import"
+msgstr "İçe aktar"
+
+#: inc/woocommerce-filters.php:220
+msgid "In Stock"
+msgstr "Stokta var"
+
+#: inc/customizer-parts/customizer-toc.php:179 inc/toc.php:169
+msgid "Index"
+msgstr "Dizin"
+
+#: inc/customizer-parts/customizer-control.php:469
+msgid "Insert Analytics Code with script tag"
+msgstr "Script etiketi ile Analytics Kodu ekle"
+
+#: inc/customizer-parts/customizer-control.php:481
+msgid "Insert the Adsense code with the script tag"
+msgstr "Adsense kodunu script etiketi ile ekle"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:24
+msgid ""
+"Introduce new sections and organize content to help visitors (and search "
+"engines) understand the structure of your content."
+msgstr ""
+"Ziyaretçilerin (ve arama motorlarının) içeriğinizin yapısını anlamasına "
+"yardımcı olmak için yeni bölümler ekleyin ve içeriği düzenleyin."
+
+#: inc/customizer-parts/customizer-control.php:572
+#: inc/customizer-parts/customizer-control.php:585
+#: inc/customizer-parts/customizer-performance.php:210
+msgid "It is necessary to regenerate all miniatures"
+msgstr "Tüm minyatürlerin yenilenmesi gereklidir"
+
+#: template-parts/none/content-none.php:15
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr "Görünüşe göre aradığınız şeyi bulamıyoruz. Belki aramak yardımcı olur."
+
+#: inc/customizer-parts/customizer-gdpr.php:135
+#: inc/customizer-parts/customizer-gdpr.php:374
+msgid "Javascript codes"
+msgstr "Javascript kodları"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1149
+msgid "Large"
+msgstr "Büyük"
+
+#: inc/customizer-parts/customizer-advertisment.php:152
+msgid "Large Rectangle (360 x 280)"
+msgstr "Büyük Dikdörtgen (360 x 280)"
+
+#: functions.php:118
+msgid "Lasts Posts"
+msgstr "Son Gönderiler"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1208
+msgid "Layout"
+msgstr "Düzen"
+
+#: inc/customizer-parts/customizer-control.php:87
+msgid "Layout Settings"
+msgstr "Düzen Ayarları"
+
+#: inc/customizer-parts/customizer-performance.php:208
+msgid "Lazy Load (Experimental)"
+msgstr "Tembel Yükleme (Deneysel)"
+
+#: inc/customizer-parts/customizer-advertisment.php:153
+msgid "Leaderboard (728 x 90)"
+msgstr "Lider Panosu (728 x 90)"
+
+#: inc/customizer-parts/customizer-advertisment.php:138
+#: inc/customizer-parts/customizer-gdpr.php:256
+#: inc/customizer-parts/customizer-woocommerce.php:48
+msgid "Left"
+msgstr "Sol"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:82
+msgid "Level"
+msgstr "Seviye"
+
+#: inc/customizer-parts/customizer-control.php:332
+msgid "Link Color"
+msgstr "Bağlantı Rengi"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1514
+msgid "Link Settings"
+msgstr "Bağlantı Ayarları"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1085
+msgid "Links"
+msgstr "Bağlantılar"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:156
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:134
+msgid "Loading"
+msgstr "Yükleniyor"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:706
+msgid "Loading Clusters"
+msgstr "Kümeler Yükleniyor"
+
+#: inc/customizer-parts/customizer-control.php:105
+msgid "Loops Settings"
+msgstr "Döngü Ayarları"
+
+#: inc/wpgallery.php:234
+msgid "Masonry"
+msgstr "Tuğla Düzeni"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1141
+msgid "Medium"
+msgstr "Orta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1145
+msgid "Medium Large"
+msgstr "Orta Büyüklükte"
+
+#: inc/customizer-parts/customizer-advertisment.php:151
+msgid "Medium Rectangle (336 x 280)"
+msgstr "Orta Dikdörtgen (336 x 280)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1033
+msgid "Menu Order Asc"
+msgstr "Menü Sipariş Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1029
+msgid "Menu Order Desc"
+msgstr "Menü Sipariş Azalan"
+
+#: inc/meta-box.php:102
+msgid "Meta"
+msgstr "Meta"
+
+#: inc/customizer-parts/customizer-advertisment.php:205
+msgid "Middle After Number"
+msgstr "Numaradan Sonra Orta"
+
+#: inc/customizer-parts/customizer-advertisment.php:194
+msgid "Middle After Tag"
+msgstr "Etiketten Sonra Orta"
+
+#: inc/customizer-parts/customizer-advertisment.php:183
+msgid "Middle Mode"
+msgstr "Orta Mod"
+
+#: inc/customizer-parts/customizer-advertisment.php:80
+msgid "Middle Page Content"
+msgstr "Orta Sayfa İçeriği"
+
+#: inc/customizer-parts/customizer-advertisment.php:83
+msgid "Middle Page Content Mobile"
+msgstr "Orta Sayfa İçeriği Cihaz"
+
+#: inc/customizer-parts/customizer-advertisment.php:74
+msgid "Middle Single Content"
+msgstr "Orta Tek İçerik"
+
+#: inc/customizer-parts/customizer-advertisment.php:77
+msgid "Middle Single Content Mobile"
+msgstr "Orta Tek İçerik Cihaz"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:993
+msgid "Modified Date Asc"
+msgstr "Değiştirilme Tarihi Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:989
+msgid "Modified Date Desc"
+msgstr "Değiştirilen Tarih Azalan"
+
+#: inc/meta-box.php:51
+msgid "Modify appearance"
+msgstr "Görünümü değiştir"
+
+#: inc/customizer-parts/customizer-control.php:341
+msgid "Navbar Background Color"
+msgstr "Navbar Arka Plan Rengi"
+
+#: inc/customizer-parts/customizer-control.php:350
+msgid "Navbar Link Color"
+msgstr "Navbar Bağlantı Rengi"
+
+#: inc/customizer-parts/customizer-control.php:411
+msgid "Navbar Search"
+msgstr "Navbar Araması"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:981
+msgid "New First"
+msgstr "İlk Yeni"
+
+#: functions.php:197
+#| msgid "No advertisment Sidebar"
+msgid "No advertisement Sidebar"
+msgstr "Reklamsız Kenar Çubuğu"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:160
+msgid "No categories found"
+msgstr "Kategori bulunamadı"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1093
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1536
+msgid "No Follow"
+msgstr "Takip Yok"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:429
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:525
+msgid "No image"
+msgstr "Görsel yok"
+
+#: inc/customizer-parts/customizer-toc.php:143
+msgid "No numbers or bullet point"
+msgstr "Sayı veya madde işareti yok"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:198
+msgid "No pages found"
+msgstr "Sayfa bulunamadı"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:713
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:197
+msgid "No posts found"
+msgstr "Gönderi bulunamadı"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:138
+msgid "No tags found"
+msgstr "Etiket bulunamadı"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1071
+msgid "None"
+msgstr "Hiçbiri"
+
+#: template-parts/none/content-none.php:5
+msgid "Nothing Found"
+msgstr "Hiçbir şey bulunamadı"
+
+#: inc/customizer-parts/customizer-control.php:550
+msgid "Number of columns"
+msgstr "Sütun sayısı"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:142
+msgid "Number of posts to show:"
+msgstr "Gösterilecek gönderi sayısı:"
+
+#: inc/customizer-parts/customizer-woocommerce.php:102
+msgid "Number of products"
+msgstr "Ürün sayısı"
+
+#: inc/customizer-parts/customizer-toc.php:141
+msgid "Numbered list"
+msgstr "Numaralı liste"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:985
+msgid "Old First"
+msgstr "Önce Eski"
+
+#: inc/customizer-parts/customizer-performance.php:152
+msgid ""
+"One domain per line. Format //example.com \n"
+"Ex. //fonts.googleapis.com"
+msgstr ""
+"Satır başına bir alan adı. Biçim //ornek.com\n"
+"Ör: //fonts.googleapis.com"
+
+#: inc/customizer-parts/customizer-performance.php:245
+msgid "One per line"
+msgstr "Satır başına bir"
+
+#: inc/customizer-parts/customizer-performance.php:30
+msgid ""
+"One per line \n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"Satır başına bir \n"
+"Örn. https://ornek.com/font.woff2"
+
+#: inc/customizer-parts/customizer-performance.php:90
+msgid ""
+"One per line \n"
+"Ex. https://example.com/image.jpg"
+msgstr ""
+"Satır başına bir\n"
+"Örn. https://ornek.com/image.jpg"
+
+#: inc/customizer-parts/customizer-performance.php:70
+msgid ""
+"One per line \n"
+"Ex. https://example.com/script.css"
+msgstr ""
+"Satır başına bir\n"
+"Örn. https://ornek.com/script.css"
+
+#: inc/customizer-parts/customizer-performance.php:50
+msgid ""
+"One per line \n"
+"Ex. https://example.com/style.css"
+msgstr ""
+"Satır başına bir\n"
+"Örn. https://ornek.com/style.css"
+
+#: inc/customizer-parts/customizer-performance.php:110
+msgid ""
+"One per line \n"
+"Ex. https://example.com/videoembed/"
+msgstr ""
+"Satır başına bir\n"
+"Örn. https://ornek.com/videoembed/"
+
+#: inc/customizer-parts/customizer-performance.php:131
+msgid ""
+"One url per line\n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"Satır başına bir url\n"
+"Örn. https://ornek.com/font.woff2"
+
+#: inc/customizer-parts/customizer-social.php:236
+#: inc/customizer-parts/customizer-social.php:280
+#: inc/customizer-parts/customizer-social.php:325
+#: inc/customizer-parts/customizer-social.php:370
+msgid "Only Desktop"
+msgstr "Sadece Masaüstü"
+
+#: inc/customizer-parts/customizer-social.php:235
+#: inc/customizer-parts/customizer-social.php:279
+#: inc/customizer-parts/customizer-social.php:324
+#: inc/customizer-parts/customizer-social.php:369
+msgid "Only Mobile"
+msgstr "Sadece Cihaz"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1541
+msgid "Open in new tab"
+msgstr "Yeni sekmede aç"
+
+#: inc/meta-box.php:269
+msgid "Option Page"
+msgstr "Seçenek Sayfası"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:22
+msgid "Orbital Headings"
+msgstr "Başlıklar yörüngede"
+
+#: inc/customizer-parts/customizer-control.php:420
+msgid "Orbital Menu"
+msgstr "Yörüngesel Menü"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:23
+msgid "Orbital: Recent Posts"
+msgstr "Yörüngesel: Son Gönderiler"
+
+#: inc/customizer-parts/customizer-woocommerce.php:93
+msgid "Order by"
+msgstr "Sipariş sırası"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:977
+msgid "Order Clusters By"
+msgstr "Siparişleri sırala:"
+
+#: inc/customizer-parts/customizer-control.php:69
+#: inc/customizer-parts/customizer-gdpr.php:191 inc/meta-box.php:188
+msgid "Other cookies"
+msgstr "Diğer çerezler"
+
+#: inc/customizer-parts/customizer-control.php:68
+msgid "Other cookies not covered in the previous points."
+msgstr "Önceki noktalarda ele alınmayan diğer çerezler."
+
+#: inc/customizer-parts/customizer-social.php:26
+msgid "Page"
+msgstr "Sayfa"
+
+#: inc/customizer-parts/customizer-advertisment.php:36
+msgid "Page Ads"
+msgstr "Sayfa Reklamları"
+
+#: functions.php:188
+msgid "Page Home Sidebar"
+msgstr "Anasayfa Kenar Çubuğu"
+
+#: inc/customizer-parts/customizer-advertisment.php:56
+msgid "Page Mobile Ads"
+msgstr "Sayfa Reklamları Cihaz"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:29
+msgid "Pages"
+msgstr "Sayfalar"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:247
+msgid "Pages list"
+msgstr "Sayfa listesi"
+
+#: functions.php:168
+msgid "Pages Sidebar"
+msgstr "Sayfaların Kenar Çubuğu"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:891
+msgid "Pages: "
+msgstr "Sayfalar:"
+
+#: inc/customizer-parts/customizer-advertisment.php:198
+msgid "Paragraph"
+msgstr "Paragraf"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1025
+msgid "Parent Asc"
+msgstr "Ebeveyn Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1021
+msgid "Parent Desc"
+msgstr "Ebeveyn Azalan"
+
+#: inc/customizer-parts/customizer-performance.php:9
+msgid "Performance Settings"
+msgstr "Performans Ayarları"
+
+#. Template Name of the theme
+msgid "Pilar Page"
+msgstr "Sütun Sayfa"
+
+#: inc/meta-box.php:149
+msgid "Pillar Page"
+msgstr "Sütun Sayfası"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:49
+msgid "Pillar Pages"
+msgstr "Sütun Sayfaları"
+
+#: functions.php:178
+#| msgid "Pilar Pages Sidebar"
+msgid "Pillar Pages Sidebar"
+msgstr "Sütun Sayfası Kenar Çubuğu"
+
+#: inc/customizer-parts/customizer-export-import.php:35
+msgid "Please choose a file to import."
+msgstr "Lütfen içe aktaracağınız dosyayı seçin."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:316
+msgid "Please select at least one category to display"
+msgstr "Lütfen görüntülemek için en az bir kategori seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:315
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:321
+msgid "Please select at least one page to display"
+msgstr "Lütfen görüntülenecek en az bir sayfa seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:320
+msgid "Please select at least one tag to display"
+msgstr "Lütfen görüntülemek için en az bir etiket seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:314
+msgid "Please select which clusters you'd like to display"
+msgstr "Lütfen hangi kümeleri görüntülemek istediğinizi seçin"
+
+#: inc/customizer-parts/customizer-toc.php:129
+msgid "Position"
+msgstr "Pozisyon"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:34
+msgid "Post"
+msgstr "Gönderi"
+
+#: inc/customizer-parts/customizer-social.php:216
+#: inc/customizer-parts/customizer-social.php:260
+#: inc/customizer-parts/customizer-social.php:305
+#: inc/customizer-parts/customizer-social.php:350
+msgid "Post Types"
+msgstr "Gönderi Türleri"
+
+#: inc/customizer-parts/customizer-social.php:25
+msgid "Posts"
+msgstr "Mesajlar"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:246
+msgid "Posts list"
+msgstr "Gönderi listesi"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1167
+msgid "Posts per page"
+msgstr "Sayfa başına gönderi"
+
+#: inc/customizer-parts/customizer-control.php:93
+msgid "Posts Settings"
+msgstr "Gönderi Ayarları"
+
+#: functions.php:159
+msgid "Posts Sidebar"
+msgstr "Gönderi Kenar Çubuğu"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:902
+msgid "Posts: "
+msgstr "Gönderiler:"
+
+#: inc/customizer-parts/customizer-performance.php:116
+msgid "Preconnect (URL)"
+msgstr "Ön bağla (URL)"
+
+#: inc/customizer-parts/customizer-performance.php:137
+msgid "Prefetch (Domain)"
+msgstr "Önden al (Alan adı)"
+
+#: inc/customizer-parts/customizer-performance.php:95
+msgid "Preload Embed (iframes)"
+msgstr "Gömülü Ön Yükleme (iframe)"
+
+#: inc/customizer-parts/customizer-performance.php:15
+msgid "Preload Fonts"
+msgstr "Yazı Tiplerini Önceden Yükle"
+
+#: inc/customizer-parts/customizer-performance.php:75
+msgid "Preload Images"
+msgstr "Görüntüleri Önceden Yükle"
+
+#: inc/customizer-parts/customizer-performance.php:55
+msgid "Preload Scripts (JS)"
+msgstr "Komut Dosyalarını Ön Yükle (JS)"
+
+#: inc/customizer-parts/customizer-performance.php:35
+msgid "Preload Styles (CSS)"
+msgstr "Stilleri Ön Yükle (CSS)"
+
+#: inc/customizer-parts/customizer-woocommerce.php:66
+msgid "Price"
+msgstr "Fiyat"
+
+#: functions.php:60
+msgid "Primary Menu"
+msgstr "Birincil Menü"
+
+#: inc/customizer-parts/customizer-woocommerce.php:109
+msgid "Product Quantity"
+msgstr "Ürün Miktarı"
+
+#: inc/customizer-parts/customizer-performance.php:215
+msgid "Quick Link"
+msgstr "Hızlı Bağlantı"
+
+#: inc/customizer-parts/customizer-woocommerce.php:64
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1045
+msgid "Random"
+msgstr "Rastgele"
+
+#: inc/customizer-parts/customizer-control.php:22
+msgid "Read more"
+msgstr "Daha fazla bilgi edinin"
+
+#: inc/customizer-parts/customizer-control.php:562
+msgid "Read More Text"
+msgstr "Daha Fazla Metin Oku"
+
+#: inc/customizer-parts/customizer-control.php:49
+msgid "Read Our Cookie Policy"
+msgstr "Çerez Politikamızı Okuyun"
+
+#: template-parts/none/content-none.php:9
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"İlk gönderinizi yayınlamaya hazır mısınız? <a href=\"%1$s\">Buradan "
+"başlayın</a>."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:34
+msgid "Recent Posts"
+msgstr "Son Gönderiler"
+
+#: inc/meta-box.php:138 template-parts/single/content-related.php:16
+msgid "Related Posts"
+msgstr "İlgili Yazılar"
+
+#: inc/customizer-parts/customizer-advertisment.php:16
+msgid ""
+"Remember the limitations and <a rel=\"nofollow\" target=\"_blank\" "
+"href=\"https://support.google.com/adsense/answer/48182\">Google Adsense "
+"policies</a>."
+msgstr ""
+"Sınırlamaları ve <a rel=\"nofollow\" target=\"_blank\" href=\"https:"
+"//support.google.com/adsense/answer/48182\">Google Adsense politikalarını</a>"
+" unutmayın."
+
+#: inc/customizer-parts/customizer-performance.php:10
+msgid ""
+"Remember to test each function separately and check the website for errors."
+msgstr ""
+"Her işlevi ayrı ayrı test etmeyi ve web sitesinde hata olup olmadığını "
+"kontrol etmeyi unutmayın."
+
+#: inc/customizer-parts/customizer-advertisment.php:139
+#: inc/customizer-parts/customizer-gdpr.php:257
+#: inc/customizer-parts/customizer-woocommerce.php:49
+msgid "Right"
+msgstr "Sağ"
+
+#: inc/customizer-parts/customizer-control.php:46
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+#: inc/customizer-parts/customizer-gdpr.php:350
+msgid "Save settings button"
+msgstr "Ayarları kaydet düğmesi"
+
+#: inc/customizer-parts/customizer-advertisment.php:188
+msgid "Scroll"
+msgstr "Kaydırma"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:90
+msgid "Search for categories"
+msgstr "Kategori ara"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:113
+msgid "Search for pages to display"
+msgstr "Görüntülenecek sayfaları ara"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:113
+msgid "Search for posts to display"
+msgstr "Görüntülenecek gönderileri ara"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:70
+msgid "Search for tags"
+msgstr "Etiketler için arama"
+
+#: searchform.php:14 template-parts/search/content-search-navbar.php:36
+msgid "Search for:"
+msgstr "Arayın:"
+
+#: template-parts/header/header-default.php:54
+#: template-parts/header/header-jumbotron.php:25
+msgid "Search results for %s"
+msgstr "%s için arama sonuçları"
+
+#: inc/customizer-parts/customizer-gdpr.php:120
+msgid "Section description"
+msgstr "Bölüm açıklaması"
+
+#: inc/customizer-parts/customizer-gdpr.php:106
+msgid "Section name"
+msgstr "Bölüm adı"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:40
+msgid "Select one or more categories"
+msgstr "Bir veya daha fazla kategori seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:30
+msgid "Select one or more pages"
+msgstr "Bir veya daha fazla sayfa seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:35
+msgid "Select one or more post"
+msgstr "Bir veya daha fazla gönderi seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:45
+msgid "Select one or more tags"
+msgstr "Bir veya daha fazla etiket seçin"
+
+#: inc/customizer-parts/customizer-social.php:209
+#: inc/customizer-parts/customizer-social.php:253
+#: inc/customizer-parts/customizer-social.php:298
+#: inc/customizer-parts/customizer-social.php:343
+msgid "Select Social Networks"
+msgstr "Sosyal Ağları Seçin"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:409
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:412
+msgid "Selected pages"
+msgstr "Seçilmiş sayfalar"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:407
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:410
+msgid "Selected posts"
+msgstr "Seçilen gönderiler"
+
+#: inc/customizer-parts/customizer-control.php:111
+msgid "SEO Settings"
+msgstr "SEO Ayarları"
+
+#: inc/customizer-parts/customizer-control.php:50
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: inc/customizer-parts/customizer-woocommerce.php:11
+msgid "Shop configuration "
+msgstr "Mağaza yapılandırması"
+
+#: functions.php:262
+msgid "Shop Sidebar"
+msgstr "Mağaza Kenar Çubuğu"
+
+#: inc/customizer-parts/customizer-control.php:527
+msgid "Show Author"
+msgstr "Yazarı Göster"
+
+#: inc/customizer-parts/customizer-control.php:518
+msgid "Show Category"
+msgstr "Kategori Göster"
+
+#: inc/customizer-parts/customizer-control.php:451
+msgid "Show Category Link"
+msgstr "Kategori Bağlantısını Göster"
+
+#: inc/customizer-parts/customizer-control.php:509
+msgid "Show Date"
+msgstr "Tarihi Göster"
+
+#: inc/customizer-parts/customizer-control.php:500
+msgid "Show Excerpt"
+msgstr "Alıntı Göster"
+
+#: inc/customizer-parts/customizer-toc.php:162
+msgid "Show H2 / H3"
+msgstr "H2 / H3'ü göster"
+
+#: inc/customizer-parts/customizer-toc.php:163
+msgid "Show H2 / H3 / H4"
+msgstr "H2 / H3 / H4'ü göster"
+
+#: inc/customizer-parts/customizer-toc.php:164
+msgid "Show H2 / H3 / H4 / H5"
+msgstr "H2 / H3 / H4 / H5'i göster"
+
+#: inc/customizer-parts/customizer-toc.php:165
+msgid "Show H2 / H3 / H4 / H5 / H6"
+msgstr "H2 / H3 / H4 / H5 / H6'yı göster"
+
+#: inc/customizer-parts/customizer-toc.php:161
+msgid "Show only H2"
+msgstr "Sadece H2'yi göster"
+
+#: inc/customizer-parts/customizer-control.php:442
+msgid "Show Related Posts"
+msgstr "İlgili Yazıları Göster"
+
+#: inc/customizer-parts/customizer-control.php:433
+#: inc/customizer-parts/customizer-control.php:491
+msgid "Show Thumbnails"
+msgstr "Küçük Resimleri Göster"
+
+#: inc/meta-box.php:85
+msgid "Sidebar"
+msgstr "Kenar Çubuğu"
+
+#: inc/customizer-parts/customizer-control.php:392
+msgid "Sidebar Order"
+msgstr "Kenar Çubuğu Düzeni"
+
+#: inc/customizer-parts/customizer-advertisment.php:31
+msgid "Single Ads"
+msgstr "Tekil Reklamlar"
+
+#: inc/customizer-parts/customizer-advertisment.php:51
+msgid "Single Mobile Ads"
+msgstr "Tek Mobil Reklamlar"
+
+#: header.php:28
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1017
+msgid "Slug Asc"
+msgstr "Kısa Bağlantı Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1013
+msgid "Slug Desc"
+msgstr "Kısa Bağlantı Azalan"
+
+#: inc/customizer-parts/customizer-advertisment.php:150
+msgid "Small Rectangle (300 x 250)"
+msgstr "Küçük Dikdörtgen (300 x 250)"
+
+#: inc/customizer-parts/customizer-social.php:35
+msgid "Social Settings"
+msgstr "Sosyal Ayarlar"
+
+#: inc/meta-box.php:126
+msgid "Social Shares"
+msgstr "Sosyal Paylaşımlar"
+
+#: template-parts/none/content-none.php:11
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Üzgünüz, ancak arama terimlerinizle eşleşen bir şey yok. Lütfen farklı "
+"anahtar kelimelerle tekrar deneyin."
+
+#: inc/customizer-parts/customizer-woocommerce.php:98
+msgid "Sort by…"
+msgstr "Göre sırala.."
+
+#: inc/customizer-parts/customizer-control.php:402
+msgid "Sticky Sidebar"
+msgstr "Yapışkan Kenar Çubuğu"
+
+#: inc/customizer-parts/customizer-control.php:73
+#: inc/customizer-parts/customizer-gdpr.php:171
+msgid "Strictly necessary cookies"
+msgstr "Kesinlikle gerekli çerezler"
+
+#: inc/customizer-parts/customizer-advertisment.php:145
+msgid "Style"
+msgstr "Stil"
+
+#: inc/meta-box.php:56
+msgid "Subtitle"
+msgstr "Altyazı"
+
+#: inc/customizer-parts/customizer-gdpr.php:252
+msgid "Tab position to change preferences"
+msgstr "Tercihleri değiştirmek için sekme konumu"
+
+#: inc/customizer-parts/customizer-toc.php:31 inc/meta-box.php:132
+msgid "Table of Content"
+msgstr "İçerik Tablosu"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:44
+msgid "Tags"
+msgstr "Etiketler"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:911
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:914
+msgid "Tags: "
+msgstr "Etiketler:"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1107
+msgid "Target"
+msgstr "Hedef"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:89
+msgid "Text Alignment"
+msgstr "Metin Hizalama"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:120
+msgid "Text Color"
+msgstr "Metin Rengi"
+
+#: inc/customizer-parts/customizer-gdpr.php:284
+msgid "Text of the accept button"
+msgstr "Kabul et düğmesinin metni"
+
+#: inc/customizer-parts/customizer-gdpr.php:297
+msgid "Text of the configuration button"
+msgstr "Yapılandırma düğmesinin metni"
+
+#: inc/customizer-parts/customizer-gdpr.php:310
+msgid "Text of the link to the cookies policy"
+msgstr "Çerez politikasına bağlantı metni"
+
+#: inc/extras.php:273
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Açıklama varsayılan olarak belirgin değildir ancak bazı temalar bunu "
+"gösterebilir."
+
+#: inc/customizer-parts/customizer-control.php:72
+msgid ""
+"These cookies are essential to provide you with the services available on "
+"our website and to enable you to use some features of our website. Without "
+"these cookies, we cannot provide some services on our website."
+msgstr ""
+"Bu çerezler, web sitemizde bulunan hizmetleri size sunmak ve web sitemizin "
+"bazı özelliklerini kullanmanızı sağlamak için gereklidir. Bu çerezler "
+"olmadan, web sitemizdeki bazı hizmetleri sağlayamayız."
+
+#: inc/customizer-parts/customizer-control.php:60
+msgid ""
+"These cookies are used to collect information to analyze traffic and how "
+"users use our website. For example, these cookies may collect data such as "
+"how long you have been browsing our website or which pages you visit, which "
+"helps us to understand how we can improve our website for you. The "
+"information collected with these tracking and performance cookies does not "
+"identify any individual visitor."
+msgstr ""
+"Bu çerezler, trafiği ve kullanıcıların web sitemizi nasıl kullandığını "
+"analiz etmek için bilgi toplamak amacıyla kullanılır. Örneğin, bu çerezler "
+"web sitemize ne kadar süredir göz attığınız veya hangi sayfaları ziyaret "
+"ettiğiniz gibi verileri toplayabilir ve bu da web sitemizi sizin için nasıl "
+"geliştirebileceğimizi anlamamıza yardımcı olur. Bu izleme ve performans "
+"çerezleri ile toplanan bilgiler herhangi bir ziyaretçiyi tanımlamaz."
+
+#: inc/customizer-parts/customizer-control.php:56
+msgid ""
+"These cookies are used to provide you with a more personalized experience "
+"and to remember your choices on our website, for example, we may use "
+"functionality cookies to remember your language preferences or your login "
+"details."
+msgstr ""
+"Bu çerezler size daha kişiselleştirilmiş bir deneyim sunmak ve web "
+"sitemizdeki seçimlerinizi hatırlamak için kullanılır; örneğin, dil "
+"tercihlerinizi veya giriş bilgilerinizi hatırlamak için işlevsellik "
+"çerezlerini kullanabiliriz."
+
+#: inc/customizer-parts/customizer-control.php:64
+msgid ""
+"These cookies are used to show you advertisements that may be of interest "
+"based on your browsing habits. These cookies, served by our content and/or "
+"advertising providers, may combine the information they collected from our "
+"website with other information collected by them in connection with your "
+"browser activities across their network of websites. If you choose to opt-"
+"out or disable tracking and advertising cookies, you will still see "
+"advertisements but these may not be of interest to you."
+msgstr ""
+"Bu çerezler, tarama alışkanlıklarınıza bağlı olarak ilginizi çekebilecek "
+"reklamları göstermek için kullanılır. İçerik ve/veya reklam sağlayıcılarımız "
+"tarafından sunulan bu çerezler, web sitemizden topladıkları bilgileri, web "
+"siteleri ağlarındaki tarayıcı etkinliklerinizle bağlantılı olarak "
+"topladıkları diğer bilgilerle birleştirebilir. İzleme ve reklam çerezlerini "
+"devre dışı bırakmayı veya devre dışı bırakmayı seçerseniz, reklamları "
+"görmeye devam edersiniz, ancak bunlar ilginizi çekmeyebilir."
+
+#: inc/meta-box.php:120 inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1137
+msgid "Thumbnail"
+msgstr "Küçük Resim"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1133
+msgid "Thumbnail Center (default)"
+msgstr "Küçük Resim Merkezi (varsayılan)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1129
+msgid "Thumbnail Size"
+msgstr "Küçük Resim Boyutu"
+
+#: inc/customizer-parts/customizer-toc.php:184 inc/meta-box.php:96
+msgid "Title"
+msgstr "Başlık"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1009
+msgid "Title Asc"
+msgstr "Başlık Artan"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1005
+msgid "Title Desc"
+msgstr "Başlık Açıklaması"
+
+#: inc/customizer-parts/customizer-gdpr.php:337
+msgid "Title of the cookie settings popup"
+msgstr "Çerez ayarları açılır penceresinin başlığı"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:137
+msgid "Title:"
+msgstr "Başlık:"
+
+#: inc/wpgallery.php:238
+msgid "Titles"
+msgstr "Başlıklar"
+
+#: inc/customizer-parts/customizer-toc.php:40
+msgid "TOC Shortcode <code>[orbital_toc]</code>"
+msgstr "TOC Kısa Kodu <code>[orbital_toc]</code>"
+
+#: inc/extras.php:259
+msgid "Top Description"
+msgstr "Üst Açıklama"
+
+#: inc/customizer-parts/customizer-control.php:61
+#: inc/customizer-parts/customizer-gdpr.php:181 inc/meta-box.php:186
+msgid "Traceability and performance cookies"
+msgstr "İzlenebilirlik ve performans çerezleri"
+
+#: inc/customizer-parts/customizer-control.php:65
+#: inc/customizer-parts/customizer-gdpr.php:186 inc/meta-box.php:187
+msgid "Tracking and advertising cookies"
+msgstr "İzleme ve reklam çerezleri"
+
+#: inc/customizer-parts/customizer-gdpr.php:377
+msgid ""
+"Tracking and advertising cookies are managed from the \"Advertising and "
+"Analytics\" menu."
+msgstr "İzleme ve reklam çerezleri \"Reklam ve Analiz\" menüsünden yönetilir."
+
+#: inc/customizer-parts/customizer-social.php:36
+#: inc/customizer-parts/customizer-social.php:44
+#: inc/customizer-parts/customizer-social.php:50
+#: inc/customizer-parts/customizer-social.php:56
+msgid ""
+"Twitter counts need connect to <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/</a>"
+msgstr ""
+"Twitter sayılarının <a target=\"_blank\" href=\"http://newsharecounts.com/\">"
+"http://newsharecounts.com/</a> adresine bağlanması gerekir"
+
+#: inc/customizer-parts/customizer-control.php:619
+msgid "Typo Body"
+msgstr "Yazım Hatası Gövde"
+
+#: inc/customizer-parts/customizer-control.php:609
+msgid "Typo Headings"
+msgstr "Yazım Hatası Başlıklar"
+
+#: inc/customizer-parts/customizer-control.php:599
+msgid "Typo Logo"
+msgstr "Tipo Logo"
+
+#: inc/customizer-parts/customizer-control.php:99
+msgid "Typography Settings"
+msgstr "Tipografi Ayarları"
+
+#: inc/customizer-parts/customizer-advertisment.php:187
+msgid "Unique"
+msgstr "Eşsiz"
+
+#: inc/customizer-parts/ei/control.php:23
+msgid "Upload a file to import customization settings for this theme."
+msgstr ""
+"Bu temanın özelleştirme ayarlarını içe aktarmak için bir dosya yükleyin."
+
+#: inc/customizer-parts/ei/control.php:32
+msgid "Uploading..."
+msgstr "Yükleniyor..."
+
+#: inc/woocommerce-filters.php:232 inc/woocommerce-filters.php:304
+msgid "View your shopping cart"
+msgstr "Alışveriş sepetinizi görüntüleyin"
+
+#: inc/customizer-parts/customizer-control.php:52
+msgid ""
+"We use cookies and other tracking techniques to improve your browsing "
+"experience on our website, to show you customized content and appropriate "
+"advertisements, to analyze traffic on our website and to understand where "
+"our visitors are coming from."
+msgstr ""
+"Web sitemizdeki gezinme deneyiminizi iyileştirmek, size özelleştirilmiş "
+"içerik ve uygun reklamlar göstermek, web sitemizdeki trafiği analiz etmek ve "
+"ziyaretçilerimizin nereden geldiğini anlamak için çerezleri ve diğer izleme "
+"tekniklerini kullanıyoruz."
+
+#: inc/customizer-parts/customizer-woocommerce.php:65
+msgid "What's new?"
+msgstr "Yeni ne var?"
+
+#: inc/customizer-parts/customizer-gdpr.php:234
+msgid "Widget position"
+msgstr "Bileşen konumu"
+
+#: inc/customizer-parts/customizer-social.php:29
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:37
+msgid "Woocommerce Breadcrumb Active"
+msgstr "Woocommerce  Ekmek Kırıntısı Açık"
+
+#: inc/customizer-parts/customizer-woocommerce.php:44
+msgid "Woocommerce Breadcrumb Align"
+msgstr "Woocommerce  Ekmek Kırıntısı Hizalama"
+
+#: inc/customizer-parts/customizer-woocommerce.php:16
+msgid "Woocommerce Breadcrumbs"
+msgstr "Woocommerce Ekmek Kırıntıları"
+
+#: inc/customizer-parts/customizer-woocommerce.php:10
+msgid "Woocommerce Home"
+msgstr "Woocommerce Anasayfası"
+
+#: inc/wpgallery.php:246
+msgid "Wrapper"
+msgstr "Sarıcı"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:168
+msgid "Write heading…"
+msgstr "Başlık yaz..."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1067
+msgid "Yoast SEO Meta Description"
+msgstr "Yoast SEO Meta Açıklama"
+
+#: inc/customizer-parts/customizer-control.php:600
+#: inc/customizer-parts/customizer-control.php:610
+#: inc/customizer-parts/customizer-control.php:620
+msgid "You can enter a URL. For example from Google Fonts."
+msgstr "Bir URL girebilirsiniz. Örneğin Google Fonts'tan."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:20
+msgid "Your site&#8217;s most recent Posts."
+msgstr "Sitenizin en son Gönderileri."
+
+#: inc/customizer-parts/customizer-performance.php:127
+msgid "“Preconnect” the location of your resources"
+msgstr "Kaynaklarınızın konumunu \"önbağlayın\""
+
+#: inc/customizer-parts/customizer-performance.php:148
+msgid "“Prefetch” the location of your resources"
+msgstr "kaynaklarınızın konumunu \"önçekin\""
+
+#: inc/customizer-parts/customizer-performance.php:26
+#: inc/customizer-parts/customizer-performance.php:46
+#: inc/customizer-parts/customizer-performance.php:66
+#: inc/customizer-parts/customizer-performance.php:86
+#: inc/customizer-parts/customizer-performance.php:106
+msgid "“Preload” the location of your resources"
+msgstr "kaynaklarınızın konumunu \"ön yükleyin\""

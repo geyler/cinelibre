@@ -1,0 +1,297 @@
+/* ==========================================================================
+   CineLibre "Sinopsis / Biografía" & "Ficha Técnica" Blocks (Frontend + Editor)
+   ========================================================================== */
+
+/* --- Sinopsis / Biografía Card --- */
+.cl-synopsis-card {
+    margin: 1.5rem 0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.15rem 1.35rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.cl-synopsis-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.cl-synopsis-header-left {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    min-width: 0;
+}
+
+.cl-synopsis-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #E7F3FF;
+    color: #1877F2;
+    flex-shrink: 0;
+    font-size: 15px;
+    line-height: 1;
+}
+
+.cl-synopsis-icon svg {
+    width: 17px !important;
+    height: 17px !important;
+    display: block !important;
+    stroke: currentColor !important;
+}
+
+.cl-synopsis-card--actor .cl-synopsis-icon {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.cl-synopsis-title {
+    position: static !important;
+    float: none !important;
+    display: inline-block !important;
+    font-family: 'Outfit', 'Inter', sans-serif !important;
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    line-height: 1.25 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+.cl-details-icon--actor {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.cl-synopsis-badge {
+    margin-left: auto;
+    flex-shrink: 0;
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.cl-synopsis-badge--actor {
+    background: #f5f3ff;
+    color: #6d28d9;
+}
+
+.cl-synopsis-card--actor .cl-synopsis-badge {
+    background: #f5f3ff;
+    color: #6d28d9;
+}
+
+.cl-synopsis-body p {
+    margin-top: 0;
+    margin-bottom: 0.85rem;
+    color: #334155;
+    line-height: 1.75;
+    font-size: 0.98rem;
+}
+
+.cl-synopsis-body p:last-child {
+    margin-bottom: 0;
+}
+
+.cl-custom-box-body ul,
+.cl-custom-box-body ol {
+    margin: 0.5rem 0 0.75rem 1.25rem;
+    padding: 0;
+    color: #334155;
+    line-height: 1.7;
+    font-size: 0.96rem;
+}
+
+.cl-custom-box-body ul {
+    list-style: disc;
+}
+
+.cl-custom-box-body ol {
+    list-style: decimal;
+}
+
+.cl-custom-box-body li {
+    margin-bottom: 0.35rem;
+}
+
+.cl-custom-box-body > *:last-child {
+    margin-bottom: 0;
+}
+
+/* --- Ficha Técnica / Detalles Card (Compact 3-Col PC / 2-Col Tablet) --- */
+.cl-details-card {
+    margin: 1.5rem 0;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.cl-details-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.cl-details-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #E7F3FF;
+    color: #1877F2;
+    flex-shrink: 0;
+}
+
+.cl-details-title {
+    font-family: 'Outfit', 'Inter', sans-serif !important;
+    font-size: 1.05rem !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+.cl-details-status-pill {
+    margin-left: auto;
+    padding: 2px 10px;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    background: #E7F3FF;
+    color: #166FE5;
+    border: 1px solid #BBD6FE;
+}
+
+.cl-details-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem 0.7rem;
+    margin: 0;
+}
+
+@media (min-width: 520px) {
+    .cl-details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) {
+    .cl-details-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.cl-details-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 0.42rem 0.65rem;
+    border-radius: 8px;
+    background: #f8fafc;
+    border: 1px solid #f1f5f9;
+}
+
+.cl-details-dt {
+    font-size: 0.66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.cl-details-dd {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.3;
+}
+
+.cl-details-item--status {
+    background: #E7F3FF;
+    border-color: #BBD6FE;
+}
+
+.cl-details-dd--status {
+    color: #166FE5;
+    font-weight: 700;
+}
+
+/* --- Editor Specific Styles for Ficha Técnica --- */
+.editor-styles-wrapper .cl-details-paste-box {
+    margin-bottom: 14px;
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px dashed #94a3b8;
+    border-radius: 10px;
+}
+
+.editor-styles-wrapper .cl-details-paste-textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: ui-monospace, monospace;
+    font-size: 12.5px;
+    box-sizing: border-box;
+}
+
+.editor-styles-wrapper .cl-details-editor-inputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 10px 14px;
+}
+
+.editor-styles-wrapper .cl-details-input-row {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.editor-styles-wrapper .cl-details-input-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #475569;
+}
+
+.editor-styles-wrapper .cl-details-input-field {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.86rem;
+    color: #0f172a;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.editor-styles-wrapper .cl-details-input-field:focus {
+    outline: none;
+    border-color: #1877F2;
+    box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.15);
+}

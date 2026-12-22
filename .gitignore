@@ -1,0 +1,40 @@
+# CineLibre Git + SQLite Portable WordPress .gitignore
+# Tracks: wp-content/database/.ht.sqlite, wp-content/db.php, wp-content/uploads/,
+#         wp-content/themes/cubasoft-theme/, active plugins, wp-config.php, .htaccess
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+wp-content/debug.log
+error_log
+php_errorlog
+
+# SQLite transient journal/WAL/lock files (keep .ht.sqlite tracked!)
+wp-content/database/*.sqlite-wal
+wp-content/database/*.sqlite-shm
+wp-content/database/*.sqlite-journal
+wp-content/database/*.lock
+wp-content/database/db-path.php
+wp-content/database/.ht.*/
+
+# Cache & generated optimization folders
+wp-content/cache/
+wp-content/litespeed/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/backup*/
+wp-content/ai1wm-backups/
+wp-content/w3tc-config/
+wp-content/uploads/wp-statistics/
+
+# LiteSpeed local conf backup & Hostinger autologin / private files
+.litespeed_conf.dat
+.htaccess.bk
+.private/
+create_autologin_*.php

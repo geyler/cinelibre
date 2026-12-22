@@ -1,0 +1,2015 @@
+# Copyright (C) 2024 Hostinger
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Affiliate theme 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hostinger-"
+"affiliate-theme\n"
+"Last-Translator: \n"
+"Language-Team: Lithuanian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-16T13:05:35+00:00\n"
+"PO-Revision-Date: 2025-05-01 17:01+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-affiliate-theme\n"
+"Language: lt_LT\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 "
+"&&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"X-Loco-Version: 2.7.2; wp-6.8.1"
+
+#: inc/woocommerce-filters.php:307
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d elementas"
+msgstr[1] "%d elementai"
+msgstr[2] "%d elementai"
+
+#: template-parts/header/header-default.php:57
+#: template-parts/header/header-jumbotron.php:28
+msgid "404: Page Not Found"
+msgstr "404: Puslapis nerastas"
+
+#: inc/customizer-parts/customizer-control.php:51
+msgid "Accept"
+msgstr "Priimti"
+
+#: inc/customizer-parts/customizer-control.php:117
+msgid "Accessibility Options"
+msgstr "Pasiekiamumo nustatymai"
+
+#: inc/customizer-parts/customizer-gdpr.php:91
+msgid "Activate"
+msgstr "Aktyvuoti"
+
+#: inc/meta-box.php:68
+msgid "Activate / Deactivate layout"
+msgstr "Aktyvuoti / išjungti išdėstymą"
+
+#: inc/customizer-parts/customizer-toc.php:69
+msgid "Activate on"
+msgstr "Aktyvuoti"
+
+#: inc/meta-box.php:154
+msgid "Add Custom Code"
+msgstr "Pridėti papildomą kodą"
+
+#: inc/meta-box.php:165
+msgid "Add Footer Code"
+msgstr "Pridėti poraštės kodą"
+
+#: inc/meta-box.php:159
+msgid "Add Header Code"
+msgstr "Pridėti antraštės kodą"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:58
+msgid "Add various elements with fully customisable links, images and titles."
+msgstr ""
+"Pridėti įvairių elementų su pilnai pritaikomomis nuorodomis, paveikslėliais "
+"ir pavadinimais."
+
+#: functions.php:161 functions.php:170 functions.php:180 functions.php:190
+#: functions.php:199 functions.php:208 functions.php:217 functions.php:226
+#: functions.php:235 functions.php:244 functions.php:254 functions.php:264
+msgid "Add widgets here."
+msgstr "Pridėti valdiklius čia."
+
+#: inc/customizer-parts/customizer-advertisment.php:15
+msgid "Adsense and Analytics"
+msgstr "Adsense ir Analytics"
+
+#: inc/customizer-parts/customizer-control.php:476
+msgid "Adsense Code"
+msgstr "Adsense kodas"
+
+#: inc/meta-box.php:114
+#| msgid "Advertisment"
+msgid "Advertisement"
+msgstr "Reklama"
+
+#: inc/customizer-parts/customizer-advertisment.php:87
+msgid "After Archive"
+msgstr "Po archyvo"
+
+#: inc/customizer-parts/customizer-advertisment.php:91
+msgid "After Archive Mobile"
+msgstr "Po archyvo mobiliajame"
+
+#: inc/customizer-parts/customizer-social.php:61
+#: inc/customizer-parts/customizer-toc.php:123
+msgid "After Content"
+msgstr "Po turinio"
+
+#: inc/customizer-parts/customizer-advertisment.php:88
+msgid "After Description Archive"
+msgstr "Po aprašymų archyvo"
+
+#: inc/customizer-parts/customizer-advertisment.php:92
+msgid "After Description Archive Mobile"
+msgstr "Po aprašymų archyvo mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:86
+msgid "After Featured Archive"
+msgstr "Po rekomenduojamų archyvo"
+
+#: inc/customizer-parts/customizer-advertisment.php:90
+msgid "After Featured Archive Mobile"
+msgstr "Po rekomenduojamų archyvo mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:68
+msgid "After Featured Home"
+msgstr "Po rekomenduojamų pagrindinio"
+
+#: inc/customizer-parts/customizer-advertisment.php:71
+msgid "After Featured Home Mobile"
+msgstr "Po rekomenduojamų pagrindinio mobiliajame"
+
+#: inc/customizer-parts/customizer-toc.php:121
+msgid "After First \"h2\""
+msgstr "Po pirmojo „H2“"
+
+#: inc/customizer-parts/customizer-advertisment.php:69
+msgid "After Home"
+msgstr "Po pagrindinio"
+
+#: inc/customizer-parts/customizer-advertisment.php:72
+msgid "After Home Mobile"
+msgstr "Po pagrindinio mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:81
+msgid "After Page Content"
+msgstr "Po puslapio turinio"
+
+#: inc/customizer-parts/customizer-advertisment.php:84
+msgid "After Page Content Mobile"
+msgstr "Po puslapio turinio mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:75
+msgid "After Single Content"
+msgstr "Po vieno turinio"
+
+#: inc/customizer-parts/customizer-advertisment.php:78
+msgid "After Single Content Mobile"
+msgstr "Po vieno turinio mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:133
+msgid "Alignment"
+msgstr "Lygiavimas"
+
+#: inc/customizer-parts/customizer-social.php:234
+#: inc/customizer-parts/customizer-social.php:278
+#: inc/customizer-parts/customizer-social.php:323
+#: inc/customizer-parts/customizer-social.php:368
+msgid "All devices"
+msgstr "Visi įrenginiai"
+
+#: inc/customizer-parts/customizer-toc.php:97
+msgid "Allow user to change visibility"
+msgstr "Leisti naudotojui keisti matomumą"
+
+#: inc/customizer-parts/customizer-advertisment.php:21
+msgid "Analytics and Adsense codes"
+msgstr "Analytics ir Adsense kodai"
+
+#: inc/customizer-parts/customizer-control.php:464
+msgid "Analytics Code"
+msgstr "Analytics kodas"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:103
+msgid "Anchor Text"
+msgstr "Inkaro tekstas"
+
+#: inc/customizer-parts/customizer-gdpr.php:166
+msgid "Appearance editor"
+msgstr "Išvaizdos redaktorius"
+
+#: inc/customizer-parts/customizer-advertisment.php:41
+msgid "Archive Ads"
+msgstr "Reklamų archyvas"
+
+#: inc/customizer-parts/customizer-advertisment.php:61
+msgid "Archive Mobile Ads"
+msgstr "Reklamų archyvas mobiliajame"
+
+#: inc/customizer-parts/customizer-social.php:27
+msgid "Archives"
+msgstr "Archyvai"
+
+#: functions.php:206
+msgid "Archives Sidebar"
+msgstr "Archyvų šoninė juosta"
+
+#: inc/customizer-parts/customizer-toc.php:55
+msgid "Auto insert for the following content types"
+msgstr "Automatinis įterpimas šiems turinio tipams"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:115
+msgid "Background Color"
+msgstr "Fono spalva"
+
+#: inc/customizer-parts/customizer-advertisment.php:85
+msgid "Before Archive"
+msgstr "Prieš archyvą"
+
+#: inc/customizer-parts/customizer-advertisment.php:89
+msgid "Before Archive Mobile"
+msgstr "Prieš archyvą mobiliajame"
+
+#: inc/customizer-parts/customizer-social.php:55
+#: inc/customizer-parts/customizer-toc.php:122
+msgid "Before Content"
+msgstr "Prieš turinį"
+
+#: inc/customizer-parts/customizer-toc.php:120
+msgid "Before First \"h2\""
+msgstr "Prieš pirmąjį „H2“"
+
+#: inc/customizer-parts/customizer-advertisment.php:67
+msgid "Before Home"
+msgstr "Prieš pagrindinį"
+
+#: inc/customizer-parts/customizer-advertisment.php:70
+msgid "Before Home Mobile"
+msgstr "Prieš pagrindinį mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:79
+msgid "Before Page Content"
+msgstr "Prieš puslapio turinį"
+
+#: inc/customizer-parts/customizer-advertisment.php:82
+msgid "Before Page Content Mobile"
+msgstr "Prieš puslapio turinį mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:73
+msgid "Before Single Content"
+msgstr "Prieš vieną turinį"
+
+#: inc/customizer-parts/customizer-advertisment.php:76
+msgid "Before Single Content Mobile"
+msgstr "Prieš vieną turinį mobiliajame"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1115
+msgid "Blank"
+msgstr "Tuščia"
+
+#: inc/customizer-parts/customizer-gdpr.php:218
+msgid "Block browsing"
+msgstr "Blokuoti naršymą"
+
+#: inc/customizer-parts/customizer-toc.php:142
+msgid "Bulleted list"
+msgstr "Sąrašas punktais"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1197
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1551
+msgid "Button"
+msgstr "Mygtukas"
+
+#: inc/template-tags.php:156
+msgid "by %s"
+msgstr "pagal %s"
+
+#: inc/wpgallery.php:242
+msgid "Caption"
+msgstr "Antraštė"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:39
+msgid "Categories"
+msgstr "Kategorijos"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:881
+msgid "Categories: "
+msgstr "Kategorijos:"
+
+#: inc/meta-box.php:108
+msgid "Category"
+msgstr "Kategorija"
+
+#: inc/customizer-parts/customizer-advertisment.php:137
+msgid "Center"
+msgstr "Centras"
+
+#: inc/customizer-parts/customizer-gdpr.php:238
+msgid "Centered"
+msgstr "Centruota"
+
+#: inc/customizer-parts/customizer-gdpr.php:379
+msgid "Change codes"
+msgstr "Keisti kodus"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:177
+msgid "Choose which type of cluster you want to create"
+msgstr "Pasirink, kokio tipo klasterį nori sukurti"
+
+#: inc/customizer-parts/ei/control.php:13
+msgid ""
+"Click the button below to export the customization settings for this theme."
+msgstr ""
+"Paspausk žemiau esantį mygtuką, kad eksportuotum šios temos nustatymus."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:346
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1573
+msgid "Cluster"
+msgstr "Klasteris"
+
+#: inc/customizer-parts/customizer-control.php:584
+msgid "Cluster Image Height"
+msgstr "Klasterio paveikslėlio aukštis"
+
+#: inc/customizer-parts/customizer-control.php:571
+msgid "Cluster Image Width"
+msgstr "Klasterio paveikslėlio plotis"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:109
+msgid "Color Settings"
+msgstr "Spalvų nustatymai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:964
+msgid "Columns"
+msgstr "Stulpeliai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1041
+msgid "Comment Count Asc"
+msgstr "Komentarų skaičius did."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1037
+msgid "Comment Count Desc"
+msgstr "Komentarų skaičius maž."
+
+#: comments.php:45
+msgid "Comment navigation"
+msgstr "Komentarų navigacija"
+
+#: comments.php:32
+msgid "Comments (%1$s)"
+msgstr "Komentarai (%1$s)"
+
+#: comments.php:19
+msgid "Comments are closed."
+msgstr "Komentarai uždaryti."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:306
+msgid "Complete"
+msgstr "Baigta"
+
+#: inc/customizer-parts/customizer-control.php:362
+msgid "Container Width"
+msgstr "Konteinerio plotis"
+
+#: functions.php:252
+msgid "Content 404"
+msgstr "Turinys 404"
+
+#: inc/customizer-parts/customizer-control.php:376
+msgid "Content-Sidebar Relation"
+msgstr "Turinio ir šoninės juostos santykis"
+
+#: inc/customizer-parts/customizer-gdpr.php:160
+msgid "Cookie Options (GDPR)"
+msgstr "Slapukų parinktys (BDAR)"
+
+#: inc/customizer-parts/customizer-gdpr.php:323
+msgid "Cookie Policy URL"
+msgstr "Slapukų politikos URL adresas"
+
+#: inc/customizer-parts/customizer-control.php:47
+msgid "Cookie settings"
+msgstr "Slapukų nustatymai"
+
+#: inc/customizer-parts/customizer-gdpr.php:270
+msgid "Cookie warning message"
+msgstr "Slapukų įspėjamasis pranešimas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1275
+msgid "Current Source"
+msgstr "Dabartinis šaltinis"
+
+#: inc/meta-box.php:62
+msgid "Custom Sidebar"
+msgstr "Pasirinktinė šoninė juosta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:57
+msgid "Customisable links"
+msgstr "Keičiamos nuorodos"
+
+#: inc/customizer-parts/customizer-toc.php:85
+msgid "Customize the Table of Content"
+msgstr "Turinio lentelės pritaikymas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1059
+msgid "Decription"
+msgstr "Aprašymas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1063
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1111
+msgid "Default"
+msgstr "Numatytasis"
+
+#: inc/customizer-parts/customizer-performance.php:241
+msgid "Default Prefetch URLs"
+msgstr "Numatytieji išankstiniai URL"
+
+#: inc/woocommerce-filters.php:66 inc/woocommerce-filters.php:84
+msgid "Detailed category info to appear below the product list"
+msgstr "Išsami informacija apie kategoriją pateikiama po produktų sąrašu"
+
+#: inc/woocommerce-filters.php:64 inc/woocommerce-filters.php:80
+msgid "Details"
+msgstr "Išsami informacija"
+
+#: inc/customizer-parts/customizer-social.php:229
+#: inc/customizer-parts/customizer-social.php:273
+#: inc/customizer-parts/customizer-social.php:318
+#: inc/customizer-parts/customizer-social.php:363
+msgid "Device Selector"
+msgstr "Įrenginio pasirinkimas"
+
+#: inc/customizer-parts/customizer-control.php:639
+msgid "Disable menu navigation by keyboard"
+msgstr "Meniu naršymo klaviatūra išjungimas"
+
+#: inc/customizer-parts/customizer-control.php:630
+msgid "Disable underline on links"
+msgstr "Išjungti nuorodų pabraukimą"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1576
+msgid "Display a grid of clusters from a variety of sources."
+msgstr "Rodyti iš įvairių šaltinių gautų klasterių tinklelį."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:281
+msgid "Display different clusters"
+msgstr "Rodyti skirtingus klasterius"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:148
+msgid "Display post date?"
+msgstr "Rodyti įrašo datą?"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:153
+msgid "Display thumbnail?"
+msgstr "Rodyti miniatiūrą?"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:288
+msgid "Displaying "
+msgstr "Rodoma"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:50
+msgid "Displays all pages that have the Pillar page option."
+msgstr "Rodo visus puslapius, kurie turi kertinio puslapio pasirinkimą."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:330
+msgid "Done"
+msgstr "Atlikta"
+
+#: inc/customizer-parts/ei/control.php:28
+msgid "Download and import image files?"
+msgstr "Atsisiųsti ir importuoti paveikslėlių failus?"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1234
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1267
+msgid "Edit"
+msgstr "Redaguoti"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:411
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:507
+msgid "Edit image"
+msgstr "Redaguoti paveikslėlį"
+
+#: inc/customizer-parts/customizer-social.php:334
+msgid "Enable After Content Social"
+msgstr "Įjungti socialinį po turinio"
+
+#: inc/customizer-parts/customizer-social.php:289
+msgid "Enable Before Content Social"
+msgstr "Įjungti socialinį prieš turinį"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1546
+msgid "Enable Button"
+msgstr "Įjungti mygtuką"
+
+#: inc/customizer-parts/customizer-gdpr.php:205
+msgid "Enable cookies "
+msgstr "Įjungti slapukus"
+
+#: inc/customizer-parts/customizer-social.php:222
+#: inc/customizer-parts/customizer-social.php:266
+#: inc/customizer-parts/customizer-social.php:311
+#: inc/customizer-parts/customizer-social.php:356
+msgid "Enable Count"
+msgstr "Įjungti skaičių"
+
+#: inc/customizer-parts/customizer-social.php:200
+msgid "Enable Fixed Bottom Social"
+msgstr "Įjungti fiksuotą apatinį soc."
+
+#: inc/customizer-parts/customizer-social.php:245
+msgid "Enable Fixed Side Social"
+msgstr "Įjungti fiksuotą šoninį soc."
+
+#: inc/customizer-parts/customizer-performance.php:227
+msgid "Enable Quicklink"
+msgstr "Įjungti greitąją nuorodą"
+
+#: inc/customizer-parts/customizer-export-import.php:166
+#: inc/customizer-parts/customizer-export-import.php:170
+msgid ""
+"Error importing settings! Please check that you uploaded a customizer export "
+"file."
+msgstr ""
+"Klaida importuojant nustatymus! Patikrink, ar įkėlei pritaikymo programos "
+"eksporto failą."
+
+#: inc/customizer-parts/customizer-export-import.php:154
+msgid "Error importing settings! Please try again."
+msgstr "Klaida importuojant nustatymus! Bandyk dar kartą."
+
+#: inc/customizer-parts/customizer-export-import.php:174
+msgid ""
+"Error importing settings! The settings you uploaded are not for the current "
+"theme."
+msgstr ""
+"Klaida importuojant nustatymus! Įkelti nustatymai nėra skirti dabartinei "
+"temai."
+
+#: inc/customizer-parts/customizer-control.php:536
+msgid "Excerpt Length"
+msgstr "Ištraukos ilgis"
+
+#: inc/customizer-parts/customizer-performance.php:195
+msgid "Exclude jQuery on Fix Render Blocking"
+msgstr "Neįtraukti jQuery į atvaizdavimo blokavimo tvarkymą"
+
+#: inc/customizer-parts/ei/control.php:10
+#: inc/customizer-parts/ei/control.php:15
+msgid "Export"
+msgstr "Eksportuoti"
+
+#: inc/customizer-parts/customizer-export-import.php:54
+msgid "Export/Import"
+msgstr "Eksportuoti / importuoti"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1182
+msgid "Featured"
+msgstr "Rekomenduojama"
+
+#: inc/meta-box.php:194
+msgid "File Optimization"
+msgstr "Failų optimizavimas"
+
+#: inc/customizer-parts/customizer-performance.php:157
+msgid "Fix Render Blocking"
+msgstr "Sutvarkyti atvaizdavimo blokavimą"
+
+#: inc/customizer-parts/customizer-performance.php:169
+msgid "Fix Render Blocking CSS"
+msgstr "Sutvarkyti atvaizdavimo blokavimą CSS"
+
+#: inc/customizer-parts/customizer-performance.php:182
+msgid "Fix Render Blocking JS"
+msgstr "Sutvarkyti atvaizdavimo blokavimą JS"
+
+#: inc/customizer-parts/customizer-social.php:43
+msgid "Fixed Bottom"
+msgstr "Fiksuota apačia"
+
+#: inc/customizer-parts/customizer-social.php:49
+msgid "Fixed Side"
+msgstr "Fiksuota pusė"
+
+#: inc/customizer-parts/customizer-advertisment.php:149
+msgid "Fluid (100%)"
+msgstr "Užpildytas (100 %)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1089
+msgid "Follow"
+msgstr "Sekti"
+
+#: inc/customizer-parts/customizer-gdpr.php:239 inc/meta-box.php:79
+msgid "Footer"
+msgstr "Poraštė"
+
+#: functions.php:215
+msgid "Footer Widget Area 1"
+msgstr "Poraštės valdiklio sritis 1"
+
+#: functions.php:224
+msgid "Footer Widget Area 2"
+msgstr "Poraštės valdiklio sritis 2"
+
+#: functions.php:233
+msgid "Footer Widget Area 3"
+msgstr "Poraštės valdiklio sritis 3"
+
+#: functions.php:242
+msgid "Footer Widget Area 4"
+msgstr "Poraštės valdiklio sritis 4"
+
+#: inc/meta-box.php:176
+msgid "Force GDPR for code above"
+msgstr "Priverstinis GDPR taikymas aukščiau pateiktam kodui"
+
+#: inc/customizer-parts/customizer-toc.php:149
+msgid "Format"
+msgstr "Formatas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1153
+msgid "Full"
+msgstr "Pilnas"
+
+#: inc/customizer-parts/customizer-control.php:57
+#: inc/customizer-parts/customizer-gdpr.php:176 inc/meta-box.php:185
+msgid "Functionality Cookies"
+msgstr "Funkciniai slapukai"
+
+#: inc/meta-box.php:182
+msgid "GDPR type of code above"
+msgstr "GDPR tipo kodas aukščiau"
+
+#: inc/customizer-parts/customizer-advertisment.php:154
+msgid "Half Page (300 x 600)"
+msgstr "Pusė puslapio (300 x 600)"
+
+#: inc/meta-box.php:73
+msgid "Header"
+msgstr "Antraštė"
+
+#: inc/customizer-parts/customizer-toc.php:172
+msgid "Headers"
+msgstr "Antraštės"
+
+#. translators: %s: heading level e.g: "1", "2", "3"
+#: inc/gutenberg/assets/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/src/headings/components/heading-toolbar.jsx:18
+msgid "Heading %d"
+msgstr "Antraštė %d"
+
+#: inc/customizer-parts/customizer-advertisment.php:199
+msgid "Heading H2"
+msgstr "H2 antraštė"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:81
+msgid "Heading Settings"
+msgstr "Antraštės nustatymai"
+
+#: inc/customizer-parts/customizer-toc.php:109
+msgid "Hide initially"
+msgstr "Iš pradžių paslėpti"
+
+#: inc/customizer-parts/customizer-social.php:28
+msgid "Home"
+msgstr "Pagrindinis"
+
+#: inc/customizer-parts/customizer-advertisment.php:26
+msgid "Home Ads"
+msgstr "Pagrindinio reklamos"
+
+#: inc/customizer-parts/customizer-advertisment.php:46
+msgid "Home Mobile Ads"
+msgstr "Pagrindinio reklamos mobiliajame"
+
+#: inc/customizer-parts/customizer-woocommerce.php:85
+msgid "Home Section"
+msgstr "Pagrindinio puslapio sekcija"
+
+#. Author of the theme
+#: style.css inc/gutenberg/gutenberg.php:57
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#. Theme Name of the theme
+#. Description of the theme
+#: style.css
+msgid "Hostinger Affiliate"
+msgstr "Hostinger partnerių programa"
+
+#: inc/back-compat.php:25 inc/back-compat.php:31 inc/back-compat.php:39
+msgid ""
+"Hostinger affiliate theme requires at least WordPress version 4.7. You are "
+"running version %s. Please upgrade and try again."
+msgstr ""
+"Hostinger partnerių tema reikalauja bent WordPress 4.7 versijos. Dabar "
+"naudoji %s versiją. Atnaujink versiją ir bandyk dar kartą."
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://hostinger.com/"
+msgstr "https://hostinger.com/"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1001
+msgid "ID Asc"
+msgstr "ID maž."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:997
+msgid "ID Desc"
+msgstr "ID did."
+
+#: inc/customizer-parts/customizer-social.php:230
+#: inc/customizer-parts/customizer-social.php:274
+#: inc/customizer-parts/customizer-social.php:319
+#: inc/customizer-parts/customizer-social.php:364
+msgid "If you have a cache plugin, maybe you should refresh cache."
+msgstr "Jei turi kešavimo įskiepį, gali pabandyti perkrauti jo atmintį."
+
+#: inc/customizer-parts/customizer-toc.php:41
+msgid ""
+"If you would like to fully customise the position of the table of contents, "
+"you can use the <code>[orbital_toc]</code> shortcode by placing it at the "
+"desired position of your post, page or custom post type. This method allows "
+"you to generate the table of contents overwriting the selected option in "
+"<code>Position</code>."
+msgstr ""
+"Jei nori laisvai pritaikyti turinio lentelės padėtį, gali naudoti trumpąjį "
+"kodą <code>[orbital_toc]</code>, patalpinant jį norimoje įrašo, puslapio ar "
+"pasirinktinio įrašo tipo vietoje. Šis būdas leidžia tau sukurti turinio "
+"lentelę, perrašant pasirinktą <code>Position</code> pasirinkimą."
+
+#: inc/customizer-parts/ei/control.php:20
+#: inc/customizer-parts/ei/control.php:33
+msgid "Import"
+msgstr "Importas"
+
+#: inc/woocommerce-filters.php:220
+msgid "In Stock"
+msgstr "Yra sandėlyje"
+
+#: inc/customizer-parts/customizer-toc.php:179 inc/toc.php:169
+msgid "Index"
+msgstr "Indeksas"
+
+#: inc/customizer-parts/customizer-control.php:469
+msgid "Insert Analytics Code with script tag"
+msgstr "Analytics kodo įterpimas su skripto žyma"
+
+#: inc/customizer-parts/customizer-control.php:481
+msgid "Insert the Adsense code with the script tag"
+msgstr "Adsense kodo įterpimas su skripto žyma"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:24
+msgid ""
+"Introduce new sections and organize content to help visitors (and search "
+"engines) understand the structure of your content."
+msgstr ""
+"Įvesk naujas sekcijas ir tvarkyk turinį, kad lankytojai (ir paieškos "
+"sistemos) lengviau suprastų turinio struktūrą."
+
+#: inc/customizer-parts/customizer-control.php:572
+#: inc/customizer-parts/customizer-control.php:585
+#: inc/customizer-parts/customizer-performance.php:210
+msgid "It is necessary to regenerate all miniatures"
+msgstr "Būtina regeneruoti visas miniatiūras"
+
+#: template-parts/none/content-none.php:15
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr "Panašu, kad nerandame to, ko ieškai. Galbūt paieška gali padėti."
+
+#: inc/customizer-parts/customizer-gdpr.php:135
+#: inc/customizer-parts/customizer-gdpr.php:374
+msgid "Javascript codes"
+msgstr "Javascript kodai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1149
+msgid "Large"
+msgstr "Didelis"
+
+#: inc/customizer-parts/customizer-advertisment.php:152
+msgid "Large Rectangle (360 x 280)"
+msgstr "Didelis stačiakampis (360 x 280)"
+
+#: functions.php:118
+msgid "Lasts Posts"
+msgstr "Paskutiniai įrašai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1208
+msgid "Layout"
+msgstr "Išdėstymas"
+
+#: inc/customizer-parts/customizer-control.php:87
+msgid "Layout Settings"
+msgstr "Išdėstymo nustatymai"
+
+#: inc/customizer-parts/customizer-performance.php:208
+msgid "Lazy Load (Experimental)"
+msgstr "Lazy Load (eksperimentinis)"
+
+#: inc/customizer-parts/customizer-advertisment.php:153
+msgid "Leaderboard (728 x 90)"
+msgstr "Lyderių lenta (728 x 90)"
+
+#: inc/customizer-parts/customizer-advertisment.php:138
+#: inc/customizer-parts/customizer-gdpr.php:256
+#: inc/customizer-parts/customizer-woocommerce.php:48
+msgid "Left"
+msgstr "Kairė"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:82
+msgid "Level"
+msgstr "Lygis"
+
+#: inc/customizer-parts/customizer-control.php:332
+msgid "Link Color"
+msgstr "Nuorodos spalva"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1514
+msgid "Link Settings"
+msgstr "Nuorodų nustatymai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1085
+msgid "Links"
+msgstr "Nuorodos"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:156
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:134
+msgid "Loading"
+msgstr "Kraunama"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:706
+msgid "Loading Clusters"
+msgstr "Kraunami klasteriai"
+
+#: inc/customizer-parts/customizer-control.php:105
+msgid "Loops Settings"
+msgstr "Kilpų nustatymai"
+
+#: inc/wpgallery.php:234
+msgid "Masonry"
+msgstr "Mozaika"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1141
+msgid "Medium"
+msgstr "Vidutinis"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1145
+msgid "Medium Large"
+msgstr "Vidutinis didelis"
+
+#: inc/customizer-parts/customizer-advertisment.php:151
+msgid "Medium Rectangle (336 x 280)"
+msgstr "Vidutinis stačiakampis (336 x 280)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1033
+msgid "Menu Order Asc"
+msgstr "Meniu tvarka did."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1029
+msgid "Menu Order Desc"
+msgstr "Meniu tvarka maž."
+
+#: inc/meta-box.php:102
+msgid "Meta"
+msgstr "Meta"
+
+#: inc/customizer-parts/customizer-advertisment.php:205
+msgid "Middle After Number"
+msgstr "Vidurys po numerio"
+
+#: inc/customizer-parts/customizer-advertisment.php:194
+msgid "Middle After Tag"
+msgstr "Vidurys po žymės"
+
+#: inc/customizer-parts/customizer-advertisment.php:183
+msgid "Middle Mode"
+msgstr "Vidurio režimas"
+
+#: inc/customizer-parts/customizer-advertisment.php:80
+msgid "Middle Page Content"
+msgstr "Puslapio vidurio turinys"
+
+#: inc/customizer-parts/customizer-advertisment.php:83
+msgid "Middle Page Content Mobile"
+msgstr "Puslapio vidurio turinys mobiliajame"
+
+#: inc/customizer-parts/customizer-advertisment.php:74
+msgid "Middle Single Content"
+msgstr "Vienas vidurio turinys"
+
+#: inc/customizer-parts/customizer-advertisment.php:77
+msgid "Middle Single Content Mobile"
+msgstr "Vienas vidurio turinys mobiliajame"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:993
+msgid "Modified Date Asc"
+msgstr "Keitimo data did."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:989
+msgid "Modified Date Desc"
+msgstr "Keitimo data maž."
+
+#: inc/meta-box.php:51
+msgid "Modify appearance"
+msgstr "Keisti išvaizdą"
+
+#: inc/customizer-parts/customizer-control.php:341
+msgid "Navbar Background Color"
+msgstr "Navigacijos juostos fono spalva"
+
+#: inc/customizer-parts/customizer-control.php:350
+msgid "Navbar Link Color"
+msgstr "Navigacijos juostos nuorodos spalva"
+
+#: inc/customizer-parts/customizer-control.php:411
+msgid "Navbar Search"
+msgstr "Navigacijos juostos paieška"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:981
+msgid "New First"
+msgstr "Naujas pirmiau"
+
+#: functions.php:197
+#| msgid "No advertisment Sidebar"
+msgid "No advertisement Sidebar"
+msgstr "Šoninė juosta be reklamos"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:160
+msgid "No categories found"
+msgstr "Kategorijų nerasta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1093
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1536
+msgid "No Follow"
+msgstr "Nesekti"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:429
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:525
+msgid "No image"
+msgstr "Nėra paveikslėlio"
+
+#: inc/customizer-parts/customizer-toc.php:143
+msgid "No numbers or bullet point"
+msgstr "Be skaičių ar punktų"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:198
+msgid "No pages found"
+msgstr "Puslapių nerasta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:713
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:197
+msgid "No posts found"
+msgstr "Įrašų nerasta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:138
+msgid "No tags found"
+msgstr "Žymų nerasta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1071
+msgid "None"
+msgstr "Nieko"
+
+#: template-parts/none/content-none.php:5
+msgid "Nothing Found"
+msgstr "Nieko nerasta"
+
+#: inc/customizer-parts/customizer-control.php:550
+msgid "Number of columns"
+msgstr "Stulpelių skaičius"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:142
+msgid "Number of posts to show:"
+msgstr "Rodomų įrašų skaičius:"
+
+#: inc/customizer-parts/customizer-woocommerce.php:102
+msgid "Number of products"
+msgstr "Produktų skaičius"
+
+#: inc/customizer-parts/customizer-toc.php:141
+msgid "Numbered list"
+msgstr "Numeruotas sąrašas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:985
+msgid "Old First"
+msgstr "Seni pirmiau"
+
+#: inc/customizer-parts/customizer-performance.php:152
+msgid ""
+"One domain per line. Format //example.com \n"
+"Ex. //fonts.googleapis.com"
+msgstr ""
+"Vienas domenas vienoje eilutėje. Formatas //example.com\n"
+"Pvz. //fonts.googleapis.com"
+
+#: inc/customizer-parts/customizer-performance.php:245
+msgid "One per line"
+msgstr "Po vieną eilutėje"
+
+#: inc/customizer-parts/customizer-performance.php:30
+msgid ""
+"One per line \n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"Po vieną eilutėje\n"
+"Pvz. https://example.com/font.woff2"
+
+#: inc/customizer-parts/customizer-performance.php:90
+msgid ""
+"One per line \n"
+"Ex. https://example.com/image.jpg"
+msgstr ""
+"Po vieną eilutėje\n"
+"Pvz. https://example.com/image.jpg"
+
+#: inc/customizer-parts/customizer-performance.php:70
+msgid ""
+"One per line \n"
+"Ex. https://example.com/script.css"
+msgstr ""
+"Po vieną eilutėje\n"
+"Pvz. https://example.com/script.css"
+
+#: inc/customizer-parts/customizer-performance.php:50
+msgid ""
+"One per line \n"
+"Ex. https://example.com/style.css"
+msgstr ""
+"Po vieną eilutėje\n"
+"Pvz. https://example.com/style.css"
+
+#: inc/customizer-parts/customizer-performance.php:110
+msgid ""
+"One per line \n"
+"Ex. https://example.com/videoembed/"
+msgstr ""
+"Po vieną eilutėje\n"
+"Pvz. https://example.com/videoembed/"
+
+#: inc/customizer-parts/customizer-performance.php:131
+msgid ""
+"One url per line\n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"Vienas URL eilutėje\n"
+"Pvz. https://example.com/font.woff2"
+
+#: inc/customizer-parts/customizer-social.php:236
+#: inc/customizer-parts/customizer-social.php:280
+#: inc/customizer-parts/customizer-social.php:325
+#: inc/customizer-parts/customizer-social.php:370
+msgid "Only Desktop"
+msgstr "Tik kompiuterio versija"
+
+#: inc/customizer-parts/customizer-social.php:235
+#: inc/customizer-parts/customizer-social.php:279
+#: inc/customizer-parts/customizer-social.php:324
+#: inc/customizer-parts/customizer-social.php:369
+msgid "Only Mobile"
+msgstr "Tik mobili versija"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1541
+msgid "Open in new tab"
+msgstr "Atidaryti naujame skirtuke"
+
+#: inc/meta-box.php:269
+msgid "Option Page"
+msgstr "Pasirinkimų puslapis"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:22
+msgid "Orbital Headings"
+msgstr "Orbitinės antraštės"
+
+#: inc/customizer-parts/customizer-control.php:420
+msgid "Orbital Menu"
+msgstr "Orbitinis meniu"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:23
+msgid "Orbital: Recent Posts"
+msgstr "Orbitinis: paskutinis įrašas"
+
+#: inc/customizer-parts/customizer-woocommerce.php:93
+msgid "Order by"
+msgstr "Rikiuoti pagal"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:977
+msgid "Order Clusters By"
+msgstr "Rikiuoti klasterius pagal"
+
+#: inc/customizer-parts/customizer-control.php:69
+#: inc/customizer-parts/customizer-gdpr.php:191 inc/meta-box.php:188
+msgid "Other cookies"
+msgstr "Kiti slapukai"
+
+#: inc/customizer-parts/customizer-control.php:68
+msgid "Other cookies not covered in the previous points."
+msgstr "Kiti ankstesniuose punktuose neaptarti slapukai."
+
+#: inc/customizer-parts/customizer-social.php:26
+msgid "Page"
+msgstr "Puslapis"
+
+#: inc/customizer-parts/customizer-advertisment.php:36
+msgid "Page Ads"
+msgstr "Puslapio skelbimai"
+
+#: functions.php:188
+msgid "Page Home Sidebar"
+msgstr "Pradžios puslapio šoninė juosta"
+
+#: inc/customizer-parts/customizer-advertisment.php:56
+msgid "Page Mobile Ads"
+msgstr "Puslapio mobilieji skelbimai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:29
+msgid "Pages"
+msgstr "Puslapiai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:247
+msgid "Pages list"
+msgstr "Puslapių sąrašas"
+
+#: functions.php:168
+msgid "Pages Sidebar"
+msgstr "Puslapių šoninė juosta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:891
+msgid "Pages: "
+msgstr "Puslapiai:"
+
+#: inc/customizer-parts/customizer-advertisment.php:198
+msgid "Paragraph"
+msgstr "Pastraipa"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1025
+msgid "Parent Asc"
+msgstr "Tėvinis did."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1021
+msgid "Parent Desc"
+msgstr "Tėvinis maž."
+
+#: inc/customizer-parts/customizer-performance.php:9
+msgid "Performance Settings"
+msgstr "Našumo nustatymai"
+
+#. Template Name of the theme
+msgid "Pilar Page"
+msgstr "Kertinis puslapis"
+
+#: inc/meta-box.php:149
+msgid "Pillar Page"
+msgstr "Kertinis puslapis"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:49
+msgid "Pillar Pages"
+msgstr "Kertiniai puslapiai"
+
+#: functions.php:178
+#| msgid "Pilar Pages Sidebar"
+msgid "Pillar Pages Sidebar"
+msgstr "Kertinių puslapių šoninė juosta"
+
+#: inc/customizer-parts/customizer-export-import.php:35
+msgid "Please choose a file to import."
+msgstr "Pasirink importuojamą failą."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:316
+msgid "Please select at least one category to display"
+msgstr "Pasirink bent vieną kategoriją rodymui"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:315
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:321
+msgid "Please select at least one page to display"
+msgstr "Pasirink bent vieną puslapį rodymui"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:320
+msgid "Please select at least one tag to display"
+msgstr "Pasirink bent vieną žymą rodymui"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:314
+msgid "Please select which clusters you'd like to display"
+msgstr "Pasirink, kuriuos klasterius norėtum rodyti"
+
+#: inc/customizer-parts/customizer-toc.php:129
+msgid "Position"
+msgstr "Pozicija"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:34
+msgid "Post"
+msgstr "Įrašas"
+
+#: inc/customizer-parts/customizer-social.php:216
+#: inc/customizer-parts/customizer-social.php:260
+#: inc/customizer-parts/customizer-social.php:305
+#: inc/customizer-parts/customizer-social.php:350
+msgid "Post Types"
+msgstr "Įrašų tipai"
+
+#: inc/customizer-parts/customizer-social.php:25
+msgid "Posts"
+msgstr "Įrašai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:246
+msgid "Posts list"
+msgstr "Įrašų sąrašas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1167
+msgid "Posts per page"
+msgstr "Įrašai puslapyje"
+
+#: inc/customizer-parts/customizer-control.php:93
+msgid "Posts Settings"
+msgstr "Įrašų nustatymai"
+
+#: functions.php:159
+msgid "Posts Sidebar"
+msgstr "Įrašų šoninė juosta"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:902
+msgid "Posts: "
+msgstr "Įrašai:"
+
+#: inc/customizer-parts/customizer-performance.php:116
+msgid "Preconnect (URL)"
+msgstr "Išankstinis prisijungimas (URL)"
+
+#: inc/customizer-parts/customizer-performance.php:137
+msgid "Prefetch (Domain)"
+msgstr "Išankstinis paėmimas (domenas)"
+
+#: inc/customizer-parts/customizer-performance.php:95
+msgid "Preload Embed (iframes)"
+msgstr "Išankstinis įterpimo įkėlimas (iframes)"
+
+#: inc/customizer-parts/customizer-performance.php:15
+msgid "Preload Fonts"
+msgstr "Išankstinis šriftų įkėlimas"
+
+#: inc/customizer-parts/customizer-performance.php:75
+msgid "Preload Images"
+msgstr "Išankstinis vaizdų įkėlimas"
+
+#: inc/customizer-parts/customizer-performance.php:55
+msgid "Preload Scripts (JS)"
+msgstr "Išankstinis skriptų įkėlimas (JS)"
+
+#: inc/customizer-parts/customizer-performance.php:35
+msgid "Preload Styles (CSS)"
+msgstr "Išankstinis stilių įkėlimas (CSS)"
+
+#: inc/customizer-parts/customizer-woocommerce.php:66
+msgid "Price"
+msgstr "Kaina"
+
+#: functions.php:60
+msgid "Primary Menu"
+msgstr "Pirminis meniu"
+
+#: inc/customizer-parts/customizer-woocommerce.php:109
+msgid "Product Quantity"
+msgstr "Produktų kiekis"
+
+#: inc/customizer-parts/customizer-performance.php:215
+msgid "Quick Link"
+msgstr "Greitoji nuoroda"
+
+#: inc/customizer-parts/customizer-woocommerce.php:64
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1045
+msgid "Random"
+msgstr "Atsitiktinis"
+
+#: inc/customizer-parts/customizer-control.php:22
+msgid "Read more"
+msgstr "Skaityti daugiau"
+
+#: inc/customizer-parts/customizer-control.php:562
+msgid "Read More Text"
+msgstr "Skaityti daugiau tekstas"
+
+#: inc/customizer-parts/customizer-control.php:49
+msgid "Read Our Cookie Policy"
+msgstr "Perskaityk mūsų slapukų politiką"
+
+#: template-parts/none/content-none.php:9
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Pasiruošęs paskelbti pirmąjį įrašą? <a href=\"%1$s\">Pradėk čia</a>."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:34
+msgid "Recent Posts"
+msgstr "Naujausi įrašai"
+
+#: inc/meta-box.php:138 template-parts/single/content-related.php:16
+msgid "Related Posts"
+msgstr "Susiję įrašai"
+
+#: inc/customizer-parts/customizer-advertisment.php:16
+msgid ""
+"Remember the limitations and <a rel=\"nofollow\" target=\"_blank\" "
+"href=\"https://support.google.com/adsense/answer/48182\">Google Adsense "
+"policies</a>."
+msgstr ""
+"Nepamiršk apribojimų ir <a rel=\"nofollow\" target=\"_blank\" href=\"https:"
+"//support.google.com/adsense/answer/48182\">„Google Adsense“ politikos</a>."
+
+#: inc/customizer-parts/customizer-performance.php:10
+msgid ""
+"Remember to test each function separately and check the website for errors."
+msgstr ""
+"Nepamiršk išbandyti kiekvienos funkcijos atskirai ir patikrinti, ar "
+"svetainėje nėra klaidų."
+
+#: inc/customizer-parts/customizer-advertisment.php:139
+#: inc/customizer-parts/customizer-gdpr.php:257
+#: inc/customizer-parts/customizer-woocommerce.php:49
+msgid "Right"
+msgstr "Dešinė"
+
+#: inc/customizer-parts/customizer-control.php:46
+msgid "Save settings"
+msgstr "Išsaugoti nustatymus"
+
+#: inc/customizer-parts/customizer-gdpr.php:350
+msgid "Save settings button"
+msgstr "Nustatymų išsaugojimo mygtukas"
+
+#: inc/customizer-parts/customizer-advertisment.php:188
+msgid "Scroll"
+msgstr "Slinkti"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:90
+msgid "Search for categories"
+msgstr "Ieškoti kategorijų"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:113
+msgid "Search for pages to display"
+msgstr "Ieškoti rodomų puslapių"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:113
+msgid "Search for posts to display"
+msgstr "Ieškoti rodomų įrašų"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:70
+msgid "Search for tags"
+msgstr "Ieškoti žymų"
+
+#: searchform.php:14 template-parts/search/content-search-navbar.php:36
+msgid "Search for:"
+msgstr "Ieškoti:"
+
+#: template-parts/header/header-default.php:54
+#: template-parts/header/header-jumbotron.php:25
+msgid "Search results for %s"
+msgstr "Paieškos rezultatai %s"
+
+#: inc/customizer-parts/customizer-gdpr.php:120
+msgid "Section description"
+msgstr "Sekcijos aprašymas"
+
+#: inc/customizer-parts/customizer-gdpr.php:106
+msgid "Section name"
+msgstr "Sekcijos pavadinimas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:40
+msgid "Select one or more categories"
+msgstr "Pasirink vieną ar daugiau kategorijų"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:30
+msgid "Select one or more pages"
+msgstr "Pasirink vieną ar daugiau puslapių"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:35
+msgid "Select one or more post"
+msgstr "Pasirink vieną ar daugiau įrašų"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:45
+msgid "Select one or more tags"
+msgstr "Pasirink vieną ar daugiau žymų"
+
+#: inc/customizer-parts/customizer-social.php:209
+#: inc/customizer-parts/customizer-social.php:253
+#: inc/customizer-parts/customizer-social.php:298
+#: inc/customizer-parts/customizer-social.php:343
+msgid "Select Social Networks"
+msgstr "Pasirink socialinius tinklus"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:409
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:412
+msgid "Selected pages"
+msgstr "Pasirinkti puslapiai"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:407
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:410
+msgid "Selected posts"
+msgstr "Pasirinkti įrašai"
+
+#: inc/customizer-parts/customizer-control.php:111
+msgid "SEO Settings"
+msgstr "SEO nustatymai"
+
+#: inc/customizer-parts/customizer-control.php:50
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: inc/customizer-parts/customizer-woocommerce.php:11
+msgid "Shop configuration "
+msgstr "Parduotuvės konfigūracija"
+
+#: functions.php:262
+msgid "Shop Sidebar"
+msgstr "Parduotuvės šoninė juosta"
+
+#: inc/customizer-parts/customizer-control.php:527
+msgid "Show Author"
+msgstr "Rodyti autorių"
+
+#: inc/customizer-parts/customizer-control.php:518
+msgid "Show Category"
+msgstr "Rodyti kategoriją"
+
+#: inc/customizer-parts/customizer-control.php:451
+msgid "Show Category Link"
+msgstr "Rodyti kategorijos nuorodą"
+
+#: inc/customizer-parts/customizer-control.php:509
+msgid "Show Date"
+msgstr "Rodyti datą"
+
+#: inc/customizer-parts/customizer-control.php:500
+msgid "Show Excerpt"
+msgstr "Rodyti ištrauką"
+
+#: inc/customizer-parts/customizer-toc.php:162
+msgid "Show H2 / H3"
+msgstr "Rodyti H2 / H3"
+
+#: inc/customizer-parts/customizer-toc.php:163
+msgid "Show H2 / H3 / H4"
+msgstr "Rodyti H2 / H3 / H4"
+
+#: inc/customizer-parts/customizer-toc.php:164
+msgid "Show H2 / H3 / H4 / H5"
+msgstr "Rodyti H2 / H3 / H4 / H5"
+
+#: inc/customizer-parts/customizer-toc.php:165
+msgid "Show H2 / H3 / H4 / H5 / H6"
+msgstr "Rodyti H2 / H3 / H4 / H5 / H6"
+
+#: inc/customizer-parts/customizer-toc.php:161
+msgid "Show only H2"
+msgstr "Rodyti tik H2"
+
+#: inc/customizer-parts/customizer-control.php:442
+msgid "Show Related Posts"
+msgstr "Rodyti susijusius įrašus"
+
+#: inc/customizer-parts/customizer-control.php:433
+#: inc/customizer-parts/customizer-control.php:491
+msgid "Show Thumbnails"
+msgstr "Rodyti miniatiūras"
+
+#: inc/meta-box.php:85
+msgid "Sidebar"
+msgstr "Šoninė juosta"
+
+#: inc/customizer-parts/customizer-control.php:392
+msgid "Sidebar Order"
+msgstr "Šoninės juostos tvarka"
+
+#: inc/customizer-parts/customizer-advertisment.php:31
+msgid "Single Ads"
+msgstr "Pavieniai skelbimai"
+
+#: inc/customizer-parts/customizer-advertisment.php:51
+msgid "Single Mobile Ads"
+msgstr "Pavieniai skelbimai mobiliajame"
+
+#: header.php:28
+msgid "Skip to content"
+msgstr "Pereiti prie turinio"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1017
+msgid "Slug Asc"
+msgstr "Slug did."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1013
+msgid "Slug Desc"
+msgstr "Slug maž."
+
+#: inc/customizer-parts/customizer-advertisment.php:150
+msgid "Small Rectangle (300 x 250)"
+msgstr "Mažas stačiakampis (300 x 250)"
+
+#: inc/customizer-parts/customizer-social.php:35
+msgid "Social Settings"
+msgstr "Soc. nustatymai"
+
+#: inc/meta-box.php:126
+msgid "Social Shares"
+msgstr "Soc. pasidalijimai"
+
+#: template-parts/none/content-none.php:11
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Atsiprašome, bet niekas neatitiko tavo paieškos. Bandyk dar kartą su kitais "
+"raktažodžiais."
+
+#: inc/customizer-parts/customizer-woocommerce.php:98
+msgid "Sort by…"
+msgstr "Rūšiuoti pagal.."
+
+#: inc/customizer-parts/customizer-control.php:402
+msgid "Sticky Sidebar"
+msgstr "Prilimpanti šoninė juosta"
+
+#: inc/customizer-parts/customizer-control.php:73
+#: inc/customizer-parts/customizer-gdpr.php:171
+msgid "Strictly necessary cookies"
+msgstr "Griežtai būtini slapukai"
+
+#: inc/customizer-parts/customizer-advertisment.php:145
+msgid "Style"
+msgstr "Stilius"
+
+#: inc/meta-box.php:56
+msgid "Subtitle"
+msgstr "Paantraštė"
+
+#: inc/customizer-parts/customizer-gdpr.php:252
+msgid "Tab position to change preferences"
+msgstr "Skirtuko padėtis nustatymams keisti"
+
+#: inc/customizer-parts/customizer-toc.php:31 inc/meta-box.php:132
+msgid "Table of Content"
+msgstr "Turinys"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:44
+msgid "Tags"
+msgstr "Žymos"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:911
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:914
+msgid "Tags: "
+msgstr "Žymos:"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1107
+msgid "Target"
+msgstr "Tikslas"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:89
+msgid "Text Alignment"
+msgstr "Teksto lygiavimas"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:120
+msgid "Text Color"
+msgstr "Teksto spalva"
+
+#: inc/customizer-parts/customizer-gdpr.php:284
+msgid "Text of the accept button"
+msgstr "Priėmimo mygtuko tekstas"
+
+#: inc/customizer-parts/customizer-gdpr.php:297
+msgid "Text of the configuration button"
+msgstr "Konfigūracijos mygtuko tekstas"
+
+#: inc/customizer-parts/customizer-gdpr.php:310
+msgid "Text of the link to the cookies policy"
+msgstr "Nuorodos į slapukų politiką tekstas"
+
+#: inc/extras.php:273
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr ""
+"Pagal numatytuosius nustatymus aprašymas nėra matomas, tačiau kai kuriose "
+"temose jis gali būti rodomas."
+
+#: inc/customizer-parts/customizer-control.php:72
+msgid ""
+"These cookies are essential to provide you with the services available on "
+"our website and to enable you to use some features of our website. Without "
+"these cookies, we cannot provide some services on our website."
+msgstr ""
+"Šie slapukai yra būtini, kad galėtum naudotis mūsų svetainėje teikiamomis "
+"paslaugomis ir naudotis kai kuriomis mūsų svetainės funkcijomis. Be šių "
+"slapukų negalime teikti kai kurių mūsų svetainės paslaugų."
+
+#: inc/customizer-parts/customizer-control.php:60
+msgid ""
+"These cookies are used to collect information to analyze traffic and how "
+"users use our website. For example, these cookies may collect data such as "
+"how long you have been browsing our website or which pages you visit, which "
+"helps us to understand how we can improve our website for you. The "
+"information collected with these tracking and performance cookies does not "
+"identify any individual visitor."
+msgstr ""
+"Šie slapukai naudojami informacijai rinkti, kad būtų galima analizuoti "
+"srautą ir tai, kaip naudotojai naudojasi mūsų svetaine. Pavyzdžiui, šiuose "
+"slapukuose gali būti renkami tokie duomenys, kaip, pavyzdžiui, kiek laiko "
+"naršai mūsų svetainėje arba kokiuose puslapiuose lankaisi, o tai padeda mums "
+"suprasti, kaip galime pagerinti svetainę. Šiais stebėjimo ir našumo "
+"slapukais surinkta informacija neidentifikuoja nė vieno lankytojo."
+
+#: inc/customizer-parts/customizer-control.php:56
+msgid ""
+"These cookies are used to provide you with a more personalized experience "
+"and to remember your choices on our website, for example, we may use "
+"functionality cookies to remember your language preferences or your login "
+"details."
+msgstr ""
+"Šie slapukai naudojami siekiant suteikti tau asmeniškesnę patirtį ir "
+"įsiminti tavo pasirinkimus mūsų svetainėje, pavyzdžiui, galime naudoti "
+"funkcinius slapukus, kad įsimintume tavo pasirinktą kalbą arba prisijungimo "
+"duomenis."
+
+#: inc/customizer-parts/customizer-control.php:64
+msgid ""
+"These cookies are used to show you advertisements that may be of interest "
+"based on your browsing habits. These cookies, served by our content and/or "
+"advertising providers, may combine the information they collected from our "
+"website with other information collected by them in connection with your "
+"browser activities across their network of websites. If you choose to opt-"
+"out or disable tracking and advertising cookies, you will still see "
+"advertisements but these may not be of interest to you."
+msgstr ""
+"Šie slapukai naudojami norint rodyti tave dominančias reklamas, "
+"atsižvelgiant į tavo naršymo įpročius. Šie slapukai, kuriuos pateikia mūsų "
+"turinio ir (arba) reklamos teikėjai, gali sujungti iš mūsų svetainės "
+"surinktą informaciją su kita jų surinkta informacija, susijusia su tavo "
+"naršyklės veikla jų svetainių tinkle. Jei pasirinksi atsisakyti arba "
+"išjungti sekimo ir reklamos slapukus, vis tiek matysi reklamas, tačiau jos "
+"gali būti tau neaktualios."
+
+#: inc/meta-box.php:120 inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1137
+msgid "Thumbnail"
+msgstr "Miniatiūros"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1133
+msgid "Thumbnail Center (default)"
+msgstr "Miniatiūrų centras (numatytasis)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1129
+msgid "Thumbnail Size"
+msgstr "Miniatiūros dydis"
+
+#: inc/customizer-parts/customizer-toc.php:184 inc/meta-box.php:96
+msgid "Title"
+msgstr "Pavadinimas"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1009
+msgid "Title Asc"
+msgstr "Pavadinimas did."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1005
+msgid "Title Desc"
+msgstr "Pavadinimas maž."
+
+#: inc/customizer-parts/customizer-gdpr.php:337
+msgid "Title of the cookie settings popup"
+msgstr "Slapukų nustatymų iššokančio lango pavadinimas"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:137
+msgid "Title:"
+msgstr "Pavadinimas:"
+
+#: inc/wpgallery.php:238
+msgid "Titles"
+msgstr "Pavadinimai"
+
+#: inc/customizer-parts/customizer-toc.php:40
+msgid "TOC Shortcode <code>[orbital_toc]</code>"
+msgstr "TOC trumpasis kodas <code>[orbital_toc]</code>"
+
+#: inc/extras.php:259
+msgid "Top Description"
+msgstr "Viršutinis aprašymas"
+
+#: inc/customizer-parts/customizer-control.php:61
+#: inc/customizer-parts/customizer-gdpr.php:181 inc/meta-box.php:186
+msgid "Traceability and performance cookies"
+msgstr "Atsekamumo ir našumo slapukai"
+
+#: inc/customizer-parts/customizer-control.php:65
+#: inc/customizer-parts/customizer-gdpr.php:186 inc/meta-box.php:187
+msgid "Tracking and advertising cookies"
+msgstr "Sekimo ir reklamos slapukai"
+
+#: inc/customizer-parts/customizer-gdpr.php:377
+msgid ""
+"Tracking and advertising cookies are managed from the \"Advertising and "
+"Analytics\" menu."
+msgstr "Sekimo ir reklamos slapukai valdomi iš meniu „Reklama ir analitika“"
+
+#: inc/customizer-parts/customizer-social.php:36
+#: inc/customizer-parts/customizer-social.php:44
+#: inc/customizer-parts/customizer-social.php:50
+#: inc/customizer-parts/customizer-social.php:56
+msgid ""
+"Twitter counts need connect to <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/</a>"
+msgstr ""
+"Twitter skaičiavimą reikia prijungti prie <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/</a>"
+
+#: inc/customizer-parts/customizer-control.php:619
+msgid "Typo Body"
+msgstr "Turinio šriftai"
+
+#: inc/customizer-parts/customizer-control.php:609
+msgid "Typo Headings"
+msgstr "Antraščių šriftai"
+
+#: inc/customizer-parts/customizer-control.php:599
+msgid "Typo Logo"
+msgstr "Logo šriftai"
+
+#: inc/customizer-parts/customizer-control.php:99
+msgid "Typography Settings"
+msgstr "Tipografijos nustatymai"
+
+#: inc/customizer-parts/customizer-advertisment.php:187
+msgid "Unique"
+msgstr "Unikalus"
+
+#: inc/customizer-parts/ei/control.php:23
+msgid "Upload a file to import customization settings for this theme."
+msgstr "Įkelk failą, kad importuotum šios temos pritaikymo nustatymus."
+
+#: inc/customizer-parts/ei/control.php:32
+msgid "Uploading..."
+msgstr "Įkeliama..."
+
+#: inc/woocommerce-filters.php:232 inc/woocommerce-filters.php:304
+msgid "View your shopping cart"
+msgstr "Peržiūrėti pirkinių krepšelį"
+
+#: inc/customizer-parts/customizer-control.php:52
+msgid ""
+"We use cookies and other tracking techniques to improve your browsing "
+"experience on our website, to show you customized content and appropriate "
+"advertisements, to analyze traffic on our website and to understand where "
+"our visitors are coming from."
+msgstr ""
+"Naudojame slapukus ir kitus sekimo būdus, kad pagerintume tavo naršymo mūsų "
+"svetainėje patirtį, rodytume tau pritaikytą turinį ir tinkamas reklamas, "
+"analizuotume srautą mūsų svetainėje ir suprastume, iš kur atvyksta mūsų "
+"lankytojai."
+
+#: inc/customizer-parts/customizer-woocommerce.php:65
+msgid "What's new?"
+msgstr "Kas naujo?"
+
+#: inc/customizer-parts/customizer-gdpr.php:234
+msgid "Widget position"
+msgstr "Valdiklio padėtis"
+
+#: inc/customizer-parts/customizer-social.php:29
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: inc/customizer-parts/customizer-woocommerce.php:37
+msgid "Woocommerce Breadcrumb Active"
+msgstr "Woocommerce nuorodos kelias aktyvus"
+
+#: inc/customizer-parts/customizer-woocommerce.php:44
+msgid "Woocommerce Breadcrumb Align"
+msgstr "Woocommerce nuorodos kelio lygiavimas"
+
+#: inc/customizer-parts/customizer-woocommerce.php:16
+msgid "Woocommerce Breadcrumbs"
+msgstr "Woocommerce nuorodos kelias"
+
+#: inc/customizer-parts/customizer-woocommerce.php:10
+msgid "Woocommerce Home"
+msgstr "Woocommerce pagrindinis"
+
+#: inc/wpgallery.php:246
+msgid "Wrapper"
+msgstr "Įvyniojimas"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:168
+msgid "Write heading…"
+msgstr "Parašyk antraštę.."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1067
+msgid "Yoast SEO Meta Description"
+msgstr "Yoast SEO meta aprašymas"
+
+#: inc/customizer-parts/customizer-control.php:600
+#: inc/customizer-parts/customizer-control.php:610
+#: inc/customizer-parts/customizer-control.php:620
+msgid "You can enter a URL. For example from Google Fonts."
+msgstr "Gali įvesti URL adresą. Pavyzdžiui, iš Google Fonts."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:20
+msgid "Your site&#8217;s most recent Posts."
+msgstr "Tavo svetainės naujausi įrašai"
+
+#: inc/customizer-parts/customizer-performance.php:127
+msgid "“Preconnect” the location of your resources"
+msgstr "„Išankstinio prijungimo“ resursų vieta"
+
+#: inc/customizer-parts/customizer-performance.php:148
+msgid "“Prefetch” the location of your resources"
+msgstr "„Išankstinio paėmimo“ resursų vieta"
+
+#: inc/customizer-parts/customizer-performance.php:26
+#: inc/customizer-parts/customizer-performance.php:46
+#: inc/customizer-parts/customizer-performance.php:66
+#: inc/customizer-parts/customizer-performance.php:86
+#: inc/customizer-parts/customizer-performance.php:106
+msgid "“Preload” the location of your resources"
+msgstr "„Išankstinio užkrovimo“ resursų vieta"

@@ -1,0 +1,2025 @@
+# Copyright (C) 2025 Hostinger
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hostinger Affiliate 1.0.13\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hostinger-"
+"affiliate-theme\n"
+"Last-Translator: \n"
+"Language-Team: Korean\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-02-11T07:44:53+00:00\n"
+"PO-Revision-Date: 2025-05-03 06:13+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: hostinger-affiliate-theme\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Loco-Version: 2.7.2; wp-6.8.1"
+
+#: inc/woocommerce-filters.php:307
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d개 항목"
+
+#: template-parts/header/header-default.php:57
+#: template-parts/header/header-jumbotron.php:28
+msgid "404: Page Not Found"
+msgstr "404: 페이지를 찾을 수 없음"
+
+#: inc/customizer-parts/customizer-control.php:51
+msgid "Accept"
+msgstr "수락"
+
+#: inc/customizer-parts/customizer-control.php:117
+msgid "Accessibility Options"
+msgstr "접근성 옵션"
+
+#: inc/customizer-parts/customizer-gdpr.php:91
+msgid "Activate"
+msgstr "활성화"
+
+#: inc/meta-box.php:68
+msgid "Activate / Deactivate layout"
+msgstr "레이아웃 활성화/비활성화"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-toc.php:69
+msgid "Activate on"
+msgstr "활성화 날짜"
+
+#: inc/meta-box.php:154
+msgid "Add Custom Code"
+msgstr "커스텀 코드 추가"
+
+#: inc/meta-box.php:165
+msgid "Add Footer Code"
+msgstr "푸터 코드 추가"
+
+#: inc/meta-box.php:159
+msgid "Add Header Code"
+msgstr "헤더 코드 추가"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:58
+msgid "Add various elements with fully customisable links, images and titles."
+msgstr "자유롭게 사용자 지정할 수 있는 링크, 이미지 및 제목으로 다양한 요소를 추가하세요."
+
+#: functions.php:161 functions.php:170 functions.php:180 functions.php:190
+#: functions.php:199 functions.php:208 functions.php:217 functions.php:226
+#: functions.php:235 functions.php:244 functions.php:254 functions.php:264
+msgid "Add widgets here."
+msgstr "여기에서 위젯을 추가합니다."
+
+#: inc/customizer-parts/customizer-advertisment.php:15
+msgid "Adsense and Analytics"
+msgstr "애드센스 및 애널리틱스"
+
+#: inc/customizer-parts/customizer-control.php:476
+msgid "Adsense Code"
+msgstr "애드센스 코드"
+
+#: inc/meta-box.php:114
+#| msgid "Advertisment"
+msgid "Advertisement"
+msgstr "광고"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:87
+msgid "After Archive"
+msgstr "보관 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:91
+msgid "After Archive Mobile"
+msgstr "보관 이후 모바일 화면"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:61
+#: inc/customizer-parts/customizer-toc.php:123
+msgid "After Content"
+msgstr "콘텐츠 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:88
+msgid "After Description Archive"
+msgstr "설명 보관 후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:92
+msgid "After Description Archive Mobile"
+msgstr "설명 아카이브 후 모바일 화면"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:86
+msgid "After Featured Archive"
+msgstr "추천 아카이브 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:90
+msgid "After Featured Archive Mobile"
+msgstr "추천 아카이브 모바일 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:68
+msgid "After Featured Home"
+msgstr "추천 홈 이후"
+
+#: inc/customizer-parts/customizer-advertisment.php:71
+msgid "After Featured Home Mobile"
+msgstr "추천 홈 모바일 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-toc.php:121
+msgid "After First \"h2\""
+msgstr "첫 번째 'h2' 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:69
+msgid "After Home"
+msgstr "홈 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:72
+msgid "After Home Mobile"
+msgstr "홈 모바일 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:81
+msgid "After Page Content"
+msgstr "페이지 콘텐츠 이후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:84
+msgid "After Page Content Mobile"
+msgstr "모바일 페이지 콘텐츠 후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:75
+msgid "After Single Content"
+msgstr "단일 콘텐츠 후"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:78
+msgid "After Single Content Mobile"
+msgstr "단일 콘텐츠 모바일 이후"
+
+#: inc/customizer-parts/customizer-advertisment.php:133
+msgid "Alignment"
+msgstr "정렬"
+
+#: inc/customizer-parts/customizer-social.php:234
+#: inc/customizer-parts/customizer-social.php:278
+#: inc/customizer-parts/customizer-social.php:323
+#: inc/customizer-parts/customizer-social.php:368
+msgid "All devices"
+msgstr "모든 디바이스"
+
+#: inc/customizer-parts/customizer-toc.php:97
+msgid "Allow user to change visibility"
+msgstr "사용자의 공개 여부 변경 허용"
+
+#: inc/customizer-parts/customizer-advertisment.php:21
+msgid "Analytics and Adsense codes"
+msgstr "애널리틱스 및 애드센스 코드"
+
+#: inc/customizer-parts/customizer-control.php:464
+msgid "Analytics Code"
+msgstr "애널리틱스 코드"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:103
+msgid "Anchor Text"
+msgstr "링크 텍스트"
+
+#: inc/customizer-parts/customizer-gdpr.php:166
+msgid "Appearance editor"
+msgstr "디자인 편집기"
+
+#: inc/customizer-parts/customizer-advertisment.php:41
+msgid "Archive Ads"
+msgstr "광고 보관"
+
+#: inc/customizer-parts/customizer-advertisment.php:61
+msgid "Archive Mobile Ads"
+msgstr "모바일 광고 보관"
+
+#: inc/customizer-parts/customizer-social.php:27
+msgid "Archives"
+msgstr "보관"
+
+#: functions.php:206
+msgid "Archives Sidebar"
+msgstr "사이드바 보관"
+
+#: inc/customizer-parts/customizer-toc.php:55
+msgid "Auto insert for the following content types"
+msgstr "다음 콘텐츠 유형에 자동 삽입"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:115
+msgid "Background Color"
+msgstr "배경 색상"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:85
+msgid "Before Archive"
+msgstr "보관 후 모바일 화면"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:89
+msgid "Before Archive Mobile"
+msgstr "보관 전 모바일 화면"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:55
+#: inc/customizer-parts/customizer-toc.php:122
+msgid "Before Content"
+msgstr "콘텐츠 이전"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-toc.php:120
+msgid "Before First \"h2\""
+msgstr "첫 번째 'h2' 이전"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:67
+msgid "Before Home"
+msgstr "홈 이전"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:70
+msgid "Before Home Mobile"
+msgstr "홈 모바일 이전 "
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:79
+msgid "Before Page Content"
+msgstr "페이지 콘텐츠 이전"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:82
+msgid "Before Page Content Mobile"
+msgstr "모바일 페이지 콘텐츠 전"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:73
+msgid "Before Single Content"
+msgstr "단일 콘텐츠 전"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:76
+msgid "Before Single Content Mobile"
+msgstr "단일 콘텐츠 모바일 이전"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1115
+msgid "Blank"
+msgstr "빈칸"
+
+#: inc/customizer-parts/customizer-gdpr.php:218
+msgid "Block browsing"
+msgstr "브라우징 차단"
+
+#: inc/customizer-parts/customizer-toc.php:142
+msgid "Bulleted list"
+msgstr "글머리 기호 목록"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1197
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1551
+msgid "Button"
+msgstr "버튼"
+
+#: inc/template-tags.php:156
+msgid "by %s"
+msgstr "%s 기준"
+
+#: inc/wpgallery.php:242
+msgid "Caption"
+msgstr "캡션"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:39
+msgid "Categories"
+msgstr "카테고리"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:881
+msgid "Categories: "
+msgstr "카테고리:"
+
+#: inc/meta-box.php:108
+msgid "Category"
+msgstr "카테고리"
+
+#: inc/customizer-parts/customizer-advertisment.php:137
+msgid "Center"
+msgstr "중앙"
+
+#: inc/customizer-parts/customizer-gdpr.php:238
+msgid "Centered"
+msgstr "중앙"
+
+#: inc/customizer-parts/customizer-gdpr.php:379
+msgid "Change codes"
+msgstr "코드 변경"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:177
+msgid "Choose which type of cluster you want to create"
+msgstr "생성할 클러스터 유형을 선택하세요"
+
+#: inc/customizer-parts/ei/control.php:13
+msgid ""
+"Click the button below to export the customization settings for this theme."
+msgstr "이 테마의 맞춤 설정을 내보내기 하려면 아래 버튼을 클릭합니다."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:346
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1573
+msgid "Cluster"
+msgstr "클러스터"
+
+#: inc/customizer-parts/customizer-control.php:584
+msgid "Cluster Image Height"
+msgstr "클러스터 이미지 높이"
+
+#: inc/customizer-parts/customizer-control.php:571
+msgid "Cluster Image Width"
+msgstr "클러스터 이미지 너비"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:109
+msgid "Color Settings"
+msgstr "색상 설정"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:964
+msgid "Columns"
+msgstr "열"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1041
+msgid "Comment Count Asc"
+msgstr "댓글 수 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1037
+msgid "Comment Count Desc"
+msgstr "댓글 수 내림차순"
+
+#: comments.php:45
+msgid "Comment navigation"
+msgstr "댓글 둘러보기"
+
+#: comments.php:32
+msgid "Comments (%1$s)"
+msgstr "댓글 (%1$s개)"
+
+#: comments.php:19
+msgid "Comments are closed."
+msgstr "댓글창이 닫혔습니다."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:306
+msgid "Complete"
+msgstr "완료"
+
+#: inc/customizer-parts/customizer-control.php:362
+msgid "Container Width"
+msgstr "컨테이너 너비"
+
+#: functions.php:252
+msgid "Content 404"
+msgstr "콘텐츠 404"
+
+#: inc/customizer-parts/customizer-control.php:376
+msgid "Content-Sidebar Relation"
+msgstr "콘텐츠-사이드바 관계"
+
+#: inc/customizer-parts/customizer-gdpr.php:160
+msgid "Cookie Options (GDPR)"
+msgstr "쿠키 옵션(GDPR)"
+
+#: inc/customizer-parts/customizer-gdpr.php:323
+msgid "Cookie Policy URL"
+msgstr "쿠키 정책 URL"
+
+#: inc/customizer-parts/customizer-control.php:47
+msgid "Cookie settings"
+msgstr "쿠키 설정"
+
+#: inc/customizer-parts/customizer-gdpr.php:270
+msgid "Cookie warning message"
+msgstr "쿠키 경고 메시지"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1275
+msgid "Current Source"
+msgstr "현재 소스"
+
+#: inc/meta-box.php:62
+msgid "Custom Sidebar"
+msgstr "사용자 지정 사이드바"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:57
+msgid "Customisable links"
+msgstr "사용자 지정 링크"
+
+#: inc/customizer-parts/customizer-toc.php:85
+msgid "Customize the Table of Content"
+msgstr "목차 사용자 지정"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1059
+msgid "Decription"
+msgstr "설명"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1063
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1111
+msgid "Default"
+msgstr "기본값"
+
+#: inc/customizer-parts/customizer-performance.php:241
+msgid "Default Prefetch URLs"
+msgstr "기본 프리페치 URL"
+
+#: inc/woocommerce-filters.php:66 inc/woocommerce-filters.php:84
+msgid "Detailed category info to appear below the product list"
+msgstr "제품 목록 아래에 표시되는 상세 카테고리 정보"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/woocommerce-filters.php:64 inc/woocommerce-filters.php:80
+msgid "Details"
+msgstr "세부 정보"
+
+#: inc/customizer-parts/customizer-social.php:229
+#: inc/customizer-parts/customizer-social.php:273
+#: inc/customizer-parts/customizer-social.php:318
+#: inc/customizer-parts/customizer-social.php:363
+msgid "Device Selector"
+msgstr "기기 선택기"
+
+#: inc/customizer-parts/customizer-control.php:639
+msgid "Disable menu navigation by keyboard"
+msgstr "키보드로 메뉴 탐색 비활성화"
+
+#: inc/customizer-parts/customizer-control.php:630
+msgid "Disable underline on links"
+msgstr "링크에서 밑줄 없애기"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1576
+msgid "Display a grid of clusters from a variety of sources."
+msgstr "다양한 출처의 클러스터를 그리드 형태로 표시합니다."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:281
+msgid "Display different clusters"
+msgstr "다양한 클러스터 표시"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:148
+msgid "Display post date?"
+msgstr "게시 날짜를 표시할까요?"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:153
+msgid "Display thumbnail?"
+msgstr "썸네일을 표시할까요?"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:288
+msgid "Displaying "
+msgstr "표시하기"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:50
+msgid "Displays all pages that have the Pillar page option."
+msgstr "필러 페이지 옵션이 있는 모든 페이지를 표시합니다."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:330
+msgid "Done"
+msgstr "완료"
+
+#: inc/customizer-parts/ei/control.php:28
+msgid "Download and import image files?"
+msgstr "이미지 파일을 다운로드하여 가져올까요?"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1234
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1267
+msgid "Edit"
+msgstr "편집"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:411
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:507
+msgid "Edit image"
+msgstr "이미지 편집"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:334
+msgid "Enable After Content Social"
+msgstr "콘텐츠 뒤 소셜 공유 버튼 활성화"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:289
+msgid "Enable Before Content Social"
+msgstr "콘텐츠 앞 소셜 공유 버튼 활성화"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1546
+msgid "Enable Button"
+msgstr "버튼 활성화"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-gdpr.php:205
+msgid "Enable cookies "
+msgstr "쿠키 활성화"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:222
+#: inc/customizer-parts/customizer-social.php:266
+#: inc/customizer-parts/customizer-social.php:311
+#: inc/customizer-parts/customizer-social.php:356
+msgid "Enable Count"
+msgstr "숫자 표시 활성화"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:200
+msgid "Enable Fixed Bottom Social"
+msgstr "하단 고정 소셜 공유 버튼 활성화"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-social.php:245
+msgid "Enable Fixed Side Social"
+msgstr "측면 고정 소셜 공유 버튼 활성화"
+
+#: inc/customizer-parts/customizer-performance.php:227
+msgid "Enable Quicklink"
+msgstr "퀵링크 활성화"
+
+#: inc/customizer-parts/customizer-export-import.php:166
+#: inc/customizer-parts/customizer-export-import.php:170
+msgid ""
+"Error importing settings! Please check that you uploaded a customizer export "
+"file."
+msgstr "설정을 가져오는 동안 오류가 발생했습니다! 맞춤 설정 내보내기 파일을 업로드했는지 확인하세요."
+
+#: inc/customizer-parts/customizer-export-import.php:154
+msgid "Error importing settings! Please try again."
+msgstr "설정 가져오기 중 오류가 발생했습니다! 다시 시도해 주세요."
+
+#: inc/customizer-parts/customizer-export-import.php:174
+msgid ""
+"Error importing settings! The settings you uploaded are not for the current "
+"theme."
+msgstr "설정을 가져오는 동안 오류가 발생했습니다! 업로드한 설정이 현재 테마에 맞지 않습니다."
+
+#: inc/customizer-parts/customizer-control.php:536
+msgid "Excerpt Length"
+msgstr "발췌문 길이"
+
+#: inc/customizer-parts/customizer-performance.php:195
+msgid "Exclude jQuery on Fix Render Blocking"
+msgstr "렌더링 차단 수정 시 jQuery 제외하기"
+
+#: inc/customizer-parts/ei/control.php:10
+#: inc/customizer-parts/ei/control.php:15
+msgid "Export"
+msgstr "내보내기"
+
+#: inc/customizer-parts/customizer-export-import.php:54
+msgid "Export/Import"
+msgstr "내보내기/가져오기"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1182
+msgid "Featured"
+msgstr "추천"
+
+#: inc/meta-box.php:194
+msgid "File Optimization"
+msgstr "파일 최적화"
+
+#: inc/customizer-parts/customizer-performance.php:157
+msgid "Fix Render Blocking"
+msgstr "렌더링 차단 수정"
+
+#: inc/customizer-parts/customizer-performance.php:169
+msgid "Fix Render Blocking CSS"
+msgstr "렌더링 차단 CSS 수정"
+
+#: inc/customizer-parts/customizer-performance.php:182
+msgid "Fix Render Blocking JS"
+msgstr "렌더링 차단 JS 수정"
+
+#: inc/customizer-parts/customizer-social.php:43
+msgid "Fixed Bottom"
+msgstr "고정 하단"
+
+#: inc/customizer-parts/customizer-social.php:49
+msgid "Fixed Side"
+msgstr "고정 측면"
+
+#: inc/customizer-parts/customizer-advertisment.php:149
+msgid "Fluid (100%)"
+msgstr "유체 (100%)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1089
+msgid "Follow"
+msgstr "팔로우"
+
+#: inc/customizer-parts/customizer-gdpr.php:239 inc/meta-box.php:79
+msgid "Footer"
+msgstr "푸터"
+
+#: functions.php:215
+msgid "Footer Widget Area 1"
+msgstr "푸터 위젯 영역 1"
+
+#: functions.php:224
+msgid "Footer Widget Area 2"
+msgstr "푸터 위젯 영역 2"
+
+#: functions.php:233
+msgid "Footer Widget Area 3"
+msgstr "푸터 위젯 영역 3"
+
+#: functions.php:242
+msgid "Footer Widget Area 4"
+msgstr "푸터 위젯 영역 4"
+
+#: inc/meta-box.php:176
+msgid "Force GDPR for code above"
+msgstr "위 코드에 대해 GDPR 강제 적용"
+
+#: inc/customizer-parts/customizer-toc.php:149
+msgid "Format"
+msgstr "형식"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1153
+msgid "Full"
+msgstr "전체"
+
+#: inc/customizer-parts/customizer-control.php:57
+#: inc/customizer-parts/customizer-gdpr.php:176 inc/meta-box.php:185
+msgid "Functionality Cookies"
+msgstr "기능 쿠키"
+
+#: inc/meta-box.php:182
+msgid "GDPR type of code above"
+msgstr "위의 GDPR 유형 코드"
+
+#: inc/customizer-parts/customizer-advertisment.php:154
+msgid "Half Page (300 x 600)"
+msgstr "하프 페이지(300 x 600)"
+
+#: inc/meta-box.php:73
+msgid "Header"
+msgstr "헤더"
+
+#: inc/customizer-parts/customizer-toc.php:172
+msgid "Headers"
+msgstr "헤더"
+
+#. translators: %s: heading level e.g: "1", "2", "3"
+#: inc/gutenberg/assets/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:153
+#: src/orbital-gutenberg-blocks/src/headings/components/heading-toolbar.jsx:18
+msgid "Heading %d"
+msgstr "제목 %d"
+
+#: inc/customizer-parts/customizer-advertisment.php:199
+msgid "Heading H2"
+msgstr "제목 H2"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:81
+msgid "Heading Settings"
+msgstr "제목 설정"
+
+#: inc/customizer-parts/customizer-toc.php:109
+msgid "Hide initially"
+msgstr "초기에 숨기기"
+
+#: inc/customizer-parts/customizer-social.php:28
+msgid "Home"
+msgstr "홈"
+
+#: inc/customizer-parts/customizer-advertisment.php:26
+msgid "Home Ads"
+msgstr "홈 광고"
+
+#: inc/customizer-parts/customizer-advertisment.php:46
+msgid "Home Mobile Ads"
+msgstr "홈 모바일 광고"
+
+#: inc/customizer-parts/customizer-woocommerce.php:85
+msgid "Home Section"
+msgstr "홈 섹션"
+
+#. Author of the theme
+#: style.css inc/gutenberg/gutenberg.php:57
+msgid "Hostinger"
+msgstr "호스팅어"
+
+#. Theme Name of the theme
+#. Description of the theme
+#: style.css
+msgid "Hostinger Affiliate"
+msgstr "호스팅어 제휴"
+
+#: inc/back-compat.php:25 inc/back-compat.php:31 inc/back-compat.php:39
+msgid ""
+"Hostinger affiliate theme requires at least WordPress version 4.7. You are "
+"running version %s. Please upgrade and try again."
+msgstr ""
+"호스팅어 제휴 테마를 사용하려면 워드프레스 버전 4.7 이상이 필요합니다. 버전 %s를 실행 중입니다. 업그레이드하고 다시 시도하세요."
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://hostinger.com/"
+msgstr "https://hostinger.com/"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1001
+msgid "ID Asc"
+msgstr "ID 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:997
+msgid "ID Desc"
+msgstr "ID 내림차순"
+
+#: inc/customizer-parts/customizer-social.php:230
+#: inc/customizer-parts/customizer-social.php:274
+#: inc/customizer-parts/customizer-social.php:319
+#: inc/customizer-parts/customizer-social.php:364
+msgid "If you have a cache plugin, maybe you should refresh cache."
+msgstr "캐시 플러그인을 사용 중이라면, 캐시를 새로 고쳐야 할 수도 있습니다."
+
+#: inc/customizer-parts/customizer-toc.php:41
+msgid ""
+"If you would like to fully customise the position of the table of contents, "
+"you can use the <code>[orbital_toc]</code> shortcode by placing it at the "
+"desired position of your post, page or custom post type. This method allows "
+"you to generate the table of contents overwriting the selected option in "
+"<code>Position</code>."
+msgstr ""
+"목차의 위치를 완전히 사용자 지정하고 싶다면, 원하는 위치에 <code>[orbital_toc]</code> 숏코드를 삽입하여 게시글, "
+"페이지 또는 사용자 지정 포스트 유형에서 사용할 수 있습니다. 이 방법을 사용하면 <code>위치</code>에서 선택한 옵션을 무시하고 "
+"목차를 생성할 수 있습니다."
+
+#: inc/customizer-parts/ei/control.php:20
+#: inc/customizer-parts/ei/control.php:33
+msgid "Import"
+msgstr "가져오기"
+
+#: inc/woocommerce-filters.php:220
+msgid "In Stock"
+msgstr "재고 있음"
+
+#: inc/customizer-parts/customizer-toc.php:179 inc/toc.php:169
+msgid "Index"
+msgstr "인덱스"
+
+#: inc/customizer-parts/customizer-control.php:469
+msgid "Insert Analytics Code with script tag"
+msgstr "스크립트 태그와 함께 애널리틱스 코드 삽입"
+
+#: inc/customizer-parts/customizer-control.php:481
+msgid "Insert the Adsense code with the script tag"
+msgstr "스크립트 태그와 함께 애드센스 코드를 삽입합니다"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:24
+msgid ""
+"Introduce new sections and organize content to help visitors (and search "
+"engines) understand the structure of your content."
+msgstr "새로운 섹션을 도입하고 콘텐츠를 구성하여 방문자와 검색 엔진이 콘텐츠 구조를 이해할 수 있도록 하세요."
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-control.php:572
+#: inc/customizer-parts/customizer-control.php:585
+#: inc/customizer-parts/customizer-performance.php:210
+msgid "It is necessary to regenerate all miniatures"
+msgstr "모든 썸네일을 다시 생성해야 합니다"
+
+#: template-parts/none/content-none.php:15
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr "원하시는 내용을 찾을 수 없는 것 같습니다. 검색을 시도해 보세요."
+
+#: inc/customizer-parts/customizer-gdpr.php:135
+#: inc/customizer-parts/customizer-gdpr.php:374
+msgid "Javascript codes"
+msgstr "자바스크립트 코드"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1149
+msgid "Large"
+msgstr "대형"
+
+#: inc/customizer-parts/customizer-advertisment.php:152
+msgid "Large Rectangle (360 x 280)"
+msgstr "대형 직사각형(360 x 280)"
+
+#: functions.php:118
+msgid "Lasts Posts"
+msgstr "최근 게시물"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1208
+msgid "Layout"
+msgstr "레이아웃"
+
+#: inc/customizer-parts/customizer-control.php:87
+msgid "Layout Settings"
+msgstr "레이아웃 설정"
+
+#: inc/customizer-parts/customizer-performance.php:208
+msgid "Lazy Load (Experimental)"
+msgstr "지연 로딩 (실험적 기능)"
+
+#: inc/customizer-parts/customizer-advertisment.php:153
+msgid "Leaderboard (728 x 90)"
+msgstr "리더보드(728 x 90)"
+
+#: inc/customizer-parts/customizer-advertisment.php:138
+#: inc/customizer-parts/customizer-gdpr.php:256
+#: inc/customizer-parts/customizer-woocommerce.php:48
+msgid "Left"
+msgstr "왼쪽"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:82
+msgid "Level"
+msgstr "레벨"
+
+#: inc/customizer-parts/customizer-control.php:332
+msgid "Link Color"
+msgstr "링크 색상"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1514
+msgid "Link Settings"
+msgstr "링크 설정"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1085
+msgid "Links"
+msgstr "링크"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:156
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:134
+msgid "Loading"
+msgstr "로드 중"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:706
+msgid "Loading Clusters"
+msgstr "클러스터 로드 중"
+
+#: inc/customizer-parts/customizer-control.php:105
+msgid "Loops Settings"
+msgstr "루프 설정"
+
+#: inc/wpgallery.php:234
+msgid "Masonry"
+msgstr "메이슨리"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1141
+msgid "Medium"
+msgstr "중간"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1145
+msgid "Medium Large"
+msgstr "중대형"
+
+#: inc/customizer-parts/customizer-advertisment.php:151
+msgid "Medium Rectangle (336 x 280)"
+msgstr "중간 직사각형(336 x 280)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1033
+msgid "Menu Order Asc"
+msgstr "메뉴 순서 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1029
+msgid "Menu Order Desc"
+msgstr "메뉴 순서 내림차순"
+
+#: inc/meta-box.php:102
+msgid "Meta"
+msgstr "메타"
+
+#: inc/customizer-parts/customizer-advertisment.php:205
+msgid "Middle After Number"
+msgstr "중앙 애프터 넘버"
+
+#: inc/customizer-parts/customizer-advertisment.php:194
+msgid "Middle After Tag"
+msgstr "중앙 애프터 태그"
+
+#: inc/customizer-parts/customizer-advertisment.php:183
+msgid "Middle Mode"
+msgstr "중앙 모드"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:80
+msgid "Middle Page Content"
+msgstr "중앙 페이지 콘텐츠"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:83
+msgid "Middle Page Content Mobile"
+msgstr "모바일 중앙 페이지 콘텐츠"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:74
+msgid "Middle Single Content"
+msgstr "중앙 단일 콘텐츠"
+
+# Please make sure to check how it looks when the live page is up. Let me know once it's live.
+#: inc/customizer-parts/customizer-advertisment.php:77
+msgid "Middle Single Content Mobile"
+msgstr "모바일 중앙 페이지 콘텐츠"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:993
+msgid "Modified Date Asc"
+msgstr "수정 날짜 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:989
+msgid "Modified Date Desc"
+msgstr "수정 날짜 내림차순"
+
+#: inc/meta-box.php:51
+msgid "Modify appearance"
+msgstr "디자인 수정"
+
+#: inc/customizer-parts/customizer-control.php:341
+msgid "Navbar Background Color"
+msgstr "내비게이션 바 배경색"
+
+#: inc/customizer-parts/customizer-control.php:350
+msgid "Navbar Link Color"
+msgstr "내비게이션 바 링크 색상"
+
+#: inc/customizer-parts/customizer-control.php:411
+msgid "Navbar Search"
+msgstr "내비게이션 바 검색"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:981
+msgid "New First"
+msgstr "최신순"
+
+#: functions.php:197
+#| msgid "No advertisment Sidebar"
+msgid "No advertisement Sidebar"
+msgstr "광고 없는 사이드바"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:160
+msgid "No categories found"
+msgstr "카테고리를 찾을 수 없습니다"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1093
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1536
+msgid "No Follow"
+msgstr "팔로우 없음"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:429
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:525
+msgid "No image"
+msgstr "이미지 없음"
+
+#: inc/customizer-parts/customizer-toc.php:143
+msgid "No numbers or bullet point"
+msgstr "숫자나 글머리 기호 없음"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:198
+msgid "No pages found"
+msgstr "페이지를 찾을 수 없습니다"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:713
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:197
+msgid "No posts found"
+msgstr "게시물을 찾을 수 없습니다"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:138
+msgid "No tags found"
+msgstr "태그를 찾을 수 없습니다"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1071
+msgid "None"
+msgstr "없음"
+
+#: template-parts/none/content-none.php:5
+msgid "Nothing Found"
+msgstr "결과 없음"
+
+#: inc/customizer-parts/customizer-control.php:550
+msgid "Number of columns"
+msgstr "열 수"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:142
+msgid "Number of posts to show:"
+msgstr "표시할 글의 수입니다:"
+
+#: inc/customizer-parts/customizer-woocommerce.php:102
+msgid "Number of products"
+msgstr "제품 수"
+
+#: inc/customizer-parts/customizer-toc.php:141
+msgid "Numbered list"
+msgstr "번호 목록"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:985
+msgid "Old First"
+msgstr "오래된 순"
+
+#: inc/customizer-parts/customizer-performance.php:152
+msgid ""
+"One domain per line. Format //example.com \n"
+"Ex. //fonts.googleapis.com"
+msgstr ""
+"한 줄에 하나의 도메인을 입력하세요. 형식: //example.com\n"
+"예: //fonts.googleapis.com"
+
+#: inc/customizer-parts/customizer-performance.php:245
+msgid "One per line"
+msgstr "한 줄에 하나씩"
+
+#: inc/customizer-parts/customizer-performance.php:30
+msgid ""
+"One per line \n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"한 줄에 하나의 URL을 입력하세요.\n"
+"예: https://example.com/font.woff2"
+
+#: inc/customizer-parts/customizer-performance.php:90
+msgid ""
+"One per line \n"
+"Ex. https://example.com/image.jpg"
+msgstr ""
+"한 줄에 하나의 URL을 입력하세요.\n"
+"예: https://example.com/image.jpg"
+
+#: inc/customizer-parts/customizer-performance.php:70
+msgid ""
+"One per line \n"
+"Ex. https://example.com/script.css"
+msgstr ""
+"한 줄에 하나의 URL을 입력하세요.\n"
+"예: https://example.com/script.css"
+
+#: inc/customizer-parts/customizer-performance.php:50
+msgid ""
+"One per line \n"
+"Ex. https://example.com/style.css"
+msgstr ""
+"한 줄에 하나의 URL을 입력하세요. \n"
+"예: https://example.com/style.css"
+
+#: inc/customizer-parts/customizer-performance.php:110
+msgid ""
+"One per line \n"
+"Ex. https://example.com/videoembed/"
+msgstr ""
+"한 줄에 하나의 URL을 입력하세요. \n"
+"예: https://example.com/videoembed/"
+
+#: inc/customizer-parts/customizer-performance.php:131
+msgid ""
+"One url per line\n"
+"Ex. https://example.com/font.woff2"
+msgstr ""
+"한 줄에 하나의 URL을 입력하세요. \n"
+"예: https://example.com/font.woff2"
+
+#: inc/customizer-parts/customizer-social.php:236
+#: inc/customizer-parts/customizer-social.php:280
+#: inc/customizer-parts/customizer-social.php:325
+#: inc/customizer-parts/customizer-social.php:370
+msgid "Only Desktop"
+msgstr "데스크톱 전용"
+
+#: inc/customizer-parts/customizer-social.php:235
+#: inc/customizer-parts/customizer-social.php:279
+#: inc/customizer-parts/customizer-social.php:324
+#: inc/customizer-parts/customizer-social.php:369
+msgid "Only Mobile"
+msgstr "모바일 전용"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1541
+msgid "Open in new tab"
+msgstr "새 탭에서 열기"
+
+#: inc/meta-box.php:269
+msgid "Option Page"
+msgstr "옵션 페이지"
+
+#: inc/gutenberg/assets/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:213
+#: src/orbital-gutenberg-blocks/src/headings/headings-block.jsx:22
+msgid "Orbital Headings"
+msgstr "Orbital 제목"
+
+#: inc/customizer-parts/customizer-control.php:420
+msgid "Orbital Menu"
+msgstr "Orbital 메뉴"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:23
+msgid "Orbital: Recent Posts"
+msgstr "Orbital: 최근 게시물"
+
+#: inc/customizer-parts/customizer-woocommerce.php:93
+msgid "Order by"
+msgstr "정렬 기준"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:977
+msgid "Order Clusters By"
+msgstr "클러스터 정렬 기준"
+
+#: inc/customizer-parts/customizer-control.php:69
+#: inc/customizer-parts/customizer-gdpr.php:191 inc/meta-box.php:188
+msgid "Other cookies"
+msgstr "기타 쿠키"
+
+#: inc/customizer-parts/customizer-control.php:68
+msgid "Other cookies not covered in the previous points."
+msgstr "이전에 언급되지 않은 기타 쿠키."
+
+#: inc/customizer-parts/customizer-social.php:26
+msgid "Page"
+msgstr "페이지"
+
+#: inc/customizer-parts/customizer-advertisment.php:36
+msgid "Page Ads"
+msgstr "페이지 광고"
+
+#: functions.php:188
+msgid "Page Home Sidebar"
+msgstr "페이지 홈 사이드바"
+
+#: inc/customizer-parts/customizer-advertisment.php:56
+msgid "Page Mobile Ads"
+msgstr "페이지 모바일 광고"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:29
+msgid "Pages"
+msgstr "페이지"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:247
+msgid "Pages list"
+msgstr "페이지 목록"
+
+#: functions.php:168
+msgid "Pages Sidebar"
+msgstr "페이지 사이드바"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:891
+msgid "Pages: "
+msgstr "페이지:"
+
+#: inc/customizer-parts/customizer-advertisment.php:198
+msgid "Paragraph"
+msgstr "단락"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1025
+msgid "Parent Asc"
+msgstr "부모 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1021
+msgid "Parent Desc"
+msgstr "부모 내림차순"
+
+#: inc/customizer-parts/customizer-performance.php:9
+msgid "Performance Settings"
+msgstr "성능 설정"
+
+#. Template Name of the theme
+msgid "Pilar Page"
+msgstr "필러 페이지"
+
+#: inc/meta-box.php:149
+msgid "Pillar Page"
+msgstr "필라 페이지"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:49
+msgid "Pillar Pages"
+msgstr "필러 페이지"
+
+#: functions.php:178
+#| msgid "Pilar Pages Sidebar"
+msgid "Pillar Pages Sidebar"
+msgstr "필러 페이지 사이드바"
+
+#: inc/customizer-parts/customizer-export-import.php:35
+msgid "Please choose a file to import."
+msgstr "가져올 파일을 선택하세요."
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:316
+msgid "Please select at least one category to display"
+msgstr "표시할 카테고리를 하나 이상 선택하세요"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:315
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:321
+msgid "Please select at least one page to display"
+msgstr "표시할 페이지를 하나 이상 선택해 주세요"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:320
+msgid "Please select at least one tag to display"
+msgstr "표시할 태그를 하나 이상 선택해 주세요"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:314
+msgid "Please select which clusters you'd like to display"
+msgstr "표시할 클러스터를 선택하세요"
+
+#: inc/customizer-parts/customizer-toc.php:129
+msgid "Position"
+msgstr "위치"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:34
+msgid "Post"
+msgstr "게시물"
+
+#: inc/customizer-parts/customizer-social.php:216
+#: inc/customizer-parts/customizer-social.php:260
+#: inc/customizer-parts/customizer-social.php:305
+#: inc/customizer-parts/customizer-social.php:350
+msgid "Post Types"
+msgstr "게시물 유형"
+
+#: inc/customizer-parts/customizer-social.php:25
+msgid "Posts"
+msgstr "게시물"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:246
+msgid "Posts list"
+msgstr "게시물 목록"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1167
+msgid "Posts per page"
+msgstr "페이지당 게시물"
+
+#: inc/customizer-parts/customizer-control.php:93
+msgid "Posts Settings"
+msgstr "게시물 설정"
+
+#: functions.php:159
+msgid "Posts Sidebar"
+msgstr "게시물 사이드바"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:902
+msgid "Posts: "
+msgstr "게시물:"
+
+#: inc/customizer-parts/customizer-performance.php:116
+msgid "Preconnect (URL)"
+msgstr "사전 연결(URL)"
+
+#: inc/customizer-parts/customizer-performance.php:137
+msgid "Prefetch (Domain)"
+msgstr "프리페치(도메인)"
+
+#: inc/customizer-parts/customizer-performance.php:95
+msgid "Preload Embed (iframes)"
+msgstr "임베드(iframe) 사전 로드"
+
+#: inc/customizer-parts/customizer-performance.php:15
+msgid "Preload Fonts"
+msgstr "글꼴 사전 로드"
+
+#: inc/customizer-parts/customizer-performance.php:75
+msgid "Preload Images"
+msgstr "이미지 사전 로드"
+
+#: inc/customizer-parts/customizer-performance.php:55
+msgid "Preload Scripts (JS)"
+msgstr "스크립트(JS) 사전 로드"
+
+#: inc/customizer-parts/customizer-performance.php:35
+msgid "Preload Styles (CSS)"
+msgstr "CSS 스타일 사전 로드"
+
+#: inc/customizer-parts/customizer-woocommerce.php:66
+msgid "Price"
+msgstr "가격"
+
+#: functions.php:60
+msgid "Primary Menu"
+msgstr "기본 메뉴"
+
+#: inc/customizer-parts/customizer-woocommerce.php:109
+msgid "Product Quantity"
+msgstr "제품 수량"
+
+#: inc/customizer-parts/customizer-performance.php:215
+msgid "Quick Link"
+msgstr "퀵 링크"
+
+#: inc/customizer-parts/customizer-woocommerce.php:64
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1045
+msgid "Random"
+msgstr "랜덤"
+
+#: inc/customizer-parts/customizer-control.php:22
+msgid "Read more"
+msgstr "자세히 보기"
+
+#: inc/customizer-parts/customizer-control.php:562
+msgid "Read More Text"
+msgstr "텍스트 더 보기"
+
+#: inc/customizer-parts/customizer-control.php:49
+msgid "Read Our Cookie Policy"
+msgstr "쿠키 정책 읽기"
+
+#: template-parts/none/content-none.php:9
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "첫 번째 글을 게시할 준비가 되셨나요? <a href=\"%1$s\">여기에서 시작하기</a>."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:34
+msgid "Recent Posts"
+msgstr "최근 게시물"
+
+#: inc/meta-box.php:138 template-parts/single/content-related.php:16
+msgid "Related Posts"
+msgstr "관련 게시물"
+
+#: inc/customizer-parts/customizer-advertisment.php:16
+msgid ""
+"Remember the limitations and <a rel=\"nofollow\" target=\"_blank\" "
+"href=\"https://support.google.com/adsense/answer/48182\">Google Adsense "
+"policies</a>."
+msgstr ""
+"제한 사항과 <a rel=\"nofollow\" target=\"_blank\" href=\"https://support.google."
+"com/adsense/answer/48182\">구글 애드센스 정책</a>을 준수하세요."
+
+#: inc/customizer-parts/customizer-performance.php:10
+msgid ""
+"Remember to test each function separately and check the website for errors."
+msgstr "각 기능을 개별적으로 테스트하고 웹사이트에서 오류가 없는지 확인하세요."
+
+#: inc/customizer-parts/customizer-advertisment.php:139
+#: inc/customizer-parts/customizer-gdpr.php:257
+#: inc/customizer-parts/customizer-woocommerce.php:49
+msgid "Right"
+msgstr "오른쪽"
+
+#: inc/customizer-parts/customizer-control.php:46
+msgid "Save settings"
+msgstr "설정 저장"
+
+#: inc/customizer-parts/customizer-gdpr.php:350
+msgid "Save settings button"
+msgstr "설정 저장 버튼"
+
+#: inc/customizer-parts/customizer-advertisment.php:188
+msgid "Scroll"
+msgstr "스크롤"
+
+#: inc/gutenberg/assets/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:109
+#: src/orbital-gutenberg-blocks/src/cluster/views/category-select.jsx:90
+msgid "Search for categories"
+msgstr "카테고리 검색"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:113
+msgid "Search for pages to display"
+msgstr "표시할 페이지 검색"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:113
+msgid "Search for posts to display"
+msgstr "표시할 게시물 검색"
+
+#: inc/gutenberg/assets/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:145
+#: src/orbital-gutenberg-blocks/src/cluster/views/tag-select.jsx:70
+msgid "Search for tags"
+msgstr "태그 검색"
+
+#: searchform.php:14 template-parts/search/content-search-navbar.php:36
+msgid "Search for:"
+msgstr "검색어:"
+
+#: template-parts/header/header-default.php:54
+#: template-parts/header/header-jumbotron.php:25
+msgid "Search results for %s"
+msgstr "%s에 대한 검색 결과"
+
+#: inc/customizer-parts/customizer-gdpr.php:120
+msgid "Section description"
+msgstr "섹션 설명"
+
+#: inc/customizer-parts/customizer-gdpr.php:106
+msgid "Section name"
+msgstr "섹션 이름"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:40
+msgid "Select one or more categories"
+msgstr "하나 이상의 카테고리 선택"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:30
+msgid "Select one or more pages"
+msgstr "하나 이상의 페이지 선택"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:35
+msgid "Select one or more post"
+msgstr "하나 이상의 게시물 선택"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:45
+msgid "Select one or more tags"
+msgstr "하나 이상의 태그 선택"
+
+#: inc/customizer-parts/customizer-social.php:209
+#: inc/customizer-parts/customizer-social.php:253
+#: inc/customizer-parts/customizer-social.php:298
+#: inc/customizer-parts/customizer-social.php:343
+msgid "Select Social Networks"
+msgstr "소셜 네트워크 선택"
+
+#: inc/gutenberg/assets/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:121
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:409
+#: src/orbital-gutenberg-blocks/src/cluster/views/page-select.jsx:412
+msgid "Selected pages"
+msgstr "선택된 페이지"
+
+#: inc/gutenberg/assets/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:133
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:407
+#: src/orbital-gutenberg-blocks/src/cluster/views/post-select.jsx:410
+msgid "Selected posts"
+msgstr "선택된 게시글"
+
+#: inc/customizer-parts/customizer-control.php:111
+msgid "SEO Settings"
+msgstr "SEO 설정"
+
+#: inc/customizer-parts/customizer-control.php:50
+msgid "Settings"
+msgstr "설정"
+
+#: inc/customizer-parts/customizer-woocommerce.php:11
+msgid "Shop configuration "
+msgstr "상점 구성"
+
+#: functions.php:262
+msgid "Shop Sidebar"
+msgstr "쇼핑 사이드바"
+
+#: inc/customizer-parts/customizer-control.php:527
+msgid "Show Author"
+msgstr "작성자 표시"
+
+#: inc/customizer-parts/customizer-control.php:518
+msgid "Show Category"
+msgstr "카테고리 표시"
+
+#: inc/customizer-parts/customizer-control.php:451
+msgid "Show Category Link"
+msgstr "카테고리 링크 표시"
+
+#: inc/customizer-parts/customizer-control.php:509
+msgid "Show Date"
+msgstr "날짜 표시"
+
+#: inc/customizer-parts/customizer-control.php:500
+msgid "Show Excerpt"
+msgstr "발췌문 표시"
+
+#: inc/customizer-parts/customizer-toc.php:162
+msgid "Show H2 / H3"
+msgstr "H2 / H3 표시"
+
+#: inc/customizer-parts/customizer-toc.php:163
+msgid "Show H2 / H3 / H4"
+msgstr "H2 / H3 / H4 표시"
+
+#: inc/customizer-parts/customizer-toc.php:164
+msgid "Show H2 / H3 / H4 / H5"
+msgstr "H2/H3/H4/H5 보기"
+
+#: inc/customizer-parts/customizer-toc.php:165
+msgid "Show H2 / H3 / H4 / H5 / H6"
+msgstr "H2/H3/H4/H5/H6 보기"
+
+#: inc/customizer-parts/customizer-toc.php:161
+msgid "Show only H2"
+msgstr "H2만 표시"
+
+#: inc/customizer-parts/customizer-control.php:442
+msgid "Show Related Posts"
+msgstr "관련 게시물 보기"
+
+#: inc/customizer-parts/customizer-control.php:433
+#: inc/customizer-parts/customizer-control.php:491
+msgid "Show Thumbnails"
+msgstr "썸네일 보기"
+
+#: inc/meta-box.php:85
+msgid "Sidebar"
+msgstr "사이드바"
+
+#: inc/customizer-parts/customizer-control.php:392
+msgid "Sidebar Order"
+msgstr "사이드바 순서"
+
+#: inc/customizer-parts/customizer-advertisment.php:31
+msgid "Single Ads"
+msgstr "단일 광고"
+
+#: inc/customizer-parts/customizer-advertisment.php:51
+msgid "Single Mobile Ads"
+msgstr "단일 모바일 광고"
+
+#: header.php:28
+msgid "Skip to content"
+msgstr "콘텐츠로 건너뛰기"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1017
+msgid "Slug Asc"
+msgstr "슬러그 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1013
+msgid "Slug Desc"
+msgstr "슬러그 내림차순"
+
+#: inc/customizer-parts/customizer-advertisment.php:150
+msgid "Small Rectangle (300 x 250)"
+msgstr "작은 직사각형(300 x 250)"
+
+#: inc/customizer-parts/customizer-social.php:35
+msgid "Social Settings"
+msgstr "소셜 설정"
+
+#: inc/meta-box.php:126
+msgid "Social Shares"
+msgstr "소셜 공유"
+
+#: template-parts/none/content-none.php:11
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr "죄송하지만 검색어와 일치하는 항목이 없습니다. 다른 키워드로 다시 시도해 보세요."
+
+#: inc/customizer-parts/customizer-woocommerce.php:98
+msgid "Sort by…"
+msgstr "정렬 기준..."
+
+#: inc/customizer-parts/customizer-control.php:402
+msgid "Sticky Sidebar"
+msgstr "고정 사이드바"
+
+#: inc/customizer-parts/customizer-control.php:73
+#: inc/customizer-parts/customizer-gdpr.php:171
+msgid "Strictly necessary cookies"
+msgstr "필수 쿠키"
+
+#: inc/customizer-parts/customizer-advertisment.php:145
+msgid "Style"
+msgstr "스타일"
+
+#: inc/meta-box.php:56
+msgid "Subtitle"
+msgstr "자막"
+
+#: inc/customizer-parts/customizer-gdpr.php:252
+msgid "Tab position to change preferences"
+msgstr "탭 위치로 환경설정 변경"
+
+#: inc/customizer-parts/customizer-toc.php:31 inc/meta-box.php:132
+msgid "Table of Content"
+msgstr "목차"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:44
+msgid "Tags"
+msgstr "태그"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:911
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:914
+msgid "Tags: "
+msgstr "태그:"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1107
+msgid "Target"
+msgstr "타겟"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:89
+msgid "Text Alignment"
+msgstr "텍스트 정렬"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:120
+msgid "Text Color"
+msgstr "텍스트 색상"
+
+#: inc/customizer-parts/customizer-gdpr.php:284
+msgid "Text of the accept button"
+msgstr "수락 버튼의 텍스트"
+
+#: inc/customizer-parts/customizer-gdpr.php:297
+msgid "Text of the configuration button"
+msgstr "구성 버튼의 텍스트"
+
+#: inc/customizer-parts/customizer-gdpr.php:310
+msgid "Text of the link to the cookies policy"
+msgstr "쿠키 정책 링크 텍스트"
+
+#: inc/extras.php:273
+msgid ""
+"The description is not prominent by default; however, some themes may show "
+"it."
+msgstr "기본적으로 설명은 눈에 띄지 않지만, 일부 테마에서는 표시될 수 있습니다."
+
+#: inc/customizer-parts/customizer-control.php:72
+msgid ""
+"These cookies are essential to provide you with the services available on "
+"our website and to enable you to use some features of our website. Without "
+"these cookies, we cannot provide some services on our website."
+msgstr ""
+"이러한 쿠키는 웹사이트에서 제공되는 서비스를 제공하고 웹사이트의 일부 기능을 사용하는 데 필수적입니다. 이러한 쿠키가 없으면 웹사이트에서 "
+"일부 서비스를 제공할 수 없습니다."
+
+#: inc/customizer-parts/customizer-control.php:60
+msgid ""
+"These cookies are used to collect information to analyze traffic and how "
+"users use our website. For example, these cookies may collect data such as "
+"how long you have been browsing our website or which pages you visit, which "
+"helps us to understand how we can improve our website for you. The "
+"information collected with these tracking and performance cookies does not "
+"identify any individual visitor."
+msgstr ""
+"이러한 쿠키는 트래픽과 사용자의 웹사이트 사용 방식을 분석하기 위한 정보를 수집하는 데 사용됩니다. 예를 들어, 이러한 쿠키는 사용자가 "
+"당사 웹사이트를 탐색한 시간이나 방문한 페이지 등의 데이터를 수집하여 사용자를 위해 웹사이트를 개선할 수 있는 방법을 파악하는 데 도움이 "
+"됩니다. 이러한 추적 및 성능 쿠키를 통해 수집된 정보는 개별 방문자를 식별하지 않습니다."
+
+#: inc/customizer-parts/customizer-control.php:56
+msgid ""
+"These cookies are used to provide you with a more personalized experience "
+"and to remember your choices on our website, for example, we may use "
+"functionality cookies to remember your language preferences or your login "
+"details."
+msgstr ""
+"이러한 쿠키는 사용자에게 보다 개인화된 경험을 제공하고 웹사이트에서 사용자가 선택한 사항을 기억하는 데 사용됩니다(예: 기능 쿠키를 "
+"사용하여 사용자의 언어 기본 설정 또는 로그인 정보를 기억할 수 있습니다)."
+
+#: inc/customizer-parts/customizer-control.php:64
+msgid ""
+"These cookies are used to show you advertisements that may be of interest "
+"based on your browsing habits. These cookies, served by our content and/or "
+"advertising providers, may combine the information they collected from our "
+"website with other information collected by them in connection with your "
+"browser activities across their network of websites. If you choose to opt-"
+"out or disable tracking and advertising cookies, you will still see "
+"advertisements but these may not be of interest to you."
+msgstr ""
+"이러한 쿠키는 회원님의 브라우징 습관에 따라 회원님이 관심을 가질 만한 광고를 표시하는 데 사용됩니다. 호스팅어의 콘텐츠 및/또는 광고 "
+"제공업체가 제공하는 이러한 쿠키는 당사 웹사이트에서 수집한 정보와 해당 제공업체의 웹사이트 네트워크에서 귀하의 브라우저 활동과 관련하여 "
+"수집한 다른 정보를 결합할 수 있습니다. 추적 및 광고 쿠키를 거부하거나 비활성화해도 광고는 계속 표시되지만 회원님의 관심사에 맞지 않는 "
+"광고가 표시될 수 있습니다."
+
+#: inc/meta-box.php:120 inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1137
+msgid "Thumbnail"
+msgstr "썸네일"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1133
+msgid "Thumbnail Center (default)"
+msgstr "썸네일 센터(기본값)"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1129
+msgid "Thumbnail Size"
+msgstr "썸네일 크기"
+
+#: inc/customizer-parts/customizer-toc.php:184 inc/meta-box.php:96
+msgid "Title"
+msgstr "제목"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1009
+msgid "Title Asc"
+msgstr "제목 오름차순"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1005
+msgid "Title Desc"
+msgstr "제목 내림차순"
+
+#: inc/customizer-parts/customizer-gdpr.php:337
+msgid "Title of the cookie settings popup"
+msgstr "쿠키 설정 팝업의 제목"
+
+#: inc/widgets/class-wp-widget-recent-posts.php:137
+msgid "Title:"
+msgstr "제목:"
+
+#: inc/wpgallery.php:238
+msgid "Titles"
+msgstr "제목"
+
+#: inc/customizer-parts/customizer-toc.php:40
+msgid "TOC Shortcode <code>[orbital_toc]</code>"
+msgstr "TOC 쇼트코드 <code>[orbital_toc]</code>"
+
+#: inc/extras.php:259
+msgid "Top Description"
+msgstr "상단 설명"
+
+#: inc/customizer-parts/customizer-control.php:61
+#: inc/customizer-parts/customizer-gdpr.php:181 inc/meta-box.php:186
+msgid "Traceability and performance cookies"
+msgstr "추적 및 성능 쿠키"
+
+#: inc/customizer-parts/customizer-control.php:65
+#: inc/customizer-parts/customizer-gdpr.php:186 inc/meta-box.php:187
+msgid "Tracking and advertising cookies"
+msgstr "추적 및 광고 쿠키"
+
+#: inc/customizer-parts/customizer-gdpr.php:377
+msgid ""
+"Tracking and advertising cookies are managed from the \"Advertising and "
+"Analytics\" menu."
+msgstr "추적 및 광고 쿠키는 '광고 및 분석' 메뉴에서 관리합니다."
+
+#: inc/customizer-parts/customizer-social.php:36
+#: inc/customizer-parts/customizer-social.php:44
+#: inc/customizer-parts/customizer-social.php:50
+#: inc/customizer-parts/customizer-social.php:56
+msgid ""
+"Twitter counts need connect to <a target=\"_blank\" href=\"http:"
+"//newsharecounts.com/\">http://newsharecounts.com/</a>"
+msgstr ""
+"트위터 개수를 확인하려면 <a target=\"_blank\" href=\"http://newsharecounts.com/\\\">"
+"http://newsharecounts.com/</a>에 연결해야 합니다"
+
+#: inc/customizer-parts/customizer-control.php:619
+msgid "Typo Body"
+msgstr "타이포그래피 본문"
+
+#: inc/customizer-parts/customizer-control.php:609
+msgid "Typo Headings"
+msgstr "타이포그래피 제목"
+
+#: inc/customizer-parts/customizer-control.php:599
+msgid "Typo Logo"
+msgstr "타이포그래피 로고"
+
+#: inc/customizer-parts/customizer-control.php:99
+msgid "Typography Settings"
+msgstr "타이포그래피 설정"
+
+#: inc/customizer-parts/customizer-advertisment.php:187
+msgid "Unique"
+msgstr "고유"
+
+#: inc/customizer-parts/ei/control.php:23
+msgid "Upload a file to import customization settings for this theme."
+msgstr "이 테마의 사용자 설정을 가져오기 위해 파일을 업로드하세요."
+
+#: inc/customizer-parts/ei/control.php:32
+msgid "Uploading..."
+msgstr "업로드 중..."
+
+#: inc/woocommerce-filters.php:232 inc/woocommerce-filters.php:304
+msgid "View your shopping cart"
+msgstr "장바구니 보기"
+
+#: inc/customizer-parts/customizer-control.php:52
+msgid ""
+"We use cookies and other tracking techniques to improve your browsing "
+"experience on our website, to show you customized content and appropriate "
+"advertisements, to analyze traffic on our website and to understand where "
+"our visitors are coming from."
+msgstr ""
+"호스팅어는 쿠키 및 기타 추적 기술을 사용하여 웹사이트에서의 브라우징 경험을 개선하고, 맞춤형 콘텐츠와 적절한 광고를 표시하고, 웹사이트 "
+"트래픽을 분석하고, 방문자의 유입 경로를 파악합니다."
+
+#: inc/customizer-parts/customizer-woocommerce.php:65
+msgid "What's new?"
+msgstr "새로운 기능은?"
+
+#: inc/customizer-parts/customizer-gdpr.php:234
+msgid "Widget position"
+msgstr "위젯 위치"
+
+#: inc/customizer-parts/customizer-social.php:29
+msgid "WooCommerce"
+msgstr "우커머스"
+
+#: inc/customizer-parts/customizer-woocommerce.php:37
+msgid "Woocommerce Breadcrumb Active"
+msgstr "우커머스 브레드크럼 활성화"
+
+#: inc/customizer-parts/customizer-woocommerce.php:44
+msgid "Woocommerce Breadcrumb Align"
+msgstr "우커머스 브레드크럼 정렬"
+
+#: inc/customizer-parts/customizer-woocommerce.php:16
+msgid "Woocommerce Breadcrumbs"
+msgstr "우커머스 브레드크럼"
+
+#: inc/customizer-parts/customizer-woocommerce.php:10
+msgid "Woocommerce Home"
+msgstr "우커머스 홈"
+
+#: inc/wpgallery.php:246
+msgid "Wrapper"
+msgstr "래퍼"
+
+#: inc/gutenberg/assets/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/build/js/headings-block.js:141
+#: src/orbital-gutenberg-blocks/src/headings/components/edit.jsx:168
+msgid "Write heading…"
+msgstr "제목을 작성하세요…"
+
+#: inc/gutenberg/assets/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/build/js/clusters-block.js:97
+#: src/orbital-gutenberg-blocks/src/cluster/clusters-block.jsx:1067
+msgid "Yoast SEO Meta Description"
+msgstr "Yoast SEO 메타 디스크립션"
+
+#: inc/customizer-parts/customizer-control.php:600
+#: inc/customizer-parts/customizer-control.php:610
+#: inc/customizer-parts/customizer-control.php:620
+msgid "You can enter a URL. For example from Google Fonts."
+msgstr "URL을 입력할 수 있습니다. 예를 들어 Google Fonts의 URL을 입력할 수 있습니다."
+
+#: inc/widgets/class-wp-widget-recent-posts.php:20
+msgid "Your site&#8217;s most recent Posts."
+msgstr "사이트의 최신 게시물"
+
+#: inc/customizer-parts/customizer-performance.php:127
+msgid "“Preconnect” the location of your resources"
+msgstr "리소스 위치를  미리 연결하기(Preconnect)"
+
+#: inc/customizer-parts/customizer-performance.php:148
+msgid "“Prefetch” the location of your resources"
+msgstr "리소스의 위치를 미리 가져오기(Prefetch)"
+
+#: inc/customizer-parts/customizer-performance.php:26
+#: inc/customizer-parts/customizer-performance.php:46
+#: inc/customizer-parts/customizer-performance.php:66
+#: inc/customizer-parts/customizer-performance.php:86
+#: inc/customizer-parts/customizer-performance.php:106
+msgid "“Preload” the location of your resources"
+msgstr "리소스의 위치를 미리 로드하기(Preload)"

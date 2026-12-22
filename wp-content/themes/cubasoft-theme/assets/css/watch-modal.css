@@ -1,0 +1,182 @@
+/* CineLibre "Ver ahora" Button + Emergent Video Modal */
+.cl-watch-wrap {
+    display: flex;
+    margin: 1.75rem 0;
+}
+.cl-watch-wrap--left { justify-content: flex-start; }
+.cl-watch-wrap--center { justify-content: center; }
+.cl-watch-wrap--right { justify-content: flex-end; }
+
+.cl-watch-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 26px;
+    border: none;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, #1877F2 0%, #1877F2 100%);
+    color: #ffffff !important;
+    font-family: 'Outfit', 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(24, 119, 242, 0.28);
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+    text-decoration: none;
+}
+
+.cl-watch-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(24, 119, 242, 0.38);
+    filter: brightness(1.04);
+}
+
+.cl-watch-btn:active {
+    transform: translateY(0);
+}
+
+.cl-watch-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.22);
+    font-size: 12px;
+}
+
+/* Light Gutenberg Editor Box */
+.editor-styles-wrapper .cl-watch-editor-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.editor-styles-wrapper .cl-watch-editor-box .cl-watch-wrap {
+    margin: 0;
+}
+
+.editor-styles-wrapper .cl-watch-editor-input {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Emergent Modal Overlay */
+.cl-watch-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 200ms ease, visibility 200ms ease;
+}
+
+.cl-watch-modal-overlay.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cl-watch-modal-dialog {
+    width: 100%;
+    max-width: 960px;
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    transform: scale(0.96);
+    transition: transform 200ms ease;
+}
+
+.cl-watch-modal-overlay.is-open .cl-watch-modal-dialog {
+    transform: scale(1);
+}
+
+.cl-watch-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #1e293b;
+    color: #f8fafc;
+}
+
+.cl-watch-modal-title {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cl-watch-modal-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.cl-watch-modal-external {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #f8fafc !important;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cl-watch-modal-external:hover {
+    background: #1877F2;
+}
+
+.cl-watch-modal-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.cl-watch-modal-close:hover {
+    background: #ef4444;
+}
+
+.cl-watch-modal-body {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000000;
+}
+
+.cl-watch-modal-body iframe,
+.cl-watch-modal-body video {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}

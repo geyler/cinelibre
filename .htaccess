@@ -1,0 +1,324 @@
+# BEGIN LSCACHE
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteRule litespeed/debug/.*\.log$ - [F,L]
+RewriteRule (^|/)\.litespeed_conf\. - [F,L]
+</IfModule>
+<IfModule LiteSpeed>
+CacheLookup on
+RewriteRule .* - [E=Cache-Control:no-autoflush]
+
+### marker ASYNC start ###
+RewriteCond %{REQUEST_URI} /wp-admin/admin-ajax\.php
+RewriteCond %{QUERY_STRING} action=async_litespeed
+RewriteRule .* - [E=noabort:1]
+### marker ASYNC end ###
+
+### marker REST AUTH start ###
+RewriteCond %{HTTP:Authorization} !^$
+RewriteCond %{REQUEST_URI} /wp\-json(?:/|$) [OR]
+RewriteCond %{QUERY_STRING} (^|&)rest_route=
+RewriteRule .* - [E=Cache-Control:no-cache]
+### marker REST AUTH end ###
+
+### marker POSTPASS start ###
+RewriteCond %{HTTP_COOKIE} (^|;\s*)wp-postpass_7f550a263cdc69ad807aace8bdbf55c7=
+RewriteRule .* - [E=Cache-Control:no-cache]
+### marker POSTPASS end ###
+
+### marker MOBILE start ###
+RewriteCond %{HTTP_USER_AGENT} Mobile|Android|Silk/|Kindle|BlackBerry|Opera\ Mini|Opera\ Mobi [NC]
+RewriteRule .* - [E=Cache-Control:vary=%{ENV:LSCACHE_VARY_VALUE}+ismobile]
+### marker MOBILE end ###
+
+### marker WEBP start ###
+RewriteCond %{HTTP_ACCEPT} image/webp [OR]
+RewriteCond %{HTTP_USER_AGENT} (chrome-lighthouse|googlebot|page\ speed) [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} iPhone\ OS\ (1[4-9]|[2-9][0-9]|[1-9][0-9]{2,})_ [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} Macintosh.*Version/((1[7-9]|[2-9][0-9]|[1-9][0-9]{2,})|16\.([4-9]|[1-9][0-9])) [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} Firefox/(6[5-9]|[7-9][0-9]|[1-9][0-9]{2,}) [NC]
+RewriteRule .* - [E=Cache-Control:vary=%{ENV:LSCACHE_VARY_VALUE}+webp]
+### marker WEBP end ###
+
+### marker DROPQS start ###
+CacheKeyModify -qs:fbclid
+CacheKeyModify -qs:gclid
+CacheKeyModify -qs:utm*
+CacheKeyModify -qs:_ga
+### marker DROPQS end ###
+
+</IfModule>
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+# END LSCACHE
+# BEGIN NON_LSCACHE
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+### marker BROWSER CACHE start ###
+<IfModule mod_expires.c>
+ExpiresActive on
+ExpiresByType application/pdf A31557600
+ExpiresByType image/x-icon A31557600
+ExpiresByType image/vnd.microsoft.icon A31557600
+ExpiresByType image/svg+xml A31557600
+
+ExpiresByType image/jpg A31557600
+ExpiresByType image/jpeg A31557600
+ExpiresByType image/png A31557600
+ExpiresByType image/gif A31557600
+ExpiresByType image/webp A31557600
+ExpiresByType image/avif A31557600
+
+ExpiresByType video/ogg A31557600
+ExpiresByType audio/ogg A31557600
+ExpiresByType video/mp4 A31557600
+ExpiresByType video/webm A31557600
+
+ExpiresByType text/css A31557600
+ExpiresByType text/javascript A31557600
+ExpiresByType application/javascript A31557600
+ExpiresByType application/x-javascript A31557600
+
+ExpiresByType application/x-font-ttf A31557600
+ExpiresByType application/x-font-woff A31557600
+ExpiresByType application/font-woff A31557600
+ExpiresByType application/font-woff2 A31557600
+ExpiresByType application/vnd.ms-fontobject A31557600
+ExpiresByType font/ttf A31557600
+ExpiresByType font/otf A31557600
+ExpiresByType font/woff A31557600
+ExpiresByType font/woff2 A31557600
+
+</IfModule>
+### marker BROWSER CACHE end ###
+
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+# END NON_LSCACHE
+# BEGIN CineLibre 301 Redirects
+# Preserves 100% of indexed URLs from https://cinelibre.cubasoft.net/wp-sitemap.xml
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+RewriteRule ^(.*)$ - [E=BASE:%1]
+RewriteRule ^49\-dias/?$ %{ENV:BASE}series/49-dias/ [R=301,L]
+RewriteRule ^a\-la\-hermosa\-tu/?$ %{ENV:BASE}series/a-la-hermosa-tu/ [R=301,L]
+RewriteRule ^abogado\-sin\-ley/?$ %{ENV:BASE}series/abogado-sin-ley/ [R=301,L]
+RewriteRule ^adamas/?$ %{ENV:BASE}series/adamas/ [R=301,L]
+RewriteRule ^ahora\-nos\-separamos/?$ %{ENV:BASE}series/ahora-nos-separamos/ [R=301,L]
+RewriteRule ^alarma\-de\-amor/?$ %{ENV:BASE}series/alarma-de-amor/ [R=301,L]
+RewriteRule ^alta\-gerencia/?$ %{ENV:BASE}series/alta-gerencia/ [R=301,L]
+RewriteRule ^amantes\-de\-la\-luna\-corazon\-escarlata\-ryeo/?$ %{ENV:BASE}series/amantes-de-la-luna-corazon-escarlata-ryeo/ [R=301,L]
+RewriteRule ^amarrados\-al\-amor/?$ %{ENV:BASE}peliculas/amarrados-al-amor/ [R=301,L]
+RewriteRule ^amor\-bajo\-la\-lluvia/?$ %{ENV:BASE}series/amor-bajo-la-lluvia/ [R=301,L]
+RewriteRule ^amor\-de\-secundaria/?$ %{ENV:BASE}series/amor-de-secundaria/ [R=301,L]
+RewriteRule ^amor\-matrimonio\-y\-divorcio/?$ %{ENV:BASE}series/amor-matrimonio-y-divorcio/ [R=301,L]
+RewriteRule ^amor\-platonico/?$ %{ENV:BASE}series/amor-platonico/ [R=301,L]
+RewriteRule ^apostador\-compulsivo/?$ %{ENV:BASE}series/apostador-compulsivo/ [R=301,L]
+RewriteRule ^aquel\-ano\-nuestro/?$ %{ENV:BASE}series/aquel-ano-nuestro/ [R=301,L]
+RewriteRule ^aterrizaje\-de\-emergencia\-en\-tu\-corazon/?$ %{ENV:BASE}series/aterrizaje-de-emergencia-en-tu-corazon/ [R=301,L]
+RewriteRule ^bai\-lu/?$ %{ENV:BASE}actores/bai-lu/ [R=301,L]
+RewriteRule ^belleza\-de\-las\-sombras/?$ %{ENV:BASE}series/belleza-de-las-sombras/ [R=301,L]
+RewriteRule ^big\-creciendo\-sin\-querer/?$ %{ENV:BASE}series/big-creciendo-sin-querer/ [R=301,L]
+RewriteRule ^blackpink\-documental/?$ %{ENV:BASE}peliculas/blackpink-documental/ [R=301,L]
+RewriteRule ^blackpink\-ilumina\-el\-cielo/?$ %{ENV:BASE}series/blackpink-ilumina-el-cielo/ [R=301,L]
+RewriteRule ^brillo\-de\-luna/?$ %{ENV:BASE}series/brillo-de-luna/ [R=301,L]
+RewriteRule ^bulgasal\-almas\-inmortales/?$ %{ENV:BASE}series/bulgasal-almas-inmortales/ [R=301,L]
+RewriteRule ^cafe\-minamdang/?$ %{ENV:BASE}series/cafe-minamdang/ [R=301,L]
+RewriteRule ^casado\-con\-una\-anti\-fan/?$ %{ENV:BASE}series/casado-con-una-anti-fan/ [R=301,L]
+RewriteRule ^cayendo\-en\-tu\-sonrisa/?$ %{ENV:BASE}series/cayendo-en-tu-sonrisa/ [R=301,L]
+RewriteRule ^cenicienta\-y\-los\-4\-caballeros/?$ %{ENV:BASE}series/cenicienta-y-los-4-caballeros/ [R=301,L]
+RewriteRule ^chen\-zheyuan/?$ %{ENV:BASE}actores/chen-zheyuan/ [R=301,L]
+RewriteRule ^chica\-de\-transito/?$ %{ENV:BASE}series/chica-de-transito/ [R=301,L]
+RewriteRule ^chocolate/?$ %{ENV:BASE}series/chocolate/ [R=301,L]
+RewriteRule ^como\-peces\-dorados/?$ %{ENV:BASE}series/como-peces-dorados/ [R=301,L]
+RewriteRule ^continuara/?$ %{ENV:BASE}series/continuara/ [R=301,L]
+RewriteRule ^cuando\-encuentre\-la\-luna\-ver\-gratis/?$ %{ENV:BASE}series/cuando-encuentre-la-luna/ [R=301,L]
+RewriteRule ^dango\-antes\-que\-flores/?$ %{ENV:BASE}series/dango-antes-que-flores/ [R=301,L]
+RewriteRule ^de\-yakuza\-a\-amo\-de\-casa/?$ %{ENV:BASE}series/de-yakuza-a-amo-de-casa/ [R=301,L]
+RewriteRule ^dientes\-dulces/?$ %{ENV:BASE}series/dientes-dulces/ [R=301,L]
+RewriteRule ^dilraba\-dilmurat/?$ %{ENV:BASE}actores/dilraba-dilmurat/ [R=301,L]
+RewriteRule ^doctor\-extrano/?$ %{ENV:BASE}series/doctor-extrano/ [R=301,L]
+RewriteRule ^doctor\-fantasma/?$ %{ENV:BASE}series/doctor-fantasma/ [R=301,L]
+RewriteRule ^doctors/?$ %{ENV:BASE}series/doctors/ [R=301,L]
+RewriteRule ^dylan\-wang/?$ %{ENV:BASE}actores/dylan-wang/ [R=301,L]
+RewriteRule ^el\-afecto\-del\-rey/?$ %{ENV:BASE}series/el-afecto-del-rey/ [R=301,L]
+RewriteRule ^el\-amor\-es\-como\-el\-chachacha/?$ %{ENV:BASE}series/el-amor-es-como-el-chachacha/ [R=301,L]
+RewriteRule ^el\-amor\-es\-un\-capitulo\-a\-parte/?$ %{ENV:BASE}series/el-amor-es-un-capitulo-a-parte/ [R=301,L]
+RewriteRule ^el\-buen\-doctor/?$ %{ENV:BASE}series/el-buen-doctor/ [R=301,L]
+RewriteRule ^el\-cielo\-te\-esta\-esperando/?$ %{ENV:BASE}series/el-cielo-te-esta-esperando/ [R=301,L]
+RewriteRule ^el\-gran\-seductor/?$ %{ENV:BASE}series/el-gran-seductor/ [R=301,L]
+RewriteRule ^el\-indomito/?$ %{ENV:BASE}series/el-indomito/ [R=301,L]
+RewriteRule ^el\-juez\-diabolico/?$ %{ENV:BASE}series/el-juez-diabolico/ [R=301,L]
+RewriteRule ^el\-matrimonio\-mas\-grande/?$ %{ENV:BASE}series/el-matrimonio-mas-grande/ [R=301,L]
+RewriteRule ^el\-mejor\-golpe/?$ %{ENV:BASE}series/el-mejor-golpe/ [R=301,L]
+RewriteRule ^el\-mito\-de\-sisifo/?$ %{ENV:BASE}series/el-mito-de-sisifo/ [R=301,L]
+RewriteRule ^el\-mundo\-de\-los\-casados/?$ %{ENV:BASE}series/el-mundo-de-los-casados/ [R=301,L]
+RewriteRule ^el\-principe\-del\-cafe/?$ %{ENV:BASE}series/el-principe-del-cafe/ [R=301,L]
+RewriteRule ^el\-principe\-del\-tenis/?$ %{ENV:BASE}series/el-principe-del-tenis/ [R=301,L]
+RewriteRule ^el\-rey\-de\-las\-compras\-louie/?$ %{ENV:BASE}series/el-rey-de-las-compras-louie/ [R=301,L]
+RewriteRule ^el\-rey\-eterno\-monarca/?$ %{ENV:BASE}series/el-rey-eterno-monarca/ [R=301,L]
+RewriteRule ^el\-velo/?$ %{ENV:BASE}series/el-velo/ [R=301,L]
+RewriteRule ^el\-verano\-del\-zorro/?$ %{ENV:BASE}series/el-verano-del-zorro/ [R=301,L]
+RewriteRule ^ella\-nunca\-lo\-sabria/?$ %{ENV:BASE}series/ella-nunca-lo-sabria/ [R=301,L]
+RewriteRule ^enamorarse\-de\-la\-inocencia/?$ %{ENV:BASE}series/enamorarse-de-la-inocencia/ [R=301,L]
+RewriteRule ^equipo\-medico\-de\-elite/?$ %{ENV:BASE}series/equipo-medico-de-elite/ [R=301,L]
+RewriteRule ^eres\-humano\-tambien/?$ %{ENV:BASE}series/eres-humano-tambien/ [R=301,L]
+RewriteRule ^eres\-mi\-primavera/?$ %{ENV:BASE}series/eres-mi-primavera/ [R=301,L]
+RewriteRule ^escuela\-2021/?$ %{ENV:BASE}series/escuela-2021/ [R=301,L]
+RewriteRule ^escuela\-penitenciaria/?$ %{ENV:BASE}series/escuela-penitenciaria/ [R=301,L]
+RewriteRule ^esta\-bien\-no\-estar\-bien/?$ %{ENV:BASE}series/esta-bien-no-estar-bien/ [R=301,L]
+RewriteRule ^esta\-bien\-ser\-sensible/?$ %{ENV:BASE}series/esta-bien-ser-sensible/ [R=301,L]
+RewriteRule ^estar\-contigo/?$ %{ENV:BASE}series/estar-contigo/ [R=301,L]
+RewriteRule ^esther\-yu/?$ %{ENV:BASE}actores/esther-yu/ [R=301,L]
+RewriteRule ^estrenos\-de\-peliculas\-asiaticas\-2026/?$ %{ENV:BASE}peliculas/estrenos-de-peliculas-asiaticas-2026/ [R=301,L]
+RewriteRule ^estrenos\-de\-series\-asiaticas\-2026/?$ %{ENV:BASE}series/estrenos-de-series-asiaticas-2026/ [R=301,L]
+RewriteRule ^estudiantes\-de\-primer\-ano/?$ %{ENV:BASE}series/estudiantes-de-primer-ano/ [R=301,L]
+RewriteRule ^eva/?$ %{ENV:BASE}series/eva/ [R=301,L]
+RewriteRule ^extracurricular/?$ %{ENV:BASE}series/extracurricular/ [R=301,L]
+RewriteRule ^extrano/?$ %{ENV:BASE}series/extrano/ [R=301,L]
+RewriteRule ^extranos\-del\-infierno/?$ %{ENV:BASE}series/extranos-del-infierno/ [R=301,L]
+RewriteRule ^extraordinario\-tu/?$ %{ENV:BASE}series/extraordinario-tu/ [R=301,L]
+RewriteRule ^felicidad/?$ %{ENV:BASE}series/felicidad/ [R=301,L]
+RewriteRule ^final\-verdadero/?$ %{ENV:BASE}series/final-verdadero/ [R=301,L]
+RewriteRule ^fumiya\-takahashi/?$ %{ENV:BASE}actores/fumiya-takahashi/ [R=301,L]
+RewriteRule ^gong\-yoo/?$ %{ENV:BASE}actores/gong-yoo/ [R=301,L]
+RewriteRule ^guerreros\-de\-casta\-superior/?$ %{ENV:BASE}series/guerreros-de-casta-superior/ [R=301,L]
+RewriteRule ^gusto\-personal/?$ %{ENV:BASE}series/gusto-personal/ [R=301,L]
+RewriteRule ^herederos/?$ %{ENV:BASE}series/herederos/ [R=301,L]
+RewriteRule ^hola\-adios\-mama/?$ %{ENV:BASE}series/hola-adios-mama/ [R=301,L]
+RewriteRule ^hola\-senor\-gu/?$ %{ENV:BASE}series/hola-senor-gu/ [R=301,L]
+RewriteRule ^hotel\-de\-luna/?$ %{ENV:BASE}series/hotel-de-luna/ [R=301,L]
+RewriteRule ^hyun\-bin/?$ %{ENV:BASE}actores/hyun-bin/ [R=301,L]
+RewriteRule ^idolo\-el\-golpe/?$ %{ENV:BASE}series/idolo-el-golpe/ [R=301,L]
+RewriteRule ^imitacion/?$ %{ENV:BASE}series/imitacion/ [R=301,L]
+RewriteRule ^impacto\-bursatil/?$ %{ENV:BASE}series/impacto-bursatil/ [R=301,L]
+RewriteRule ^inadvertidamente\-enamorados/?$ %{ENV:BASE}series/inadvertidamente-enamorados/ [R=301,L]
+RewriteRule ^inspector\-real\-secreto\-y\-joy/?$ %{ENV:BASE}series/inspector-real-secreto-y-joy/ [R=301,L]
+RewriteRule ^inspectora\-koo/?$ %{ENV:BASE}series/inspectora-koo/ [R=301,L]
+RewriteRule ^itaewon\-class/?$ %{ENV:BASE}series/itaewon-class/ [R=301,L]
+RewriteRule ^iu/?$ %{ENV:BASE}actores/iu/ [R=301,L]
+RewriteRule ^jardin\-de\-meteoros/?$ %{ENV:BASE}series/jardin-de-meteoros/ [R=301,L]
+RewriteRule ^jun\-ji\-hyun/?$ %{ENV:BASE}actores/jun-ji-hyun/ [R=301,L]
+RewriteRule ^juventud\-de\-mayo/?$ %{ENV:BASE}series/juventud-de-mayo/ [R=301,L]
+RewriteRule ^kanna\-hashimoto/?$ %{ENV:BASE}actores/kanna-hashimoto/ [R=301,L]
+RewriteRule ^kento\-yamazaki/?$ %{ENV:BASE}actores/kento-yamazaki/ [R=301,L]
+RewriteRule ^kim\-ji\-won/?$ %{ENV:BASE}actores/kim-ji-won/ [R=301,L]
+RewriteRule ^kim\-soo\-hyun/?$ %{ENV:BASE}actores/kim-soo-hyun/ [R=301,L]
+RewriteRule ^kim\-tae\-ri/?$ %{ENV:BASE}actores/kim-tae-ri/ [R=301,L]
+RewriteRule ^l\-u\-c\-a\-el\-comienzo/?$ %{ENV:BASE}series/l-u-c-a-el-comienzo/ [R=301,L]
+RewriteRule ^la\-belleza\-de\-gangnam/?$ %{ENV:BASE}series/la-belleza-de-gangnam/ [R=301,L]
+RewriteRule ^la\-dulce\-sangre/?$ %{ENV:BASE}series/la-dulce-sangre/ [R=301,L]
+RewriteRule ^la\-fatalidad\-a\-tu\-servicio/?$ %{ENV:BASE}series/la-fatalidad-a-tu-servicio/ [R=301,L]
+RewriteRule ^la\-flor\-del\-mal/?$ %{ENV:BASE}series/la-flor-del-mal/ [R=301,L]
+RewriteRule ^la\-historia\-de\-las\-nueve\-colas/?$ %{ENV:BASE}series/la-historia-de-las-nueve-colas/ [R=301,L]
+RewriteRule ^la\-novata\-de\-la\-calle/?$ %{ENV:BASE}series/la-novata-de-la-calle/ [R=301,L]
+RewriteRule ^la\-novia\-del\-dios\-del\-agua/?$ %{ENV:BASE}series/la-novia-del-dios-del-agua/ [R=301,L]
+RewriteRule ^la\-novia\-del\-ser\-inmortal/?$ %{ENV:BASE}series/la-novia-del-ser-inmortal/ [R=301,L]
+RewriteRule ^la\-periodista/?$ %{ENV:BASE}series/la-periodista/ [R=301,L]
+RewriteRule ^la\-temperatura\-del\-amor/?$ %{ENV:BASE}series/la-temperatura-del-amor/ [R=301,L]
+RewriteRule ^la\-vida\-secreta\-de\-mi\-adorable\-secretaria/?$ %{ENV:BASE}series/la-vida-secreta-de-mi-adorable-secretaria/ [R=301,L]
+RewriteRule ^las\-ecuaciones\-del\-amor/?$ %{ENV:BASE}series/las-ecuaciones-del-amor/ [R=301,L]
+RewriteRule ^lee\-min\-ho/?$ %{ENV:BASE}actores/lee-min-ho/ [R=301,L]
+RewriteRule ^los\-archivos\-de\-la\-enfermera\-escolar/?$ %{ENV:BASE}series/los-archivos-de-la-enfermera-escolar/ [R=301,L]
+RewriteRule ^luchemos\-contra\-los\-fantasmas/?$ %{ENV:BASE}series/luchemos-contra-los-fantasmas/ [R=301,L]
+RewriteRule ^mackenyu/?$ %{ENV:BASE}actores/mackenyu/ [R=301,L]
+RewriteRule ^mar\-de\-la\-tranquilidad/?$ %{ENV:BASE}series/mar-de-la-tranquilidad/ [R=301,L]
+RewriteRule ^mas\-alla\-del\-mal/?$ %{ENV:BASE}series/mas-alla-del-mal/ [R=301,L]
+RewriteRule ^melancolia/?$ %{ENV:BASE}series/melancolia/ [R=301,L]
+RewriteRule ^mi\-amada\-eun\-dong/?$ %{ENV:BASE}series/mi-amada-eun-dong/ [R=301,L]
+RewriteRule ^mi\-chica\-unicornio/?$ %{ENV:BASE}series/mi-chica-unicornio/ [R=301,L]
+RewriteRule ^mi\-extrano\-heroe/?$ %{ENV:BASE}series/mi-extrano-heroe/ [R=301,L]
+RewriteRule ^mi\-nombre/?$ %{ENV:BASE}series/mi-nombre/ [R=301,L]
+RewriteRule ^mi\-pequena\-felicidad/?$ %{ENV:BASE}series/mi-pequena-felicidad/ [R=301,L]
+RewriteRule ^mi\-pequena\-princesa/?$ %{ENV:BASE}series/mi-pequena-princesa/ [R=301,L]
+RewriteRule ^mi\-romance\-secreto/?$ %{ENV:BASE}series/mi-romance-secreto/ [R=301,L]
+RewriteRule ^mientras\-dormias/?$ %{ENV:BASE}series/mientras-dormias/ [R=301,L]
+RewriteRule ^minami\-hamabe/?$ %{ENV:BASE}actores/minami-hamabe/ [R=301,L]
+RewriteRule ^mio\-imada/?$ %{ENV:BASE}actores/mio-imada/ [R=301,L]
+RewriteRule ^monte\-jiri/?$ %{ENV:BASE}series/monte-jiri/ [R=301,L]
+RewriteRule ^nada\-mas\-que\-tu/?$ %{ENV:BASE}series/nada-mas-que-tu/ [R=301,L]
+RewriteRule ^nana\-komatsu/?$ %{ENV:BASE}actores/nana-komatsu/ [R=301,L]
+RewriteRule ^narcosantos/?$ %{ENV:BASE}series/narcosantos/ [R=301,L]
+RewriteRule ^natsuki\-deguchi/?$ %{ENV:BASE}actores/natsuki-deguchi/ [R=301,L]
+RewriteRule ^negro/?$ %{ENV:BASE}series/negro/ [R=301,L]
+RewriteRule ^no\-soy\-un\-robot/?$ %{ENV:BASE}series/no-soy-un-robot/ [R=301,L]
+RewriteRule ^no\-te\-metas\-con\-el\-club\-de\-cine/?$ %{ENV:BASE}series/no-te-metas-con-el-club-de-cine/ [R=301,L]
+RewriteRule ^nunca\-dos\-veces/?$ %{ENV:BASE}series/nunca-dos-veces/ [R=301,L]
+RewriteRule ^oh\-mi\-fantasma/?$ %{ENV:BASE}series/oh-mi-fantasma/ [R=301,L]
+RewriteRule ^oh\-mi\-venus\-el\-peso\-del\-amor/?$ %{ENV:BASE}series/oh-mi-venus-el-peso-del-amor/ [R=301,L]
+RewriteRule ^park\-bo\-gum/?$ %{ENV:BASE}actores/park-bo-gum/ [R=301,L]
+RewriteRule ^park\-seo\-joon/?$ %{ENV:BASE}actores/park-seo-joon/ [R=301,L]
+RewriteRule ^perdidos/?$ %{ENV:BASE}series/perdidos/ [R=301,L]
+RewriteRule ^perfume/?$ %{ENV:BASE}series/perfume/ [R=301,L]
+RewriteRule ^periodo\-cambrico/?$ %{ENV:BASE}series/periodo-cambrico/ [R=301,L]
+RewriteRule ^perro\-rabioso/?$ %{ENV:BASE}series/perro-rabioso/ [R=301,L]
+RewriteRule ^porque\-este\-es\-mi\-primer\-amor/?$ %{ENV:BASE}series/porque-este-es-mi-primer-amor/ [R=301,L]
+RewriteRule ^promesas\-de\-amor/?$ %{ENV:BASE}series/promesas-de-amor/ [R=301,L]
+RewriteRule ^pronosticando\-el\-amor\-y\-el\-clima/?$ %{ENV:BASE}series/pronosticando-el-amor-y-el-clima/ [R=301,L]
+RewriteRule ^psiquico\-del\-monton\-100/?$ %{ENV:BASE}series/psiquico-del-monton-100/ [R=301,L]
+RewriteRule ^quien\-eres\-escuela\-2015/?$ %{ENV:BASE}series/quien-eres-escuela-2015/ [R=301,L]
+RewriteRule ^raton/?$ %{ENV:BASE}series/raton/ [R=301,L]
+RewriteRule ^recuerdos\-de\-juventud/?$ %{ENV:BASE}series/recuerdos-de-juventud/ [R=301,L]
+RewriteRule ^red/?$ %{ENV:BASE}series/red/ [R=301,L]
+RewriteRule ^reina\-por\-7\-dias/?$ %{ENV:BASE}series/reina-por-7-dias/ [R=301,L]
+RewriteRule ^reino/?$ %{ENV:BASE}series/reino/ [R=301,L]
+RewriteRule ^respondeme\-1988/?$ %{ENV:BASE}series/respondeme-1988/ [R=301,L]
+RewriteRule ^rumbo\-al\-infierno/?$ %{ENV:BASE}series/rumbo-al-infierno/ [R=301,L]
+RewriteRule ^ryo\-yoshizawa/?$ %{ENV:BASE}actores/ryo-yoshizawa/ [R=301,L]
+RewriteRule ^ryusei\-yokohama/?$ %{ENV:BASE}actores/ryusei-yokohama/ [R=301,L]
+RewriteRule ^salvame/?$ %{ENV:BASE}series/salvame/ [R=301,L]
+RewriteRule ^sangre/?$ %{ENV:BASE}series/sangre/ [R=301,L]
+RewriteRule ^seguir\-corriendo/?$ %{ENV:BASE}series/seguir-corriendo/ [R=301,L]
+RewriteRule ^segundas\-nupcias\-y\-anhelos/?$ %{ENV:BASE}series/segundas-nupcias-y-anhelos/ [R=301,L]
+RewriteRule ^senal/?$ %{ENV:BASE}series/senal/ [R=301,L]
+RewriteRule ^senor\-reina/?$ %{ENV:BASE}series/senor-reina/ [R=301,L]
+RewriteRule ^series\/cuando\-encuentre\-la\-luna\-ver\-gratis/?$ %{ENV:BASE}series/cuando-encuentre-la-luna/ [R=301,L]
+RewriteRule ^sin\-embargo/?$ %{ENV:BASE}series/sin-embargo/ [R=301,L]
+RewriteRule ^soltero\-profesional/?$ %{ENV:BASE}series/soltero-profesional/ [R=301,L]
+RewriteRule ^son\-ye\-jin/?$ %{ENV:BASE}actores/son-ye-jin/ [R=301,L]
+RewriteRule ^song\-hye\-kyo/?$ %{ENV:BASE}actores/song-hye-kyo/ [R=301,L]
+RewriteRule ^su\-vida\-privada/?$ %{ENV:BASE}series/su-vida-privada/ [R=301,L]
+RewriteRule ^suzu\-hirose/?$ %{ENV:BASE}actores/suzu-hirose/ [R=301,L]
+RewriteRule ^takeru\-satoh/?$ %{ENV:BASE}actores/takeru-satoh/ [R=301,L]
+RewriteRule ^terminando\-de\-nuevo/?$ %{ENV:BASE}series/terminando-de-nuevo/ [R=301,L]
+RewriteRule ^the\-remarried\-empress/?$ %{ENV:BASE}series/the-remarried-empress/ [R=301,L]
+RewriteRule ^tragame\-tierra/?$ %{ENV:BASE}series/tragame-tierra/ [R=301,L]
+RewriteRule ^tu\-eres\-mi\-destino/?$ %{ENV:BASE}series/tu-eres-mi-destino/ [R=301,L]
+RewriteRule ^tu\-lista\-de\-reproduccion/?$ %{ENV:BASE}series/tu-lista-de-reproduccion/ [R=301,L]
+RewriteRule ^un\-amor\-loco/?$ %{ENV:BASE}series/un-amor-loco/ [R=301,L]
+RewriteRule ^un\-amor\-tan\-hermoso/?$ %{ENV:BASE}series/un-amor-tan-hermoso/ [R=301,L]
+RewriteRule ^un\-lugar\-en\-tu\-corazon/?$ %{ENV:BASE}series/un-lugar-en-tu-corazon/ [R=301,L]
+RewriteRule ^un\-manana\-contigo/?$ %{ENV:BASE}series/un-manana-contigo/ [R=301,L]
+RewriteRule ^un\-milagro\-comun/?$ %{ENV:BASE}series/un-milagro-comun/ [R=301,L]
+RewriteRule ^una\-ciudad\-sin\-mi/?$ %{ENV:BASE}series/una-ciudad-sin-mi/ [R=301,L]
+RewriteRule ^una\-mujer\-con\-fuerza\-sobrehumana/?$ %{ENV:BASE}series/una-mujer-con-fuerza-sobrehumana/ [R=301,L]
+RewriteRule ^una\-odisea\-coreana/?$ %{ENV:BASE}series/una-odisea-coreana/ [R=301,L]
+RewriteRule ^una\-radiante\-oficina/?$ %{ENV:BASE}series/una-radiante-oficina/ [R=301,L]
+RewriteRule ^vagabundo/?$ %{ENV:BASE}series/vagabundo/ [R=301,L]
+RewriteRule ^vamos\-vamos\-calamar/?$ %{ENV:BASE}series/vamos-vamos-calamar/ [R=301,L]
+RewriteRule ^ven\-y\-abrazame/?$ %{ENV:BASE}series/ven-y-abrazame/ [R=301,L]
+RewriteRule ^vida\-de\-medico/?$ %{ENV:BASE}series/vida-de-medico/ [R=301,L]
+RewriteRule ^w\-dos\-mundos/?$ %{ENV:BASE}series/w-dos-mundos/ [R=301,L]
+RewriteRule ^wang\-yibo/?$ %{ENV:BASE}actores/wang-yibo/ [R=301,L]
+RewriteRule ^xiao\-zhan\-2/?$ %{ENV:BASE}actores/xiao-zhan-2/ [R=301,L]
+RewriteRule ^yang\-yang/?$ %{ENV:BASE}actores/yang-yang/ [R=301,L]
+RewriteRule ^yang\-zi/?$ %{ENV:BASE}actores/yang-zi/ [R=301,L]
+RewriteRule ^zhang\-linghe/?$ %{ENV:BASE}actores/zhang-linghe/ [R=301,L]
+RewriteRule ^zhao\-liying/?$ %{ENV:BASE}actores/zhao-liying/ [R=301,L]
+RewriteRule ^zhao\-lusi/?$ %{ENV:BASE}actores/zhao-lusi/ [R=301,L]
+</IfModule>
+# END CineLibre 301 Redirects
+
+# BEGIN WordPress
+# Las directivas (líneas) entre «BEGIN WordPress» y «END WordPress» son
+# generadas dinámicamente y solo deberían ser modificadas mediante filtros de WordPress.
+# Cualquier cambio en las directivas que hay entre esos marcadores serán sobrescritas.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]
+</IfModule>
+
+# END WordPress

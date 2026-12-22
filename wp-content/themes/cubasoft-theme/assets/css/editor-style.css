@@ -1,0 +1,561 @@
+/**
+ * CineLibre / Orbital Gutenberg & Classic Editor Stylesheet
+ * Scoped cleanly to avoid breaking WordPress block controls or layout.
+ */
+
+.editor-styles-wrapper {
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+	font-size: 16px;
+	line-height: 1.7;
+	color: #1e293b;
+	background-color: #ffffff;
+	-webkit-font-smoothing: antialiased;
+}
+
+.editor-styles-wrapper .wp-block {
+	max-width: 840px;
+}
+
+.editor-styles-wrapper .wp-block[data-align="wide"] {
+	max-width: 1120px;
+}
+
+.editor-styles-wrapper .wp-block[data-align="full"] {
+	max-width: none;
+}
+
+.editor-styles-wrapper .editor-post-title__input,
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+	font-family: 'Outfit', 'Inter', sans-serif;
+	font-weight: 700;
+	line-height: 1.25;
+	color: #0f172a;
+	margin-top: 1.5em;
+	margin-bottom: 0.6em;
+}
+
+.editor-styles-wrapper .editor-post-title__input,
+.editor-styles-wrapper h1 {
+	font-size: 2.15rem;
+	letter-spacing: -0.02em;
+}
+
+.editor-styles-wrapper h2 {
+	font-size: 1.65rem;
+	letter-spacing: -0.015em;
+	padding-bottom: 0.35rem;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.editor-styles-wrapper h3 {
+	font-size: 1.35rem;
+}
+
+.editor-styles-wrapper h4 {
+	font-size: 1.15rem;
+}
+
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+	font-size: 1rem;
+}
+
+.editor-styles-wrapper p {
+	margin-top: 0;
+	margin-bottom: 1.25rem;
+	font-size: 1rem;
+	line-height: 1.7;
+}
+
+.editor-styles-wrapper a {
+	color: #00a859;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.editor-styles-wrapper ul,
+.editor-styles-wrapper ol {
+	margin: 0 0 1.25rem 1.5rem;
+	padding: 0;
+}
+
+.editor-styles-wrapper li {
+	margin-bottom: 0.4rem;
+}
+
+.editor-styles-wrapper figure.wp-block-image,
+.editor-styles-wrapper .wp-block-image figure {
+	display: block;
+	margin: 1.5rem auto;
+}
+
+.editor-styles-wrapper figure img,
+.editor-styles-wrapper .wp-block-image img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 10px;
+}
+
+.editor-styles-wrapper figcaption {
+	font-size: 0.875rem;
+	color: #64748b;
+	text-align: center;
+	margin-top: 0.5rem;
+}
+
+.editor-styles-wrapper blockquote,
+.editor-styles-wrapper .wp-block-quote {
+	border-left: 4px solid #00d474;
+	background: #f8fafc;
+	padding: 1rem 1.25rem;
+	margin: 1.5rem 0;
+	border-radius: 0 10px 10px 0;
+	font-style: italic;
+	color: #334155;
+}
+
+.editor-styles-wrapper blockquote p:last-child {
+	margin-bottom: 0;
+}
+
+.editor-styles-wrapper hr,
+.editor-styles-wrapper .wp-block-separator {
+	border: 0;
+	border-top: 1px solid #e2e8f0;
+	margin: 2rem 0;
+}
+
+.editor-styles-wrapper code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.9em;
+	background: #f1f5f9;
+	color: #0f172a;
+	padding: 0.15em 0.4em;
+	border-radius: 4px;
+}
+
+.editor-styles-wrapper pre,
+.editor-styles-wrapper .wp-block-code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.9rem;
+	line-height: 1.55;
+	background: #0f172a;
+	color: #e2e8f0;
+	padding: 1rem 1.25rem;
+	border-radius: 10px;
+	overflow-x: auto;
+	margin: 1.5rem 0;
+}
+
+.editor-styles-wrapper pre code {
+	background: transparent;
+	color: inherit;
+	padding: 0;
+}
+
+.editor-styles-wrapper .wp-block-table table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1.5rem 0;
+}
+
+.editor-styles-wrapper .wp-block-table th,
+.editor-styles-wrapper .wp-block-table td {
+	border: 1px solid #cbd5e1;
+	padding: 0.65rem 0.9rem;
+	text-align: left;
+}
+
+.editor-styles-wrapper .wp-block-table th {
+	background: #f1f5f9;
+	font-weight: 600;
+}
+
+.editor-styles-wrapper .wp-block-details {
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	padding: 0.95rem 1.15rem;
+	margin: 1rem 0;
+}
+
+.editor-styles-wrapper .wp-block-details summary {
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.editor-styles-wrapper .wp-block-details[open] summary {
+	margin-bottom: 0.75rem;
+	padding-bottom: 0.55rem;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.editor-styles-wrapper .wp-block-details > *:last-child {
+	margin-bottom: 0;
+}
+
+.editor-styles-wrapper .wp-block-button__link {
+	border-radius: 9999px;
+	font-weight: 600;
+	padding: 0.65rem 1.4rem;
+}
+
+/* Fix Orbital Cluster Preview in Gutenberg Editor */
+.editor-styles-wrapper .orbital-clusters-block-preview {
+	display: grid !important;
+	gap: 16px;
+	overflow: visible !important;
+	margin: 1.25rem 0;
+}
+
+.editor-styles-wrapper .orbital-clusters-block-preview.cols-1 { grid-template-columns: 1fr; }
+.editor-styles-wrapper .orbital-clusters-block-preview.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.editor-styles-wrapper .orbital-clusters-block-preview.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.editor-styles-wrapper .orbital-clusters-block-preview.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.editor-styles-wrapper .orbital-clusters-block-preview.cols-5 { grid-template-columns: repeat(5, 1fr); }
+.editor-styles-wrapper .orbital-clusters-block-preview.cols-6 { grid-template-columns: repeat(6, 1fr); }
+
+.editor-styles-wrapper .orbital-clusters-block-preview .cluster-preview {
+	float: none !important;
+	width: 100% !important;
+	margin: 0 !important;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+}
+
+.editor-styles-wrapper .orbital-clusters-block-preview .cluster-preview img {
+	width: 100%;
+	aspect-ratio: 2 / 3;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+/* ==========================================================================
+   Live Visual Post Hero Block in Gutenberg Editor (orbital/post-hero)
+   ========================================================================== */
+.editor-styles-wrapper:has(.cl-editor-post-hero) .edit-post-visual-editor__post-title-wrapper,
+.editor-styles-wrapper:has(.cl-editor-post-hero) .editor-visual-editor__post-title-wrapper {
+	display: none !important;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero {
+	position: relative;
+	border-radius: 16px;
+	overflow: hidden;
+	background:
+		radial-gradient(circle at 85% 20%, rgba(24, 119, 242, 0.28) 0%, transparent 52%),
+		linear-gradient(135deg, #020617 0%, #0f172a 52%, #0B3B8C 100%);
+	background-size: cover;
+	background-position: center;
+	min-height: 340px;
+	margin: 0 0 2rem;
+	color: #ffffff;
+	box-shadow: 0 14px 36px rgba(2, 6, 23, 0.22);
+	display: flex;
+	align-items: flex-end;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__scrim {
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(to top right, rgba(2, 6, 23, 0.94) 0%, rgba(2, 6, 23, 0.78) 44%, rgba(2, 6, 23, 0.32) 76%, rgba(2, 6, 23, 0.14) 100%),
+		linear-gradient(to right, rgba(2, 6, 23, 0.85) 0%, rgba(2, 6, 23, 0.45) 55%, transparent 100%),
+		linear-gradient(to top, rgba(2, 6, 23, 0.84) 0%, transparent 58%);
+	pointer-events: none;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__inner {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	padding: 28px 32px;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+	.editor-styles-wrapper .cl-editor-post-hero {
+		min-height: 300px;
+		border-radius: 12px;
+	}
+	.editor-styles-wrapper .cl-editor-post-hero__inner {
+		padding: 18px 16px;
+		gap: 10px;
+	}
+	.editor-styles-wrapper .cl-editor-post-hero__short-wrap {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-badge {
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #BBD6FE;
+	white-space: nowrap;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-input {
+	flex: 1 1 240px;
+	background: rgba(15, 23, 42, 0.55);
+	border: 1px solid rgba(24, 119, 242, 0.45);
+	border-radius: 8px;
+	padding: 6px 12px;
+	font-family: 'Outfit', 'Inter', sans-serif;
+	font-size: 0.92rem;
+	font-weight: 600;
+	color: #ffffff;
+	outline: none;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-input::placeholder {
+	color: rgba(226, 232, 240, 0.55);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-input:focus {
+	border-color: #1877F2;
+	background: rgba(15, 23, 42, 0.8);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__title {
+		font-size: 1.45rem;
+	}
+	.editor-styles-wrapper .cl-editor-post-hero__cta-row {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.editor-styles-wrapper .cl-editor-post-hero__cta-url {
+		flex: 1 1 auto;
+		width: 100%;
+		box-sizing: border-box;
+	}
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__tax {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.editor-styles-wrapper .cl-hero-pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 4px 11px;
+	border-radius: 9999px;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.editor-styles-wrapper .cl-hero-pill--cat {
+	background: #1877F2;
+	color: #ffffff;
+	text-transform: uppercase;
+}
+
+.editor-styles-wrapper .cl-hero-pill--tag {
+	background: rgba(255, 255, 255, 0.16);
+	color: #ffffff;
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	font-weight: 500;
+}
+
+.editor-styles-wrapper .cl-hero-pill--empty {
+	background: rgba(255, 255, 255, 0.12);
+	color: #cbd5e1;
+}
+
+.editor-styles-wrapper .cl-hero-pill--action {
+	background: rgba(255, 255, 255, 0.92);
+	color: #0f172a;
+	border: none;
+	cursor: pointer;
+}
+
+.editor-styles-wrapper .cl-hero-pill--action:hover {
+	background: #ffffff;
+}
+
+.editor-styles-wrapper .cl-hero-media-btn {
+	background: rgba(255, 255, 255, 0.95) !important;
+	color: #0f172a !important;
+	border-radius: 9999px !important;
+	font-weight: 600;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__cat-drawer {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	padding: 10px;
+	background: rgba(15, 23, 42, 0.78);
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	border-radius: 10px;
+}
+
+.editor-styles-wrapper .cl-cat-chip {
+	padding: 4px 10px;
+	border-radius: 9999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: rgba(255, 255, 255, 0.12);
+	color: #e2e8f0;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	cursor: pointer;
+}
+
+.editor-styles-wrapper .cl-cat-chip.is-active {
+	background: #1877F2;
+	color: #ffffff;
+	border-color: #1877F2;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-wrap {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-badge {
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #BBD6FE;
+	white-space: nowrap;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-input {
+	flex: 1 1 240px;
+	background: rgba(15, 23, 42, 0.55);
+	border: 1px solid rgba(24, 119, 242, 0.45);
+	border-radius: 8px;
+	padding: 6px 12px;
+	font-family: 'Outfit', 'Inter', sans-serif;
+	font-size: 0.92rem;
+	font-weight: 600;
+	color: #ffffff;
+	outline: none;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-input::placeholder {
+	color: rgba(226, 232, 240, 0.55);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__short-input:focus {
+	border-color: #1877F2;
+	background: rgba(15, 23, 42, 0.8);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__title {
+	width: 100%;
+	background: transparent;
+	border: 1px dashed rgba(255, 255, 255, 0.28);
+	border-radius: 10px;
+	padding: 8px 12px;
+	font-family: 'Outfit', 'Inter', sans-serif;
+	font-size: 2rem;
+	font-weight: 800;
+	line-height: 1.2;
+	color: #ffffff;
+	outline: none;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__title::placeholder {
+	color: rgba(255, 255, 255, 0.55);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__title:focus,
+.editor-styles-wrapper .cl-editor-post-hero__desc:focus {
+	border-color: #1877F2;
+	background: rgba(15, 23, 42, 0.45);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__desc {
+	width: 100%;
+	background: transparent;
+	border: 1px dashed rgba(255, 255, 255, 0.24);
+	border-radius: 10px;
+	padding: 8px 12px;
+	font-family: 'Inter', sans-serif;
+	font-size: 0.98rem;
+	line-height: 1.55;
+	color: #e2e8f0;
+	resize: vertical;
+	outline: none;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__desc::placeholder {
+	color: rgba(226, 232, 240, 0.55);
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__cta-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 4px;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__cta-preview {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 16px;
+	border-radius: 9999px;
+	background: #1877F2;
+	color: #ffffff;
+	font-family: 'Outfit', 'Inter', sans-serif;
+	font-weight: 700;
+	font-size: 0.92rem;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__cta-label {
+	background: transparent;
+	border: none;
+	color: #ffffff;
+	font-weight: 700;
+	width: 96px;
+	outline: none;
+	padding: 0;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__cta-url {
+	flex: 1 1 260px;
+	background: rgba(255, 255, 255, 0.95);
+	color: #0f172a;
+	border: 1px solid #cbd5e1;
+	border-radius: 9999px;
+	padding: 9px 16px;
+	font-size: 0.88rem;
+	outline: none;
+}
+
+.editor-styles-wrapper .cl-editor-post-hero__cta-url:focus {
+	border-color: #1877F2;
+	box-shadow: 0 0 0 3px rgba(24, 119, 242, 0.25);
+}

@@ -1,0 +1,2 @@
+<?php exit; // LiteSpeed Cache runtime configuration. Do not edit. ?>
+{"hash":"pmgqYfDKwcMgxgk3xEW75bFYoeGl8DMP","cache-login_cookie":"","debug-ips":["127.0.0.1"],"util-no_https_vary":false,"guest_cookie":{"path":"\/","domain":""},"logged_in_cookie":"wordpress_logged_in_7f550a263cdc69ad807aace8bdbf55c7"}

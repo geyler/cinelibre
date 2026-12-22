@@ -1,0 +1,278 @@
+/* ==========================================================================
+   CineLibre Modern Galleries (4 PC / 3 Tablet / 2 Mobile, 2:3 Posters)
+   + Clickable Fullscreen Lightbox
+   ========================================================================== */
+
+body .cl-prose .wp-block-gallery,
+body .cl-prose .wp-block-gallery.is-layout-flex,
+body .cl-prose .wp-block-gallery.has-nested-images,
+body .entry-content .wp-block-gallery,
+body .wp-block-gallery.has-nested-images,
+body .wp-block-gallery.alignwide,
+body .wp-block-gallery.alignfull,
+body .cl-prose .gallery {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+}
+
+@media (min-width: 640px) {
+    body .cl-prose .wp-block-gallery,
+    body .cl-prose .wp-block-gallery.is-layout-flex,
+    body .cl-prose .wp-block-gallery.has-nested-images,
+    body .entry-content .wp-block-gallery,
+    body .wp-block-gallery.has-nested-images,
+    body .cl-prose .gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+    }
+}
+
+@media (min-width: 1024px) {
+    body .cl-prose .wp-block-gallery,
+    body .cl-prose .wp-block-gallery.is-layout-flex,
+    body .cl-prose .wp-block-gallery.has-nested-images,
+    body .entry-content .wp-block-gallery,
+    body .wp-block-gallery.has-nested-images,
+    body .cl-prose .gallery {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 16px !important;
+    }
+}
+
+/* Override Gutenberg flex-grow & calc() widths so a lonely last image NEVER stretches full-width */
+body .wp-block-gallery.has-nested-images figure.wp-block-image:not(#individual-image),
+body .wp-block-gallery.is-layout-flex > figure.wp-block-image,
+body .wp-block-gallery .blocks-gallery-item,
+body .wp-block-gallery .blocks-gallery-item figure,
+body .cl-prose .gallery .gallery-item {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    flex: none !important;
+    flex-grow: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    aspect-ratio: 2 / 3 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    background: #f1f5f9 !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05) !important;
+    cursor: zoom-in !important;
+}
+
+.wp-block-gallery.has-nested-images figure.wp-block-image > a,
+.wp-block-gallery .blocks-gallery-item figure > a,
+.cl-prose .gallery .gallery-item a {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.wp-block-gallery.has-nested-images figure.wp-block-image img,
+.wp-block-gallery .blocks-gallery-item img,
+.cl-prose .gallery .gallery-item img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: top center !important;
+    display: block !important;
+    border-radius: 0 !important;
+    transition: transform 0.3s ease !important;
+}
+
+.wp-block-gallery.has-nested-images figure.wp-block-image:hover img,
+.wp-block-gallery .blocks-gallery-item:hover img,
+.cl-prose .gallery .gallery-item:hover img {
+    transform: scale(1.05) !important;
+}
+
+/* Subtle zoom icon indicator on hover */
+.wp-block-gallery.has-nested-images figure.wp-block-image::after,
+.cl-prose .gallery .gallery-item::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.65) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3Cline x1='11' y1='8' x2='11' y2='14'/%3E%3Cline x1='8' y1='11' x2='14' y2='11'/%3E%3C/svg%3E") center / 14px 14px no-repeat;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+    pointer-events: none;
+}
+
+.wp-block-gallery.has-nested-images figure.wp-block-image:hover::after,
+.cl-prose .gallery .gallery-item:hover::after {
+    opacity: 1;
+}
+
+/* When a gallery figure has a caption, style the whole tile exactly like a Cluster Card */
+body .wp-block-gallery.has-nested-images figure.wp-block-image:has(figcaption),
+body .wp-block-gallery.is-layout-flex > figure.wp-block-image:has(figcaption) {
+    aspect-ratio: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+body .wp-block-gallery.has-nested-images figure.wp-block-image:has(figcaption)::before {
+    display: none !important;
+}
+
+body .wp-block-gallery.has-nested-images figure.wp-block-image:has(figcaption) img {
+    aspect-ratio: 2 / 3 !important;
+    height: auto !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    object-position: top center !important;
+}
+
+body .wp-block-gallery.has-nested-images figure.wp-block-image figcaption {
+    position: static !important;
+    background: #ffffff !important;
+    color: #09090b !important;
+    text-shadow: none !important;
+    text-align: left !important;
+    font-family: 'Outfit', 'Inter', sans-serif !important;
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    padding: 10px 12px !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    border-top: 1px solid #f1f5f9 !important;
+}
+
+.wp-block-gallery .blocks-gallery-caption,
+.wp-block-gallery > figcaption {
+    grid-column: 1 / -1 !important;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 4px !important;
+}
+
+/* --- Fullscreen Lightbox Overlay --- */
+.cl-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(2, 6, 23, 0.92);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.cl-lightbox.is-open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.cl-lb-stage {
+    position: relative;
+    max-width: min(92vw, 1100px);
+    max-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cl-lb-img {
+    max-width: 100%;
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    object-fit: contain;
+    background: #0f172a;
+}
+
+.cl-lb-meta {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e2e8f0;
+    font-size: 13px;
+    text-align: center;
+}
+
+.cl-lb-counter {
+    padding: 2px 10px;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.14);
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.cl-lb-close,
+.cl-lb-prev,
+.cl-lb-next {
+    position: fixed;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(15, 23, 42, 0.72);
+    color: #ffffff;
+    border-radius: 9999px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.16s ease;
+    z-index: 100000;
+}
+
+.cl-lb-close:hover,
+.cl-lb-prev:hover,
+.cl-lb-next:hover {
+    background: #1877F2;
+    color: #ffffff;
+    border-color: #1877F2;
+}
+
+.cl-lb-close {
+    top: 18px;
+    right: 18px;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.cl-lb-prev {
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.cl-lb-next {
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+}
