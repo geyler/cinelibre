@@ -343,6 +343,21 @@ if (!function_exists('orbital_scripts')) :
             'after'
         );
 
+        // Universal Skeleton Loading UI/UX (Shimmer + Progress Bar + Progressive Image Reveal)
+        wp_enqueue_style(
+            'cinelibre-skeleton',
+            get_template_directory_uri() . '/assets/css/skeleton.css',
+            array(),
+            filemtime(get_template_directory() . '/assets/css/skeleton.css')
+        );
+        wp_enqueue_script(
+            'cinelibre-skeleton-js',
+            get_template_directory_uri() . '/assets/js/skeleton.js',
+            array(),
+            filemtime(get_template_directory() . '/assets/js/skeleton.js'),
+            true
+        );
+
         // Minimal Tailwind companion CSS (Gutenberg prose, WP pagination & sidebar state)
         wp_enqueue_style(
             'cinelibre-tailwind-theme',

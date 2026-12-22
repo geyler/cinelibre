@@ -1,0 +1,410 @@
+/**
+ * CineLibre — Universal Skeleton Loading System (Facebook-inspired UI/UX)
+ *
+ * 1. Initial boot & navigation skeleton shimmer (html.cl-loading / html.cl-navigating)
+ * 2. Top Facebook-blue progress bar (#cl-top-progress)
+ * 3. Per-image progressive shimmer & smooth fade-in (.cl-img-skel-wrap / .cl-img-pending)
+ *
+ * SEO-safe: Only activates when JS runs in a real browser; auto-clears with failsafe.
+ */
+
+:root {
+	--cl-skel-base: #e4e6eb;
+	--cl-skel-shine: #f2f3f5;
+	--cl-skel-dark-base: #1e293b;
+	--cl-skel-dark-shine: #334155;
+	--cl-skel-accent: #1877f2;
+	--cl-skel-accent-light: #4599ff;
+}
+
+@keyframes cl-shimmer-wave {
+	0% {
+		background-position: 200% 0;
+	}
+	100% {
+		background-position: -200% 0;
+	}
+}
+
+@keyframes cl-progress-indeterminate {
+	0% {
+		transform: translateX(-100%) scaleX(0.35);
+	}
+	50% {
+		transform: translateX(0%) scaleX(0.65);
+	}
+	100% {
+		transform: translateX(100%) scaleX(0.35);
+	}
+}
+
+/* =========================================================================
+   1. TOP PROGRESS BAR (#1877F2 Facebook Blue)
+   ========================================================================= */
+#cl-top-progress {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 3px;
+	z-index: 99999;
+	pointer-events: none;
+	opacity: 0;
+	transition: opacity 0.25s ease;
+	overflow: hidden;
+	background: rgba(24, 119, 242, 0.14);
+}
+
+#cl-top-progress::after {
+	content: "";
+	display: block;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(
+		90deg,
+		transparent 0%,
+		var(--cl-skel-accent) 30%,
+		var(--cl-skel-accent-light) 60%,
+		transparent 100%
+	);
+	transform-origin: left center;
+	animation: cl-progress-indeterminate 1.15s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+html.cl-loading #cl-top-progress,
+html.cl-navigating #cl-top-progress {
+	opacity: 1;
+}
+
+/* Smooth reveal transition on main shell */
+.cl-main-shell {
+	transition: opacity 0.22s ease;
+}
+
+/* =========================================================================
+   2. UNIVERSAL SKELETON SHIMMER (Initial Load & Page-to-Page Navigation)
+   ========================================================================= */
+html.cl-loading .cl-main-shell *,
+html.cl-navigating .cl-main-shell * {
+	transition: none !important;
+}
+
+/* --- HERO SECTION (Dark Skeleton) --- */
+html.cl-loading .cl-site-hero,
+html.cl-navigating .cl-site-hero {
+	background-image: linear-gradient(
+		110deg,
+		#0f172a 25%,
+		#1e293b 45%,
+		#0f172a 65%
+	) !important;
+	background-size: 250% 100% !important;
+	animation: cl-shimmer-wave 1.5s linear infinite !important;
+}
+
+html.cl-loading .cl-site-hero h1,
+html.cl-navigating .cl-site-hero h1,
+html.cl-loading .cl-site-hero p,
+html.cl-navigating .cl-site-hero p,
+html.cl-loading .cl-site-hero .cl-watch-btn,
+html.cl-navigating .cl-site-hero .cl-watch-btn,
+html.cl-loading .cl-site-hero a[class*="rounded-full"],
+html.cl-navigating .cl-site-hero a[class*="rounded-full"],
+html.cl-loading .cl-site-hero span[class*="rounded-full"],
+html.cl-navigating .cl-site-hero span[class*="rounded-full"] {
+	color: transparent !important;
+	border-color: transparent !important;
+	box-shadow: none !important;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-dark-base) 25%,
+		var(--cl-skel-dark-shine) 50%,
+		var(--cl-skel-dark-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.4s linear infinite !important;
+	border-radius: 0.6rem !important;
+	user-select: none;
+}
+
+html.cl-loading .cl-site-hero svg,
+html.cl-navigating .cl-site-hero svg,
+html.cl-loading .cl-site-hero img,
+html.cl-navigating .cl-site-hero img {
+	opacity: 0 !important;
+}
+
+html.cl-loading .cl-site-hero .aspect-\[2\/3\],
+html.cl-navigating .cl-site-hero .aspect-\[2\/3\] {
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-dark-base) 25%,
+		var(--cl-skel-dark-shine) 50%,
+		var(--cl-skel-dark-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.4s linear infinite !important;
+}
+
+/* --- CARDS: Listings, Clusters, Related Posts, Filmography, Card Slider --- */
+html.cl-loading article.group a.aspect-\[2\/3\],
+html.cl-navigating article.group a.aspect-\[2\/3\],
+html.cl-loading article.group div.aspect-\[2\/3\],
+html.cl-navigating article.group div.aspect-\[2\/3\],
+html.cl-loading .cl-cs-card a.aspect-\[2\/3\],
+html.cl-navigating .cl-cs-card a.aspect-\[2\/3\] {
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+}
+
+html.cl-loading article.group img,
+html.cl-navigating article.group img,
+html.cl-loading .cl-cs-card img,
+html.cl-navigating .cl-cs-card img {
+	opacity: 0 !important;
+}
+
+html.cl-loading .cl-card-title,
+html.cl-navigating .cl-card-title,
+html.cl-loading .cl-card-details-btn,
+html.cl-navigating .cl-card-details-btn,
+html.cl-loading article.group a[class*="rounded-md"],
+html.cl-navigating article.group a[class*="rounded-md"] {
+	color: transparent !important;
+	border-color: transparent !important;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+	border-radius: 0.45rem !important;
+	user-select: none;
+}
+
+/* --- CAST / REPARTO CARDS --- */
+html.cl-loading .cl-cast-ring,
+html.cl-navigating .cl-cast-ring,
+html.cl-loading .cl-cast-avatar-inner,
+html.cl-navigating .cl-cast-avatar-inner {
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+}
+
+html.cl-loading .cl-cast-avatar-img,
+html.cl-navigating .cl-cast-avatar-img {
+	opacity: 0 !important;
+}
+
+html.cl-loading .cl-cast-name,
+html.cl-navigating .cl-cast-name,
+html.cl-loading .cl-cast-role,
+html.cl-navigating .cl-cast-role,
+html.cl-loading .cl-cast-lead-badge,
+html.cl-navigating .cl-cast-lead-badge {
+	color: transparent !important;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+	border-radius: 0.4rem !important;
+	user-select: none;
+}
+
+/* --- CONTENT BLOCKS: Synopsis, Ficha Técnica, Ficha Biográfica, Custom Box --- */
+html.cl-loading .cl-details-icon,
+html.cl-navigating .cl-details-icon,
+html.cl-loading .cl-details-title,
+html.cl-navigating .cl-details-title,
+html.cl-loading .cl-details-dt,
+html.cl-navigating .cl-details-dt,
+html.cl-loading .cl-details-dd,
+html.cl-navigating .cl-details-dd,
+html.cl-loading .cl-synopsis-body p,
+html.cl-navigating .cl-synopsis-body p,
+html.cl-loading .cl-custom-box-body p,
+html.cl-navigating .cl-custom-box-body p {
+	color: transparent !important;
+	border-color: transparent !important;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+	border-radius: 0.4rem !important;
+	user-select: none;
+}
+
+html.cl-loading .cl-details-icon svg,
+html.cl-navigating .cl-details-icon svg {
+	opacity: 0 !important;
+}
+
+/* --- POST SLIDER (Hero Slider) --- */
+html.cl-loading .cl-post-slider,
+html.cl-navigating .cl-post-slider,
+html.cl-loading .cl-ps-slide,
+html.cl-navigating .cl-ps-slide {
+	background-image: linear-gradient(
+		110deg,
+		#0f172a 25%,
+		#1e293b 50%,
+		#0f172a 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.45s linear infinite !important;
+}
+
+html.cl-loading .cl-ps-content *,
+html.cl-navigating .cl-ps-content * {
+	color: transparent !important;
+	border-color: transparent !important;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-dark-base) 25%,
+		var(--cl-skel-dark-shine) 50%,
+		var(--cl-skel-dark-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.4s linear infinite !important;
+	border-radius: 0.5rem !important;
+}
+
+/* --- GALLERIES, IMAGES, HEADINGS, PROSE & FAQs --- */
+html.cl-loading .wp-block-gallery figure,
+html.cl-navigating .wp-block-gallery figure,
+html.cl-loading .wp-block-image,
+html.cl-navigating .wp-block-image {
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+	border-radius: 0.75rem !important;
+}
+
+html.cl-loading .wp-block-gallery img,
+html.cl-navigating .wp-block-gallery img,
+html.cl-loading .wp-block-image img,
+html.cl-navigating .wp-block-image img {
+	opacity: 0 !important;
+}
+
+html.cl-loading .entry-content > h2,
+html.cl-navigating .entry-content > h2,
+html.cl-loading .entry-content > h3,
+html.cl-navigating .entry-content > h3,
+html.cl-loading .entry-content > p,
+html.cl-navigating .entry-content > p,
+html.cl-loading .cl-cast-heading,
+html.cl-navigating .cl-cast-heading,
+html.cl-loading .cl-cs-heading,
+html.cl-navigating .cl-cs-heading,
+html.cl-loading details summary,
+html.cl-navigating details summary {
+	color: transparent !important;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	) !important;
+	background-size: 200% 100% !important;
+	animation: cl-shimmer-wave 1.35s linear infinite !important;
+	border-radius: 0.45rem !important;
+	user-select: none;
+}
+
+/* =========================================================================
+   3. PER-IMAGE PROGRESSIVE SHIMMER (Always Active — Including Lazy Scroll)
+   ========================================================================= */
+.cl-img-skel-wrap {
+	position: relative;
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-base) 25%,
+		var(--cl-skel-shine) 50%,
+		var(--cl-skel-base) 75%
+	);
+	background-size: 200% 100%;
+	animation: cl-shimmer-wave 1.35s linear infinite;
+}
+
+.cl-site-hero .cl-img-skel-wrap,
+.cl-post-slider .cl-img-skel-wrap {
+	background: linear-gradient(
+		90deg,
+		var(--cl-skel-dark-base) 25%,
+		var(--cl-skel-dark-shine) 50%,
+		var(--cl-skel-dark-base) 75%
+	);
+	background-size: 200% 100%;
+}
+
+.cl-img-skel-wrap.cl-img-skel-done {
+	background: transparent;
+	animation: none;
+}
+
+img.cl-img-pending {
+	opacity: 0;
+	transition: opacity 0.28s ease-out;
+}
+
+img.cl-img-ready {
+	opacity: 1;
+	transition: opacity 0.28s ease-out;
+}
+
+/* =========================================================================
+   4. ACCESSIBILITY & PRINT SAFETY
+   ========================================================================= */
+@media (prefers-reduced-motion: reduce) {
+	#cl-top-progress::after,
+	.cl-img-skel-wrap,
+	html.cl-loading *,
+	html.cl-navigating * {
+		animation: none !important;
+	}
+	img.cl-img-pending,
+	img.cl-img-ready {
+		transition: none !important;
+	}
+}
+
+@media print {
+	#cl-top-progress {
+		display: none !important;
+	}
+	html.cl-loading *,
+	html.cl-navigating * {
+		color: inherit !important;
+		background: transparent !important;
+		opacity: 1 !important;
+		animation: none !important;
+	}
+}

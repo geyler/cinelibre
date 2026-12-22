@@ -17,10 +17,12 @@ if (is_singular(array('post', 'page'))) {
 	<meta charset="<?php bloginfo('charset'); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<script>(function(){var r=document.documentElement;r.classList.add('cl-loading');setTimeout(function(){r.classList.remove('cl-loading');},1400);})();</script>
 	<?php wp_head(); ?>
 </head>
 <body <?php body_class('bg-[#F0F2F5] text-slate-800 font-sans antialiased overflow-x-hidden'); ?>>
 <?php wp_body_open(); ?>
+<div id="cl-top-progress" aria-hidden="true"></div>
 <a class="screen-reader-text" href="#content"><?php _e('Skip to content', 'hostinger-affiliate-theme'); ?></a>
 
 <?php if ($show_header) : ?>
