@@ -196,19 +196,91 @@ if (!function_exists('cinelibre_sidebar_icon')) {
        aria-label="<?php esc_attr_e('Menú lateral', 'hostinger-affiliate-theme'); ?>">
 
 	<nav class="p-2.5 space-y-1" role="navigation">
-		<?php if (is_user_logged_in() && current_user_can('edit_posts')) : ?>
-			<!-- Mobile Admin Shortcut (replaces WP Admin Bar on mobile) -->
-			<div class="md:hidden pb-2 mb-2 border-b border-slate-200 flex items-center gap-1.5">
+		<?php if (is_user_logged_in() && current_user_can('edit_posts')) :
+			$cl_edit_url   = '';
+			$cl_edit_label = '';
+
+			if (is_singular()) {
+				$cl_obj_id = get_queried_object_id();
+				$cl_edit_url = get_edit_post_link($cl_obj_id);
+				$cl_pt = get_post_type($cl_obj_id);
+				$cl_pt_labels = array(
+					'pelicula' => 'Editar película',
+					'serie'    => 'Editar serie',
+					'actor'    => 'Editar actor',
+					'page'     => 'Editar página',
+					'post'     => 'Editar entrada',
+				);
+				if (isset($cl_pt_labels[$cl_pt])) {
+					$cl_edit_label = $cl_pt_labels[$cl_pt];
+				} else {
+					$cl_pt_obj = get_post_type_object($cl_pt);
+					$cl_edit_label = ($cl_pt_obj && !empty($cl_pt_obj->labels->singular_name))
+						? 'Editar ' . mb_strtolower($cl_pt_obj->labels->singular_name, 'UTF-8')
+						: 'Editar contenido';
+				}
+			} elseif (is_category() || is_tag() || is_tax()) {
+				$cl_term = get_queried_object();
+				if ($cl_term && !is_wp_error($cl_term) && isset($cl_term->term_id, $cl_term->taxonomy)) {
+					$cl_edit_url = get_edit_term_link($cl_term->term_id, $cl_term->taxonomy);
+					if ($cl_term->taxonomy === 'category') {
+						$cl_edit_label = 'Editar categoría';
+					} elseif ($cl_term->taxonomy === 'post_tag') {
+						$cl_edit_label = 'Editar etiqueta';
+					} else {
+						$cl_tax_obj = get_taxonomy($cl_term->taxonomy);
+						$cl_edit_label = ($cl_tax_obj && !empty($cl_tax_obj->labels->singular_name))
+							? 'Editar ' . mb_strtolower($cl_tax_obj->labels->singular_name, 'UTF-8')
+							: 'Editar término';
+					}
+				}
+			} elseif (is_post_type_archive()) {
+				$cl_pt = get_query_var('post_type');
+				if (is_array($cl_pt)) {
+					$cl_pt = reset($cl_pt);
+				}
+				if ($cl_pt) {
+					$cl_edit_url = admin_url('edit.php?post_type=' . rawurlencode($cl_pt));
+					$cl_arc_labels = array(
+						'pelicula' => 'Gestionar películas',
+						'serie'    => 'Gestionar series',
+						'actor'    => 'Gestionar actores',
+					);
+					if (isset($cl_arc_labels[$cl_pt])) {
+						$cl_edit_label = $cl_arc_labels[$cl_pt];
+					} else {
+						$cl_pt_obj = get_post_type_object($cl_pt);
+						$cl_edit_label = ($cl_pt_obj && !empty($cl_pt_obj->labels->name))
+							? 'Gestionar ' . mb_strtolower($cl_pt_obj->labels->name, 'UTF-8')
+							: 'Gestionar listado';
+					}
+				}
+			} elseif (is_home()) {
+				$cl_posts_page = (int) get_option('page_for_posts');
+				if ($cl_posts_page > 0 && get_edit_post_link($cl_posts_page)) {
+					$cl_edit_url   = get_edit_post_link($cl_posts_page);
+					$cl_edit_label = 'Editar página';
+				} else {
+					$cl_edit_url   = admin_url('edit.php');
+					$cl_edit_label = 'Gestionar entradas';
+				}
+			} elseif (is_author()) {
+				$cl_edit_url   = get_edit_user_link(get_queried_object_id());
+				$cl_edit_label = 'Editar autor';
+			}
+		?>
+			<!-- Mobile Admin Shortcuts (replaces WP Admin Bar on mobile) -->
+			<div class="md:hidden pb-2 mb-2 border-b border-slate-200 flex flex-col gap-1.5">
 				<a href="<?php echo esc_url(admin_url()); ?>"
-				   class="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white text-xs font-bold no-underline transition-colors">
+				   class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#1877F2] hover:bg-[#166FE5] text-white text-xs font-bold no-underline transition-colors">
 					<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
 					<span><?php esc_html_e('Ir al Admin', 'hostinger-affiliate-theme'); ?></span>
 				</a>
-				<?php if (is_singular() && get_edit_post_link()) : ?>
-					<a href="<?php echo esc_url(get_edit_post_link()); ?>"
-					   class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl bg-[#E7F3FF] text-[#1877F2] border border-[#BBD6FE] text-xs font-bold no-underline transition-colors">
+				<?php if (!empty($cl_edit_url) && !is_wp_error($cl_edit_url)) : ?>
+					<a href="<?php echo esc_url($cl_edit_url); ?>"
+					   class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#E7F3FF] hover:bg-[#1877F2] text-[#1877F2] hover:text-white border border-[#BBD6FE] text-xs font-bold no-underline transition-colors">
 						<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-						<span><?php esc_html_e('Editar', 'hostinger-affiliate-theme'); ?></span>
+						<span><?php echo esc_html($cl_edit_label); ?></span>
 					</a>
 				<?php endif; ?>
 			</div>
