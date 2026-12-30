@@ -149,13 +149,27 @@ if ( ! function_exists( 'cinelibre_get_section_seo' ) ) {
 			$pt_obj = get_queried_object();
 			if ( $pt_obj && ! empty( $pt_obj->name ) ) {
 				$slug_key = ( 'serie' === $pt_obj->name ) ? 'series' : ( ( 'pelicula' === $pt_obj->name ) ? 'peliculas' : ( 'actor' === $pt_obj->name ? 'actores' : '' ) );
-				if ( $slug_key && isset( $cat_map[ $slug_key ] ) ) {
-					return $cat_map[ $slug_key ];
+				$base_seo = ( $slug_key && isset( $cat_map[ $slug_key ] ) )
+					? $cat_map[ $slug_key ]
+					: array(
+						'title' => sprintf( '%s Online en Español | %s', $pt_obj->labels->name, $brand ),
+						'desc'  => sprintf( 'Explora el catálogo completo de %s online en español en %s.', $pt_obj->labels->name, $brand ),
+					);
+
+				if ( function_exists( 'cinelibre_get_archive_setting' ) ) {
+					$arch_cfg = cinelibre_get_archive_setting( $pt_obj->name );
+					if ( ! empty( $arch_cfg['seo_title'] ) ) {
+						$base_seo['title'] = $arch_cfg['seo_title'];
+					} elseif ( ! empty( $arch_cfg['title'] ) ) {
+						$base_seo['title'] = sprintf( '%s | %s', $arch_cfg['title'], $brand );
+					}
+					if ( ! empty( $arch_cfg['seo_desc'] ) ) {
+						$base_seo['desc'] = cinelibre_trim_seo_text( $arch_cfg['seo_desc'], 156 );
+					} elseif ( ! empty( $arch_cfg['description'] ) ) {
+						$base_seo['desc'] = cinelibre_trim_seo_text( $arch_cfg['description'], 156 );
+					}
 				}
-				return array(
-					'title' => sprintf( '%s Online en Español | %s', $pt_obj->labels->name, $brand ),
-					'desc'  => sprintf( 'Explora el catálogo completo de %s online en español en %s.', $pt_obj->labels->name, $brand ),
-				);
+				return $base_seo;
 			}
 		}
 

@@ -148,8 +148,46 @@ if (is_front_page()) {
 		$cta_label          = __('Ver títulos', 'hostinger-affiliate-theme');
 	}
 
-	// Grab featured image from the first post in the archive for a rich visual Hero
-	if (!empty($wp_query->posts)) {
+	// Apply custom CPT archive settings (Películas / Series / Actores) if configured
+	$custom_arch = array();
+	$custom_img_id = 0;
+	if (is_post_type_archive(array('pelicula', 'serie', 'actor')) && function_exists('cinelibre_get_archive_setting')) {
+		$curr_pt = get_query_var('post_type');
+		if (is_array($curr_pt)) {
+			$curr_pt = reset($curr_pt);
+		}
+		if ($curr_pt) {
+			$custom_arch = cinelibre_get_archive_setting($curr_pt);
+			if (!empty($custom_arch['title'])) {
+				$archive_title = $custom_arch['title'];
+			}
+			if (!empty($custom_arch['badge'])) {
+				$archive_badge = $custom_arch['badge'];
+			}
+			if (!empty($custom_arch['cta_label'])) {
+				$cta_label = $custom_arch['cta_label'];
+			}
+			if (!empty($custom_arch['image_id'])) {
+				$custom_img_id = absint($custom_arch['image_id']);
+			}
+		}
+	} elseif (is_category() || is_tag()) {
+		$curr_term = get_queried_object();
+		if ($curr_term && !is_wp_error($curr_term) && isset($curr_term->term_id)) {
+			$custom_img_id = absint(get_term_meta($curr_term->term_id, '_cl_term_hero_image_id', true));
+		}
+	}
+
+	if ($custom_img_id > 0) {
+		$hero_bg_url = wp_get_attachment_image_url($custom_img_id, 'full');
+		$poster_html = wp_get_attachment_image($custom_img_id, 'thumbnail-center', false, array(
+			'class'         => 'w-full h-full object-cover object-top',
+			'alt'           => $archive_title,
+			'loading'       => 'eager',
+			'fetchpriority' => 'high',
+		));
+	} elseif (!empty($wp_query->posts)) {
+		// Fallback: grab featured image from the first post in the archive for a rich visual Hero
 		foreach ($wp_query->posts as $arch_post) {
 			if (has_post_thumbnail($arch_post->ID)) {
 				$thumb_id    = get_post_thumbnail_id($arch_post->ID);
@@ -166,7 +204,9 @@ if (is_front_page()) {
 	}
 
 	$term_desc = get_the_archive_description();
-	if (!empty($term_desc)) {
+	if (!empty($custom_arch['description'])) {
+		$hero_desc = $custom_arch['description'];
+	} elseif (!empty($term_desc)) {
 		$hero_desc = wp_trim_words(wp_strip_all_tags($term_desc), 28, '...');
 	} elseif ($is_actor_arch) {
 		$hero_desc = __('Descubre biografías, fichas personales, edad, curiosidades y filmografía completa de tus actores y actrices favoritos en español.', 'hostinger-affiliate-theme');

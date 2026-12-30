@@ -240,19 +240,21 @@ if (!function_exists('cinelibre_sidebar_icon')) {
 					$cl_pt = reset($cl_pt);
 				}
 				if ($cl_pt) {
-					$cl_edit_url = admin_url('edit.php?post_type=' . rawurlencode($cl_pt));
+					$cl_edit_url = function_exists('cinelibre_get_archive_edit_url')
+						? cinelibre_get_archive_edit_url($cl_pt)
+						: admin_url('edit.php?post_type=' . rawurlencode($cl_pt));
 					$cl_arc_labels = array(
-						'pelicula' => 'Gestionar películas',
-						'serie'    => 'Gestionar series',
-						'actor'    => 'Gestionar actores',
+						'pelicula' => 'Editar catálogo de películas',
+						'serie'    => 'Editar catálogo de series',
+						'actor'    => 'Editar catálogo de actores',
 					);
 					if (isset($cl_arc_labels[$cl_pt])) {
 						$cl_edit_label = $cl_arc_labels[$cl_pt];
 					} else {
 						$cl_pt_obj = get_post_type_object($cl_pt);
 						$cl_edit_label = ($cl_pt_obj && !empty($cl_pt_obj->labels->name))
-							? 'Gestionar ' . mb_strtolower($cl_pt_obj->labels->name, 'UTF-8')
-							: 'Gestionar listado';
+							? 'Editar ' . mb_strtolower($cl_pt_obj->labels->name, 'UTF-8')
+							: 'Editar listado';
 					}
 				}
 			} elseif (is_home()) {

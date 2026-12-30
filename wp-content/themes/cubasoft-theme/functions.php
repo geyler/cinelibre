@@ -432,6 +432,7 @@ require get_template_directory() . '/inc/orbital-minifier.php';
 require get_template_directory() . '/inc/template-tags.php';
 require get_template_directory() . '/inc/extras.php';
 require get_template_directory() . '/inc/meta-box.php';
+require get_template_directory() . '/inc/archive-settings.php';
 require get_template_directory() . '/inc/actions.php';
 require get_template_directory() . '/inc/jetpack.php';
 require get_template_directory() . '/inc/shortcodes.php';
